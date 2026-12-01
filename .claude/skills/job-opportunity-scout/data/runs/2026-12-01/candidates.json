@@ -1,0 +1,464 @@
+{
+ "stats": {
+  "date": "2026-12-01",
+  "run_id": 12,
+  "collected": 10625,
+  "unique": 8096,
+  "already_known": 54,
+  "new_after_filter": 11,
+  "pending_for_scoring": 11,
+  "drop_reasons": {
+   "title not a target role": 3826,
+   "title excluded": 3130,
+   "location outside target": 1062,
+   "location not confirmed as Belgium/remote-Europe": 9,
+   "requires 10+ years": 2,
+   "requires 8+ years": 2
+  },
+  "sources_ok": 62,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:salesforce",
+    "company": "Salesforce",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: salesforce.wd12.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Strategic Account Executive, Enterprise - Benelux",
+   "company": "Spacexglobal",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/spacexglobal/strategic-account-executive-enterprise-benelux-354308",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.\n SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n STRATEGIC ACCOUNT EXECUTIVE, ENTERPRISE - BENELUX \n As a Strategic Enterprise Account Executive for the Benelux region, you'll sell SpaceXSI to a focused set of Benelux's largest and most complex organisations, in any sector. That means FTSE 100 groups, systemically important banks and insurers, and global enterprises with major engineering estates in Benelux. The buyers are deeply technical and competitive evaluations are the norm. You'll win by translating SpaceXSI into measurable engineering outcomes and scaling adoption across developer organisations of thousands.\n The patch isn't split by vertical or industry, so we care more about how you sell into complex organisations than about which industry you've sold into. What these accounts have in common is scale and complexity: large engineering functions, long buying processes and many stakeholders. Most of them are greenfield, so you'll be building relationships and pipeline from a standing start rather than inheriting a book.\n This is a senior individual contributor role; the people in it will set the standard for how SpaceXSI sells to Tier 1 enterprise in Benelux. Based in the Netherlands, reporting to the Regional Director, Strategic Enterprise.\n RESPONSIBILITIES:  \n- Build and execute account plans for a focused set of Benelux Tier 1 accounts, from first entry through to SpaceXSI as the enterprise-wide standard; close new logos and drive expansion to standardise SpaceXSI across teams, business units and regions\n- Prospect into engineering leadership, developer experience, platform and security teams, generate your own pipeline, and run structured discovery on where software delivery slows down, including cycle time, reliability, quality and developer friction\n- Lead proofs of value in real repos and workflows, and work with Solutions Engineering on rollout plans\n- Navigate enterprise requirements (admin and policy controls, audit logs, identity, security review, third-party risk and, in regulated sectors, regulatory scrutiny), and get deals through group procurement and legal in organisations where both are slow and thorough\n- Co-sell with the GSIs and regional SIs already embedded in your accounts (Accenture, Deloitte, Capgemini, TCS, Infosys and others)\n- Forecast accurately and keep your pipeline honest, holding to our sales stage exit criteria; capture competitive insight, sharpen messaging and objection handling, and build playbooks the rest of the team can use\n BASIC QUALIFICATIONS: \n- 7+ years of enterprise sales experience\n- Experience personally closing seven-figure enterprise deals\n PREFERRED SKILLS AND EXPERIENCE: \n- Track record of selling into Benelux Tier 1 enterprise across more than one sector, with executive relati …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "4f61071d1848"
+  },
+  {
+   "title": "Enterprise Account Executive, FSI",
+   "company": "Anaplan",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/anaplan/remote-enterprise-account-executive-fsi-470133",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-11-30",
+   "description": "At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the market.\n What unites Anaplanners across teams and geographies is our collective commitment to our customers’ success and to our Winning Culture.\n Our customers rank among the who’s who in the Fortune 50. Coca-Cola, LinkedIn, Adobe, LVMH and Bayer are just a few of the 2,400+ global companies who rely on our best-in-class platform.\n  Our Winning Culture is the engine that drives our teams of innovators. We champion diversity of thought and ideas, we behave like leaders regardless of title, we are committed to achieving ambitious goals, and we love celebrating our wins – big and small.\n Supported by operating principles of being strategy-led, values- based and disciplined in execution, you’ll be inspired, connected, developed and rewarded here. Everything that makes you unique is welcome; join us and let’s build what’s next - together!\n Anaplan is seeking an Enterprise Account Executive (German speaking) to drive its growth and expand its Financial Services presence in Germany, wherever you are! We want to hear from you! \n In this role, you will take your proven track record of selling sophisticated technology solutions and account management and sell an incredibly versatile platform. Our sales team is helping industry leaders understand the impact of Anaplan products and how our connected planning solution is ending siloed decision-making. You will help our customers achieve their immediate business goals while setting their business up for the future.\n This role will be a catalyst to Anaplan’s continued growth while leading digital transformation. Reporting directly to the RVP of Sales. You will have mostly greenfield accounts. This type of territory requires someone to further build our footprint by hunting and locking in new logo accounts, as well as rapidly growing opportunities within the current customer base.\n Your Impact \n- Engaging with targeted prospects and clients to identify broken business processes and position Anaplan’s unique ability to solve the problem,\n- Build Anaplan’s business value throughout the selling engagement. Navigating sophisticated prospect environments to align the prospect around the Anaplan solution,\n- Conduct highly effective presentations from Director through SVP and key C-suite level decision makers including CFOs, CROs, and senior leaders in supply chain, workforce, and other business functions,\n- Develop customers and own opportunity management start-to-finish across multiple customer targets and functions,\n- Apply Anaplan’s value-based selling methodology and tools to run sales processes and accurately forecast business,\n- Employ outstanding account leadership skills to identify account expansion opportunities by cross-selling and up-selling opportunities within targeted accounts,\n- Perform strategic sales planning, leading to accurate forecasting of the business,\n- Work with cross-functional members of Sales Development Reps, Marketing, Solution Consultants, and the Customer Success teams.\n Your Qualifications \n- Extensive experience in consultative sales to Fortune 2000 companies, ideally in SaaS solutions (but not required),\n- Shown success selling into Vice President / Senior Vice President buyers,\n- Track record of overachieving sales quota & targets, including demonstrated history  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "40f599a95bc5"
+  },
+  {
+   "title": "Senior Account Executive - Insurance & SaaS background",
+   "company": "shifttechnology",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/shifttechnology/senior-account-executive-insurance-saas-background-309759",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "Shift delivers AI agents that transform insurers' most critical work. By combining deep industry expertise and unmatched data resources, Shift provides proven results that have earned the trust of hundreds of the world's leading insurers. Our insurance-grade AI is accurate, explainable, and secure—empowering human experts to move with unmatched speed, total confidence, and a renewed focus on the people they serve. \n  Your browser does not support the video tag. \n Our culture is built on innovation, trust, and a drive to transform the insurance industry through our SaaS platform. We come from more than 50 different countries and cultures and together we are creating the future of insurance. \n Learn more at www.shift-technology.com \n YOUR ROLE \n As a key member of the UK Sales Team, you will be a key player in helping us scale our business and rolling out Shift Technology solutions to new clients in the United Kingdom.\n Your role will focus on establishing and expanding the company’s customer-based across the UK, thus managing C-level relationships within the region's P&C & Health insurance ecosystem.\n YOUR RESPONSIBILITIES \n- Representing Shift in the United Kingdom and Ireland;\n- Developing and implementing strategic territory plan to ensure Shift exceeds its revenue objectives\n- Identifying and exploiting new opportunities and the right customer stakeholders;\n- Managing C-level relationships within the country's insurance ecosystem (federations, associations, clients, prospects, partners);\n- Independently and collaboratively strategize for solving deal-level challenges;\n- Working on and submitting proposals and contracts to customers.\n YOU'VE GOT WHAT IT TAKES IF YOU \n- Have at least 7 years of successful B2B experience selling large, complex enterprise-grade solutions;\n- Very strong network & understanding of the UK insurance ecosystem ;\n- Experience selling SaaS solutions would be preferred;\n- Have a proven track record of new business sales and evidence of winning and developing new accounts; selling of $300K and above across a multiyear contract;\n- You are at ease with, building/qualifying/closing own sales pipelines and mobilizing internal resources to support ongoing customer opportunities;\n- You thrive working in a fast pace environment and demonstrate a competitive, positive, winning attitude;\n- Have a solid understanding of demand creation, and a keen ability of negotiation skills;\n- Can tailor communication to the customer’s needs with confidence, and can effectively deliver memorable presentations leveraging storytelling skills;\n- Are a strategic thinker to systematically solve problems and hypothesize possible pain points and implicit needs;\n- Are effective at networking and can identify the right customer stakeholders and build connections quickly to drive consensus for deals;\n- Can manage multiple opportunities simultaneously.\n #LI-RH1 #LI-HYBRID \n To support our permanent, full time employees at every stage of their careers and lives, we provide a competitive total rewards and benefits package. Here are the global benefits we’d like to highlight: \n- Flexible remote and hybrid working options \n- Competitive Salary and a variable component tied to personal and company performance \n- Multiple Learning and Development opportunities, including Focus Fridays, a half-day each month to focus on learning and personal growth \n- Generous PTO and paid holidays \n- Mental health benefits  \n- 2 MAD Days per year (Make A Difference Days …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "21f1472c4461"
+  },
+  {
+   "title": "Account Manager",
+   "company": "Velde Groep bvba",
+   "location": "Kantoor:Melsele - Regio:Antwerpen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Kantoor-Melsele-Regio-Antwerpen-Velde-Groep-bvba--2257513-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-30",
+   "description": "Introductie\n Met een brede verhuurvloot en een full-service concept levert NENS Power stroom waar, wanneer en voor zo lang de klant die nodig heeft. Sinds september hoort NENS als specialist in grote vermogens bij de Locquet Groep. Locquet zet al jaren in op vergroening en brengt die kennis mee. Samen willen ze dé sterke en betrouwbare partner zijn voor elk tijdelijk energievraagstuk: stroom, licht en klimaat. Dat gebeurt volgens de ECO²-aanpak, ecologisch én economisch verstandig: minder diesel en CO₂, dezelfde prestaties. Voor jou betekent dat een breed aanbod en een sterk verhaal aan tafel.\n Jouw verantwoordelijkheden\n Jij brengt de oplossingen van NENS Power naar de haven, de petrochemie en de industrie rond Antwerpen. Bij extra nood aan elektrische stroom bellen ze jou. Je spreekt maintenance- en facility managers die zekerheid vragen, elektro-installateurs die een betrouwbare partner zoeken en sustainability managers die uitstoot willen verlagen. Je komt niet met een generator, maar met een oplossing: vaak hybride, zuiniger en stiller. Ook verwarming en koeling breng je actief ter sprake, want daar zijn dezelfde managers verantwoordelijk voor. Zo maak je NENS Power stap voor stap de energiepartner die de groep wil zijn: betrouwbaar, slim en steeds groener.\n Na een jaar  is de verschuiving zichtbaar. Naast de vertrouwde verhuurpartners zien we dat de verkoop aan eindgebruikers groeit. Steeds meer bedrijven kiezen rechtstreeks voor NENS Power. Dankzij jouw aanpak ligt er een duidelijke commerciële structuur en draag je bij aan de ambitie van NENS Power.\n Jouw profiel\n- Netwerk binnen de Haven (+)\n- Hunter\n- Doener\n- alenL NL-ENG\n- Technische affiniteit\n Ons aanbod\n Werken bij NENS Power betekent deel uitmaken van een ambitieus en groeiend bedrijf waar duurzaamheid, service en teamwork centraal staan. Je bent vooral op de baan, bij klanten in de haven, de petrochemie en de industrie. Op kantoor in Melsele ben je altijd welkom. Achter je staat een complete organisatie: projectsales, internal sales en de technische dienst regelen levering en service. Waar nodig springt ook het Locquet-team in Kruisem bij. Daarbij hoort ook een aantrekkelijk salarispakket met extra voordelen. Denk aan een hospitalisatieverzekering, gsm, laptop, bedrijfswagen, maaltijdcheques en ADV dagen.\n- Topspeler\n- Vrijheid\n- Kwaliteitspartner\n- Marktpotentie\n- Duurzaam bedrijf\n Geïnteresseerd?\n Past deze vacature bij jouw motivatie? Solliciteer dan snel via onderstaande knop. Heb je een vraag of wil je eerst meer weten? Neem dan contact op met Erwin (0479 360 111) of Veronik (0479 361 762).",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-30T10:20:29.453Z",
+    "location_class": "belgium"
+   },
+   "id": "90f45fe1a45f"
+  },
+  {
+   "title": "Accountmanager Energie & Laadoplossingen | WAGEN | NL/FR | Vlaanderen",
+   "company": "Manpower",
+   "location": "VILVOORDE, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-Energie-Laadoplossingen-WAGEN-NL-FR-Vlaanderen-VILVOORDE-Manpower--2257573-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "Manpower Office People is specialist in de rekrutering van bediendeprofielen. Wij gaan steeds voor de perfecte match tussen werkgever en sollicitant! \n Voor onze klant, een innovatieve speler actief binnen infrastructuur-, energie-, telecom- en mobiliteitsprojecten, zijn wij op zoek naar een Accountmanager Laadinfrastructuur, liefst met eletrotechnische achtergrond. \n Jouw verantwoordelijkheden\n Wat ga je doen als Accountmanager Laadinfrastructuur? \n- Je bouwt actief een klantenportefeuille uit bij bedrijven, parkingbeheerders, appartementsgebouwen, VME’s en overheden. \n- Je combineert prospectie met het onderhouden en verder uitbouwen van bestaande klantenrelaties. \n- Je analyseert de behoeften van klanten en adviseert hen over laadinfrastructuur, slim laad- en parkeerbeheer en energiebeheer. \n- Je begeleidt commerciële dossiers van A tot Z: van eerste contact en offerte tot onderhandelingen en contractondertekening. \n- Je denkt mee over financieringsoplossingen zoals Laadpaal-as-a-Service, huurkoop en concessies. \n- Je volgt trends en ontwikkelingen binnen elektrische mobiliteit en energiebeheer op en vertaalt deze naar nieuwe opportuniteiten. \n- Je werkt nauw samen met collega's van operations, administratie en marketing om projecten succesvol te realiseren. \n- Je rapporteert over commerciële resultaten, lopende dossiers en opportuniteiten aan het management. \n Jouw profiel\n Wat verwachten we van jou als Accountmanager Laadinfrastructuur? \n- Je beschikt over een bachelor- of masterdiploma, bij voorkeur in een commerciële of economische richting. \n- Je hebt ervaring binnen sales of business development. \n- Je hebt bij voorkeur een elektrotechnische achtergrond of een sterke affiniteit met energie, elektrische mobiliteit en technische projecten. \n- Je hebt een uitgesproken commerciële drive en ziet opportuniteiten waar anderen ze missen. \n- Je bent een sterke communicator en onderhandelaar. \n- Je werkt klantgericht, ondernemend en neemt graag initiatief. \n- Je spreekt vlot Nederlands en Frans. Kennis van Engels is een plus. \n- Je werkt vlot met Microsoft 365 en CRM-systemen . \n- Je verplaatst je graag naar klanten verspreid over Vlaanderen. \n Ons aanbod\n Wat bieden wij jou als Accountmanager Laadinfrastructuur? \n- Een aantrekkelijk salarispakket met: \n- Bedrijfswagen en tankkaart \n- Groepsverzekering \n- Hospitalisatieverzekering \n- €250 ecocheques per jaar \n- Maaltijdcheques van €6 per gewerkte dag \n- Laptop en gsm \n- 12 ADV-dagen \n- Een uitdagende functie binnen een vooruitstrevende organisatie die mee bouwt aan de toekomst van elektrische mobiliteit. \n- Impactvolle projecten rond duurzame mobiliteit en energieoplossingen. \n- Een ondernemende werkomgeving met ruimte voor initiatief, verantwoordelijkheid en autonomie. \n- Samenwerking met ervaren collega's in een enthousiast en professioneel team. \n- Mogelijkheden om te groeien, bij te leren en je talenten verder te ontwikkelen. \n Interesse in deze uitdaging als Accountmanager Laadinfrastructuur? Stel je nu kandidaat online of via office.vlaamsbrabantOP@manpower.be . \n Meer info? Bel 028081054.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-31T00:58:26.863Z",
+    "location_class": "belgium"
+   },
+   "id": "2c25c634f1e2"
+  },
+  {
+   "title": "AccountManager Verfmateriaal België",
+   "company": "Sales Talents",
+   "location": "Maasmechelen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--AccountManager-Verfmateriaal-Belgie-Maasmechelen-Sales-Talents--2257512-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-30",
+   "description": "Onze partner is een wereldwijd gerenommeerde producent van professionele apparatuur voor het verwerken, verpompen en verspuiten van vloeistoffen. Hun oplossingen worden dagelijks gebruikt door professionele schilders, aannemers en industriële bedrijven over de hele wereld. Vanuit het Europese hoofdkantoor in Limburg worden de activiteiten voor Europa, het Midden-Oosten en Afrika ondersteund. Innovatie, kwaliteit en klantgerichtheid vormen al jarenlang de basis van hun succes. Binnen de bouwsector zijn ze marktleider in hoogwaardige verfspuittoestellen en applicatieoplossingen die professionals helpen sneller, efficiënter en kwalitatief beter te werken.\n Jouw verantwoordelijkheden\n Als National Dealer Manager ben je verantwoordelijk voor het onderhouden, ondersteunen en verder uitbouwen van het Belgische dealernetwerk. Je werkt nauw samen met distributeurs, verfgroothandels en gespecialiseerde vakhandelaars. Door opleidingen, demonstraties en coaching zorg je ervoor dat zij de oplossingen optimaal kennen, aanbevelen en verkopen. Je bent geen klassieke hunter, maar wel een echte netwerkbouwer en ambassadeur van het merk.\n Jouw verantwoordelijkheden \n- Uitbouwen en onderhouden van langdurige relaties met dealers en distributeurs in heel België.\n- Fungeren als commercieel aanspreekpunt voor bestaande partners.\n- Ondersteunen van dealers bij commerciële acties en marktontwikkeling.\n- Verhogen van de zichtbaarheid en aanwezigheid van het merk binnen het distributienetwerk.\n- Geven van producttrainingen aan dealerteams en verkopers.\n- Begeleiden van toonbankmedewerkers en commerciële teams.\n- Overbrengen van technische productkennis op een toegankelijke manier.\n- Verhogen van de verkoopresultaten door coaching en ondersteuning.\n- Organiseren van demo's en opendeurdagen.\n- Demonstreren van producten aan professionele eindgebruikers.\n- Ondersteunen van beurzen, vakdagen en evenementen.\n- Actief promoten van nieuwe technologieën en toepassingen.\n- Bieden van eerstelijns technisch advies.\n- Helpen bij vragen rond de installatie en het gebruik van toestellen.\n- Samenwerken met technische specialisten wanneer diepgaandere ondersteuning nodig is.\n- Signaleren van commerciële opportuniteiten.\n- Opvolgen van marktevoluties en concurrentieactiviteiten.\n- Delen van inzichten met sales- en marketingteams.\n- Bijdragen aan de verdere groei van het distributienetwerk.\n Jouw profiel\n Wie zoeken we? \n Je bent iemand die graag relaties uitbouwt en energie krijgt van het ondersteunen van klanten en partners. Je combineert technische interesse met commerciële vaardigheden en voelt je thuis in een omgeving waar autonomie en verantwoordelijkheid centraal staan.\n Jouw profiel \n- Bachelor denkniveau of gelijkwaardig door ervaring.\n- Eerste ervaring in een technische commerciële functie.\n- Affiniteit met bouw, afwerking, schilderwerken, tools of technische producten binnen de verfwereld.\n- Ervaring met distributie- of dealernetwerken is een mooie troef.\n- Sterke communicatieve en presentatievaardigheden.\n- Hands-on ingesteld en niet bang om zelf een demonstratie te geven.\n- Zelfstandig en organisatorisch sterk.\n- Stressbestendig en flexibel.\n- Bereid om regelmatig op de baan te zijn in heel België.\n Talen:\n- Nederlands: vloeiend.\n- Frans: professioneel gesprek kunnen voeren.\n- Engels: goede basis voor internationale communicatie en opleidingen.\n Ons aanbod\n Verloning \n- Competitief salaris afgestemd op ervaring tussen €3500 en €5000\n- Jaarlijkse bonus tot 20% van het  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-30T10:11:17.867Z",
+    "location_class": "belgium"
+   },
+   "id": "69fd0e47432b"
+  },
+  {
+   "title": "Accountmanager - bouwmaterialen Oost-Vlaanderen",
+   "company": "Manpower",
+   "location": "GENT, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-bouwmaterialen-Oost-Vlaanderen-GENT-Manpower--2254203-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-22",
+   "description": "Account Manager Bouw | Regio Oost-Vlaanderen\n Ben je commercieel sterk, voel je je thuis in de bouwsector en haal je energie uit het uitbouwen van duurzame klantenrelaties? Voor een gevestigde speler binnen de distributie van bouwmaterialen zoeken we een Account Manager die het commerciële netwerk in Oost-Vlaanderen verder versterkt.\n Jouw verantwoordelijkheden\n In deze rol combineer je relatiebeheer met actieve business development. Je wordt verantwoordelijk voor een eigen klantenportefeuille en fungeert als sparringpartner voor professionele klanten binnen de bouwsector.\n Je bent regelmatig op de baan en bezoekt aannemers, dakwerkers en andere vakprofessionals om hun projecten en noden te bespreken. Dankzij jouw marktkennis en commerciële flair weet je opportuniteiten tijdig te detecteren en om te zetten in concrete resultaten.\n Je takenpakket bestaat onder andere uit:\n- Het onderhouden en verder ontwikkelen van bestaande klantenrelaties. \n- Het actief identificeren van nieuwe commerciële opportuniteiten binnen jouw regio. \n- Het begeleiden van klanten van advies tot offerte en uiteindelijke samenwerking. \n- Het uitwerken en onderhandelen van offertes op maat van de klant. \n- Het opvolgen van lopende dossiers en bouwprojecten. \n- Het nauw samenwerken met interne collega's om een optimale dienstverlening te garanderen. \n- Het analyseren van marktontwikkelingen en inspelen op nieuwe trends en opportuniteiten. \n- Het realiseren van commerciële doelstellingen en bijdragen aan de verdere groei van de organisatie. \n Jouw profiel\n Je bent een gedreven commercieel talent dat zich comfortabel voelt in een technische omgeving en graag langdurige relaties opbouwt.\n Daarnaast beschik je over:\n- Relevante ervaring in een commerciële buitendienstfunctie. \n- Ervaring binnen de bouwsector of een sterke affiniteit met bouwmaterialen. \n- Een bestaand netwerk binnen de professionele bouwmarkt is een belangrijke troef. \n- Een klantgerichte en professionele aanpak. \n- Sterke communicatieve en onderhandelingsvaardigheden. \n- Een ondernemende mentaliteit en een hands-on ingesteldheid. \n- Technisch inzicht en het vermogen om klanten oplossingsgericht te adviseren. \n- Doorzettingsvermogen, commerciële drive en een resultaatgerichte mindset. \n- Een rijbewijs B. \n Ons aanbod\n Je komt terecht bij een financieel gezonde en groeiende onderneming waar ondernemerschap, samenwerking en klantgerichtheid centraal staan. Je krijgt de nodige autonomie om je regio verder uit te bouwen en kan rekenen op de ondersteuning van een ervaren intern team.\n Daartegenover staat een aantrekkelijk verloningspakket met onder meer:\n- Een vast contract van onbepaalde duur.\n- Een competitief salaris aangevuld met extralegale voordelen.\n- Bedrijfswagen met tankkaart of laadoplossing.\n- Laptop, smartphone en abonnement.\n- Maaltijdcheques.\n- Hospitalisatie- en groepsverzekering.\n- Extra verlofdagen bovenop de wettelijke vakantie.\n- Mogelijkheid tot fietsleasing.\n- Opleidings- en ontwikkelingsmogelijkheden.\n- Een warme en no-nonsense werksfeer waar initiatief gewaardeerd wordt.\n Klaar om jouw commerciële talent in te zetten binnen een sterke speler in de bouwsector? Dan maken we graag kennis met jou. \n Herken je jezelf in bovenstaand profiel? Stuur jouw CV t.a.v. Emma via onderstaande knop of bel ons op het nummer 0496 52 42 60\nSchrijf je meteen ook in op onze Manpower website voor een vlotte verwerking van jouw kandidatuur \n Alle kandidaturen worden met de nodige discretie behartigd en onze …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-01T08:30:32.59Z",
+    "location_class": "belgium"
+   },
+   "id": "1b5a4f545710"
+  },
+  {
+   "title": "Business Development & Account Manager",
+   "company": "The Adecco Group",
+   "location": "Dilbeek, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Business-Development-Account-Manager-Dilbeek-The-Adecco-Group--2257625-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "Introductie\n 50% hunting. 50% farming. 100% commercieel ondernemerschap. \n Nieuwe klanten aantrekken én bestaande klanten laten groeien? Bij Adecco Career Center krijg je de ruimte om beide te doen.\n We zoeken een commerciële professional die graag deuren opent, opportuniteiten creëert en duurzame klantenrelaties uitbouwt.\n Je combineert actieve B2B-prospectie met het verder ontwikkelen van bestaande klanten. Je begrijpt de noden van bedrijven en vertaalt die naar commerciële oplossingen binnen het aanbod van Adecco.\n Geen sales om de sales, maar partnerships bouwen en resultaten realiseren.\n Wat ga je doen? \n Je combineert twee belangrijke commerciële verantwoordelijkheden:\n Hunting – Nieuwe klanten aantrekken \n- Je prospecteert actief via telefoon, netwerken, klantenbezoeken en andere kanalen.\n- Je identificeert potentiële klanten en brengt hun behoeften in kaart.\n- Je overtuigt decision makers van de meerwaarde van Adecco.\n- Je voert commerciële gesprekken en onderhandelingen en sluit nieuwe samenwerkingen af.\n- Je bouwt een sterke commerciële pipeline uit.\n Farming – Bestaande klanten laten groeien \n- Je beheert en ontwikkelt je klantenportefeuille.\n- Je bouwt duurzame relaties op en groeit uit tot een vertrouwde gesprekspartner.\n- Je detecteert bijkomende commerciële opportuniteiten.\n- Je speelt proactief in op toekomstige behoeften van klanten.\n- Je volgt klantentevredenheid en commerciële resultaten op.\n Je werkt nauw samen met interne teams om klanten de juiste oplossingen te bieden en rapporteert over je commerciële activiteiten en resultaten.\n Wie zoeken we? \n We zoeken iemand met commerciële drive, initiatief en doorzettingsvermogen.\n- Je hebt ervaring in B2B-sales, business development of accountmanagement.\n- Actieve prospectie geeft je energie en je durft nieuwe klanten te benaderen.\n- Je bent sterk in communicatie, overtuigen en onderhandelen.\n- Je denkt commercieel en resultaatgericht.\n- Je bouwt gemakkelijk duurzame klantenrelaties op.\n- Je werkt zelfstandig, neemt initiatief en gaat doelgericht te werk.\n- Je spreekt en schrijft vlot Nederlands en Frans.\n- Je beschikt over een rijbewijs B.\n Een bachelor- of masterdiploma is mooi meegenomen, maar je commerciële ervaring en ingesteldheid zijn doorslaggevend.\n Ons aanbod\n What's in it for you? \n- Een vast contract met aantrekkelijk loonpakket en bonusregeling.\n- Bedrijfswagen met tankkaart.\n- Maaltijdcheques.\n- Laptop en mobiel abonnement.\n- Groeps- en hospitalisatieverzekering.\n- 20 wettelijke verlofdagen + 12 ADV-dagen.\n- Opleidingen, coaching en doorgroeimogelijkheden.\n Je krijgt vertrouwen, verantwoordelijkheid en de vrijheid om je eigen commerciële aanpak te ontwikkelen binnen een internationale HR-organisatie.\n Waarom Adecco? \n Je maakt deel uit van The Adecco Group, een internationale organisatie met uitgebreide expertise in HR en workforce solutions.\n Je combineert de slagkracht van een sterke organisatie met de ruimte om zelf commerciële opportuniteiten te creëren en klanten verder te helpen groeien\n Klaar voor jouw volgende commerciële uitdaging?\n Wil jij nieuwe klanten overtuigen én bestaande partnerships naar een hoger niveau tillen?\n Solliciteer vandaag nog en ontdek jouw mogelijkheden binnen Adecco Career Center.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-31T10:33:42.327Z",
+    "location_class": "belgium"
+   },
+   "id": "39a5bd0cdfa7"
+  },
+  {
+   "title": "Account Manager B2B Buitendienst | Gent & Waasland",
+   "company": "HeadCount",
+   "location": "Gent, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-B2B-Buitendienst-Gent-Waasland-Gent-HeadCount--2257549-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-30",
+   "description": "Een eigen klantenportefeuille in Limburg, een intensieve salesopleiding en persoonlijke begeleiding vanaf dag één. \n Werk je vandaag in inside sales, commerciële ondersteuning of de buitendienst en wil je zelf meer verantwoordelijkheid opnemen voor je klanten? Als Account Manager B2B Buitendienst bouw je een bestaande portefeuille uit in Gent en het Waasland. Je vertrekt van thuis naar je klanten. Een intern belteam verzorgt de prospectiecalls en plant afspraken met bedrijven die interesse tonen.\n Jouw verantwoordelijkheden\n Wat ga je doen? \n- Bestaande klanten verder helpen. Ongeveer 4 op de 5 klantbezoeken zijn bij bedrijven uit je portefeuille. Samen bekijk je hoe de dienstverlening loopt, welke vragen er spelen en waar je de samenwerking kunt uitbreiden.\n- Nieuwe klanten winnen. De afspraken bij nieuwe klanten krijg je van het intern belteam. Tijdens het bezoek breng je de noden in kaart, werk je een voorstel uit voor dienstverlening en volg je de offerte op tot aan het akkoord.\n- Afspraken waarmaken. Heldere offertes en correcte dossiers helpen je collega's om uit te voeren wat je hebt afgesproken. Loopt iets anders dan gepland, dan schakel je de juiste mensen in en volg je op tot het voor de klant geregeld is.\n Jouw eerste jaar als accountmanager \n Vanaf dag 1 krijg je persoonlijke begeleiding van een salesmanager die al 30 jaar bij de organisatie werkt en het vak, de klanten en de interne werking door en door kent. Voor je eerste maand ligt er een opleidingstraject klaar. Vanaf de tweede maand voer je zelf klantgesprekken en krijg je gerichte feedback van je salesmanager en salescoach.\n Het eerste jaar vraagt extra inzet. Terwijl je je klanten leert kennen, bouw je een verkoopritme op en krijg je de interne processen in de vingers. Een offerte vraagt soms meerdere rondes terwijl je andere dossiers en bezoeken doorlopen. Met feedback en begeleiding leer je prioriteiten stellen en bijsturen. Zo leg je een stevige basis voor verdere groei in accountmanagement of andere commerciële rollen.\n Jouw profiel\n Wat breng je mee? \n- Een eerste stabiele werkervaring van 5 jaar waarin je verantwoordelijkheid opnam voor klanten, offertes of dossiers. Dat kan in inside sales, commerciële ondersteuning, klantendienst, buitendienst of een aanverwante functie.\n- Een bewuste keuze voor B2B-sales. Een deal sluiten geeft je energie, net als een opgelost klantprobleem en een dossier dat klopt.\n- Minstens bachelorniveau. Ook wanneer meerdere processtappen en diensten samenkomen, houd je overzicht en zoek je gericht naar een oplossing.\n- Zeer goede kennis Nederlands\n Ons aanbod\n Wat krijg je? \n Een bedrijfswagen, een vast brutoloon met variabele vergoeding, maaltijd- en ecocheques, een eindejaarspremie, een hospitalisatieverzekering, een laptop en een gsm.\n Een uitgebreid opleidingsaanbod, coaching op maat en op lange termijn groeimogelijkheden indien gewenst.\n Interesse? Stel je online kandidaat en gaan we graag met jou in gesprek!\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in via de onderstaande knop.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-30T15:09:56.19Z",
+    "location_class": "belgium"
+   },
+   "id": "c46a47a21cca"
+  },
+  {
+   "title": "Account Manager B2B Buitendienst | Limburg",
+   "company": "HeadCount",
+   "location": "Limburg, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-B2B-Buitendienst-Limburg-Limburg-HeadCount--2257559-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-30",
+   "description": "Account Manager B2B Buitendienst |Limburg \n Een eigen klantenportefeuille in Limburg, een intensieve salesopleiding en persoonlijke begeleiding vanaf dag één. \n Werk je vandaag in inside sales, commerciële ondersteuning of de buitendienst en wil je zelf meer verantwoordelijkheid opnemen voor je klanten? Als Account Manager B2B Buitendienst bouw je een bestaande portefeuille uit in de regio Limburg. Je vertrekt van thuis naar je klanten. \n Jouw verantwoordelijkheden\n Als Account Manager B2B Buitendienst bouw je een bestaande portefeuille uit in regio Limburg. Je vertrekt van thuis naar je klanten. Een intern belteam verzorgt de prospectiecalls en plant afspraken met bedrijven die interesse tonen.\n Wat ga je doen?\n- Bestaande klanten verder helpen: Ongeveer 4 op de 5 klantbezoeken zijn bij bedrijven uit je portefeuille . Samen bekijk je hoe de dienstverlening loopt, welke vragen er spelen en waar je de samenwerking kunt uitbreiden.\n- Nieuwe klanten winnen: De afspraken bij nieuwe klanten krijg je van het intern belteam. Tijdens het bezoek breng je de noden in kaart, werk je een voorstel uit voor dienstverlening en volg je de offerte op tot aan het akkoord.\n- Afspraken waarmaken: Heldere offertes en correcte dossiers helpen je collega's om uit te voeren wat je hebt afgesproken. Loopt iets anders dan gepland, dan schakel je de juiste mensen in en volg je op tot het voor de klant geregeld is.\n Jouw eerste jaar als accountmanager \n Vanaf dag 1 krijg je persoonlijke begeleiding van een salesmanager die al 30 jaar bij de organisatie werkt en het vak, de klanten en de interne werking door en door kent. Voor je eerste maand ligt er een opleidingstraject klaar. Vanaf de tweede maand voer je zelf klantgesprekken en krijg je gerichte feedback van je salesmanager en salescoach.\n Het eerste jaar vraagt extra inzet. Terwijl je je klanten leert kennen, bouw je een verkoopritme op en krijg je de interne processen in de vingers. Een offerte vraagt soms meerdere rondes terwijl je andere dossiers en bezoeken doorlopen. Met feedback en begeleiding leer je prioriteiten stellen en bijsturen. Zo leg je een stevige basis voor verdere groei in accountmanagement of andere commerciële rollen.\n Jouw profiel\n Wat breng je mee? \n- Een eerste stabiele werkervaring van 5 jaar waarin je verantwoordelijkheid opnam voor klanten, offertes of dossiers. Dat kan in inside sales, commerciële ondersteuning, klantendienst, buitendienst of een aanverwante functie.\n- Een bewuste keuze voor B2B-sales. Een deal sluiten geeft je energie, net als een opgelost klantprobleem en een dossier dat klopt.\n- Minstens bachelorniveau. Ook wanneer meerdere processtappen en diensten samenkomen, houd je overzicht en zoek je gericht naar een oplossing.\n- Zeer goede kennis Nederlands\n Ons aanbod\n Wat krijg je? \n Een bedrijfswagen, een vast brutoloon met variabele vergoeding, maaltijd- en ecocheques, een eindejaarspremie, een hospitalisatieverzekering, een laptop en een gsm.\n Een uitgebreid opleidings- en coachingtraject\n Interesse? Stel je online kandidaat en gaan we graag met jou in gesprek!\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in via de onderstaande knop.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-30T15:56:26.627Z",
+    "location_class": "belgium"
+   },
+   "id": "a9e0cb926560"
+  },
+  {
+   "title": "Account Manager B2B Buitendienst | Antwerpen",
+   "company": "HeadCount",
+   "location": "Antwerp, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-B2B-Buitendienst-Antwerpen-Antwerp-HeadCount--2257568-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-11-30",
+   "description": "Account Manager B2B Buitendienst |Antwerpen \n Een eigen klantenportefeuille in Antwerpen, een intensieve salesopleiding en persoonlijke begeleiding vanaf dag één. \n Werk je vandaag in inside sales, commerciële ondersteuning of de buitendienst en wil je zelf meer verantwoordelijkheid opnemen voor je klanten? Als Account Manager B2B Buitendienst bouw je een bestaande portefeuille uit in Antwerpen. Je vertrekt van thuis naar je klanten.\n Jouw verantwoordelijkheden\n Wat ga je doen? \n- Bestaande klanten verder helpen. Ongeveer 4 op de 5 klantbezoeken zijn bij bedrijven uit je portefeuille. Samen bekijk je hoe de dienstverlening loopt, welke vragen er spelen en waar je de samenwerking kunt uitbreiden.\n- Nieuwe klanten winnen. De afspraken bij nieuwe klanten krijg je van het intern belteam. Tijdens het bezoek breng je de noden in kaart, werk je een voorstel uit voor dienstverlening en volg je de offerte op tot aan het akkoord.\n- Afspraken waarmaken. Heldere offertes en correcte dossiers helpen je collega's om uit te voeren wat je hebt afgesproken. Loopt iets anders dan gepland, dan schakel je de juiste mensen in en volg je op tot het voor de klant geregeld is.\n Jouw eerste jaar als accountmanager \n Vanaf dag 1 krijg je persoonlijke begeleiding van een salesmanager die al 30 jaar bij de organisatie werkt en het vak, de klanten en de interne werking door en door kent. Voor je eerste maand ligt er een opleidingstraject klaar. Vanaf de tweede maand voer je zelf klantgesprekken en krijg je gerichte feedback van je salesmanager en salescoach.\n Het eerste jaar vraagt extra inzet. Terwijl je je klanten leert kennen, bouw je een verkoopritme op en krijg je de interne processen in de vingers. Een offerte vraagt soms meerdere rondes terwijl je andere dossiers en bezoeken doorlopen. Met feedback en begeleiding leer je prioriteiten stellen en bijsturen. Zo leg je een stevige basis voor verdere groei in accountmanagement of andere commerciële rollen.\n Jouw profiel\n Wat breng je mee? \n- Een eerste stabiele werkervaring van 5 jaar waarin je verantwoordelijkheid opnam voor klanten, offertes of dossiers. Dat kan in inside sales, commerciële ondersteuning, klantendienst, buitendienst of een aanverwante functie.\n- Een bewuste keuze voor B2B-sales. Een deal sluiten geeft je energie, net als een opgelost klantprobleem en een dossier dat klopt.\n- Minstens bachelorniveau. Ook wanneer meerdere processtappen en diensten samenkomen, houd je overzicht en zoek je gericht naar een oplossing.\n- Zeer goede kennis Nederlands\n Ons aanbod\n Wat krijg je? \n Een bedrijfswagen, een vast brutoloon met variabele vergoeding, maaltijd- en ecocheques, een eindejaarspremie, een hospitalisatieverzekering, een laptop en een gsm.\n Een uitgebreid opleidings- en coachingtraject.\n Interesse? Stel je online kandidaat en gaan we graag met jou in gesprek!",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-30T17:55:38.543Z",
+    "location_class": "belgium"
+   },
+   "id": "753e0f327b0c"
+  }
+ ]
+}
