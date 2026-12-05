@@ -1,0 +1,93 @@
+[
+ {
+  "id": "b0ebb0bbdc32",
+  "keep": false,
+  "drop_reason": "Switzerland-based, not Belgium"
+ },
+ {
+  "id": "2649c3347c73",
+  "keep": true,
+  "drop_reason": "",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 2,
+   "aspirations": 2,
+   "pay": 2,
+   "location": 2
+  },
+  "ote_low": 110000,
+  "ote_high": 150000,
+  "pay_confidence": "rough guess",
+  "why": "Named healthcare/pharma accounts in Belgium selling enterprise data storage via channel partners, close to his IT infrastructure and hybrid cloud background; remote anywhere in Belgium.",
+  "risk": "Asks for an existing Belgian healthcare network, public tender experience and Dutch/French/English fluency; he has none of the sector network and French is only conversational."
+ },
+ {
+  "id": "ccc61cea6ead",
+  "keep": false,
+  "drop_reason": "France-based role, Belgium eligibility not confirmed"
+ },
+ {
+  "id": "74a9bbdd6312",
+  "keep": true,
+  "drop_reason": "",
+  "bucket": "A",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 2,
+   "aspirations": 3,
+   "pay": 2,
+   "location": 2
+  },
+  "ote_low": 110000,
+  "ote_high": 150000,
+  "pay_confidence": "good estimate",
+  "why": "Brussels-based Specialist AE selling Salesforce Data 360 into Belgian enterprise accounts; builds technical depth in data/AI on top of his enterprise quota record.",
+  "risk": "Specialist overlay role at a US vendor; likely wants more than 4 years and SaaS/CRM experience, a step away from his infrastructure background; Brussels commute."
+ },
+ {
+  "id": "2563a2069da4",
+  "keep": false,
+  "drop_reason": "Germany-based, not Belgium"
+ },
+ {
+  "id": "851f5be2801e",
+  "keep": false,
+  "drop_reason": "fruit distribution, not tech; below pay floor"
+ },
+ {
+  "id": "0f34f38492f4",
+  "keep": false,
+  "drop_reason": "office supplies field sales, Limburg; below floor"
+ },
+ {
+  "id": "846ae8db57f2",
+  "keep": false,
+  "drop_reason": "Gent location, unnamed scale-up with unverifiable funding; pay unknown"
+ },
+ {
+  "id": "540d1c5501f9",
+  "keep": false,
+  "drop_reason": "flooring, not tech; below floor"
+ },
+ {
+  "id": "e8362e5ad6ff",
+  "keep": false,
+  "drop_reason": "Gent location, unnamed scale-up with unverifiable funding; pay unknown"
+ },
+ {
+  "id": "c71f13180b34",
+  "keep": false,
+  "drop_reason": "PTC reseller via recruiter; below-floor likely, not bucket A/B"
+ },
+ {
+  "id": "bf3abca9fd06",
+  "keep": false,
+  "drop_reason": "pet food ingredients, not tech"
+ },
+ {
+  "id": "d157ca47a9a5",
+  "keep": false,
+  "drop_reason": "includes people management; Hasselt"
+ }
+]

@@ -1,0 +1,495 @@
+{
+ "stats": {
+  "date": "2026-12-05",
+  "run_id": 13,
+  "collected": 10592,
+  "unique": 8145,
+  "already_known": 49,
+  "new_after_filter": 13,
+  "pending_for_scoring": 13,
+  "drop_reasons": {
+   "title not a target role": 3878,
+   "title excluded": 3159,
+   "location outside target": 1038,
+   "location not confirmed as Belgium/remote-Europe": 5,
+   "requires 8+ years": 2,
+   "requires 10+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Account Director, Switzerland",
+   "company": "Onestream",
+   "location": "",
+   "url": "https://www.arbeitnow.ch/jobs/companies/onestream/account-director-switzerland-464665",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-02",
+   "description": "At OneStream, we're on a mission to empower every Finance organization and professional to exceed their potential. Our global teams span continents, cultures, and time zones, united by a shared purpose as we build the operating system for modern Finance and help organizations move with greater speed, clarity, and confidence.\n That mission comes to life through our people. Behind every innovation, customer success, and milestone are talented people working together to make a difference. That's  why  we're  looking for people who are  bold enough to think big, authentic in how they lead and collaborate, curious about  what's  possible, and committed to delivering results. \n Want a closer look before you apply? Explore our Careers site to learn more about our people, culture, and benefits.\n Summary \n The Account Director is responsible for the sale of OneStream SaaS solutions within a specified territory.\nOneStream is looking for an experienced, proactive sales professional to manage and grow existing customer relationships through subscription renewals and expansion, uplifts and cross-selling of additional solutions. The role will be responsible for strategic planning and account management across a designated sales territory and will be expected to take full ownership within this territory. Account Directors are to successfully retain and grow the existing solution footprint and meet and ideally exceed assigned quota. The ideal candidate will have a strong understanding of SaaS sales and a proven track record in sales within an existing account base.\n Primary Duties & Responsibilities \n- Opportunity Identification: Proactively identify new sales opportunities within the existing customer base by understanding their evolving needs and challenges and OneStream’s value proposition.\n- Upselling and Cross-Selling: Introduce additional products or services that meet the evolving needs of our customers, driving upsell and cross-sell opportunities.\n- Internal Reporting: CRM knowledge transfer, sales pipeline management, and proposal preparation.\n- Self-Sourced Pipeline: Grow pipeline via direct efforts / prospecting, as well as via business partners such as Customer Success, Business Development, Marketing, and Alliances.\n- Be Business Partner to your Customers: Provide proactive and consultative guidance that will add value to their business objectives, ensuring high retention and net revenue growth for OneStream. This is executed by developing a thorough understanding of your customers' position in the market, their product/service, points of difference and competitive landscape.\n- Position OneStream: Articulately and effectively convey the OneStream value proposition via written, virtual and in-person presentations, by leveraging custom business cases, marketing assets and customer success stories.\n- Enable your Customer Champions: Prepare joint business cases that align prospects and customers’ business objectives with OneStream’s solutions and value proposition and leverage them in sales cycles to establish and build alignment to support revenue generation.\n- Achieve sales targets: Develop and execute business plans to achieve sales targets.\n- Accurately track and forecast sales opportunities.\n- Grow pipeline via direct efforts / prospecting, as well as via business partners such as Customer Success, Business Development, Marketing, and Alliances.\n- Ensure timely and accurate knowledge transfer across internal teams, such as Business Develo …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "b0ebb0bbdc32"
+  },
+  {
+   "title": "Account Executive, Healthcare (BeLux)",
+   "company": "Pure Storage",
+   "location": "Remote, Belgium (Remote - Belgium)",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8385354",
+   "source": "greenhouse:purestorage",
+   "remote": "remote",
+   "posted": "2026-12-02",
+   "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.\n This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.\n THE ROLE \n As a senior Account Executive, you'll lead Everpure's growth in the Belgian healthcare and pharmaceutical market. You will own a focused portfolio of named accounts covering Belgium's hospitals and university hospitals, together with leading pharmaceutical companies, and run the full sales cycle from prospecting to close. This is a unique opportunity to build long-term relationships across a sector you already know well, working with customers and partners to solve complex data challenges in healthcare.\n WHAT YOU'LL DO \n- Lead the full sales cycle across your named healthcare and pharma accounts, directing pursuit teams and executing strategic account plans to win new business and expand existing relationships.\n- Navigate Belgian public procurement, from RFPs and tenders to the purchasing agreements hospitals buy through, positioning Everpure early and effectively.\n- Drive revenue growth by actively prospecting, building a robust pipeline and consistently exceeding your sales quota.\n- Develop and maintain strong relationships with IT and business leaders across hospitals, university hospitals and pharma, positioning Everpure as a trusted advisor and long-term partner.\n- Collaborate closely with our channel partners to use their networks and expertise in the Belgian healthcare market and maximise sales opportunities.\n WHAT YOU BRING \n- An active network across Belgian healthcare, with established relationships in hospitals, university hospitals and/or pharmaceutical companies.\n- Proven experience selling into healthcare, including a strong understanding of Belgian public procurement, RFP processes and the purchasing agreements that hospitals use.\n- Proven enterprise sales experience in direct and indirect sales environments, with a track record of exceeding quota.\n- Expertise in prospecting, account planning and relationship building with stakeholders at all levels of an organisation.\n- Experience working with channel partners and a strong understanding of how to use these relationships to drive sales and market penetration.\n- A deep understanding of modern data centre architecture.\n- Fluency in Dutch, French and English.\n- This role is remote and can be based anywhere in Belgium, with regular travel to customers and partners.\n #LI-REMOTE\n WHAT YOU CAN EXPECT FROM US: \n- Innovation : We celebrate those who think critically, like a challenge, and aspire to be trailblazers.\n- Growth : We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!\n- Team : We build each other up and set aside ego for the greater good.\n And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and …[truncated]",
+   "bucket": "B",
+   "industry": "storage infrastructure (public, non-F500)",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "2649c3347c73"
+  },
+  {
+   "title": "Account Executive - Greenfield - France",
+   "company": "Coreweaveu",
+   "location": "",
+   "url": "https://www.arbeitnow.fr/jobs/companies/coreweaveu/account-executive-greenfield-france-442629",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-03",
+   "description": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at  www.coreweave.com . \n We're proud to be a Living Wage accredited Employer.\n What You’ll Do: \n CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence - from “metal to models”. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance and best-in-class AI developer tools, to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025.\n What You’ll Do: \nAn Enterprise Account Executive at CoreWeave is a quota carrying, enterprise software sales position responsible for meeting and exceeding goals through generating and closing new opportunities while increasing awareness of CoreWeave in the marketplace.\n About the role: \n Role and Responsibilities\n- Drive new business into the Nordics and Benelux Enterprise & AI Native territories\n- Develop and implement a sales strategy aligned to regional and industry needs to help drive awareness, engagement and growth\n- Focused pipeline generation on defined top target accounts/sub-sectors\n- Collaborating with technology ecosystem and alliance partners to accelerate new opportunity discovery\n- Manage opportunities through the sales cycle from initial inquiry/outbound interaction through to forecasted pipeline\n- Meet quarterly and annual revenue objectives for territory, whilst reporting on sales, activities, progress on a regular basis through CRM and sales forecasting tools\n Who You Are: \n We are looking for motivated, focused, and coachable sales professionals with experience across the full spectrum of the software sales cycle – prospecting, defining and articulating value proposition, pilot process management, business case development, negotiation and closing.\n Requirements\n- 5+ years of progressive SaaS or infrastructure sales experience\n- Consistent track record of success in closing business\n- Excellent negotiation, analytical, financial, and organizational capabilities. Able to thrive in an evolving, entrepreneurial structure and environment\n- Outstanding verbal and written communication skills\n- Ability to work at both a tactical and strategic level\n- Must possess a can-do, self-starter mentality in a highly collaborative atmosphere\n- Competence leveraging value selling frameworks such as Command of the Message and forecasting methodologies such as MEDDPICC\n Preferred: \n- Experience selling to AI/ML leaders and builders\n Wondering if you’re a good fit? We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you aren't a 100% skill or experience match. Here are a few qualities we’ve found compatible with our team. If some of this describes you, we’d love to talk.  \n- You love to help individuals and organizations be successful utiliz …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "ccc61cea6ead"
+  },
+  {
+   "title": "Specialist Account Executive - Data360",
+   "company": "Salesforce",
+   "location": "Belgium - Brussels",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Belgium---Brussels/Specialist-Account-Executive---Data360_JR367862",
+   "source": "workday:salesforce",
+   "remote": "unknown",
+   "posted": "2026-11-26",
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. \n Job Category \nSales \n Job Details \n About Salesforce \n Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\n Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\n About the Opportunity \n Our flagship innovation, Salesforce Data 360 (Data Cloud), harnesses the power of real-time data to build a unified Customer 360 view. It enables highly personalized communication that drives loyalty and engagement across every customer touchpoint—serving as the essential data foundation for enterprise AI and Agentforce.\n As Data 360 continues its rapid expansion in the Belgian market, this is a uniquely attractive position where you can gain end-to-end commercial experience with a high-growth product—from early market adoption through to scale and maturity. Because the go-to-market playbook in Belgium is actively evolving, you will have the autonomy to bring your own entrepreneurial ideas and territory plans to life. Backed by significant executive visibility and active investment in product development and regional marketing, success in this role will be a defining milestone in your career.\n Job Description \n At Salesforce, we are the Customer Company, inspiring the future by helping organizations transform their businesses through AI + Data + CRM. Guided by our core values, we help companies across all industries forge new paths and connect with their customers in entirely new ways.\n We are seeking top sales talent to join our Brussels-based team as a Data Cloud Specialist Account Executive for Belgium (with potential collaboration across the broader Belux region). Your role is vital in driving revenue growth and nurturing lasting relationships across Belgian enterprise and commercial accounts.\n What is a Specialist AE? \n While a core Salesforce Account Executive (AE) focuses on maximizing account penetration across the broader Salesforce portfolio, a Product Specialist AE views the market through the lens of scaling a specific product category across an assigned Belgian segment. In addition to sharpening the sales skills needed to close complex deals, you will operate with a commercial \"Generalist\" mindset—owning territory strategy, ecosystem alignment, and market creation. Gaining this kind of entrepreneurial experience within a global leader like Salesforce offers a distinct path for career advancement.\n The Appeal of a Data Cloud Specialist AE in Belgium \n Positioned at the heart of Europe, the Belgian market features a unique mix of major domestic enterprises, multinational headquarters, and public/international institutions accelerating their digital and AI transformations. With high visibility across EMEA leadership and strong regional investment, this is a high-responsibility role where you can directly shape how leading organizations in Belgium unlock their data for AI.\n Responsibilities \n As a Sp …[truncated]",
+   "bucket": "A",
+   "industry": "CRM / SaaS",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "detail": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/job/Belgium---Brussels/Specialist-Account-Executive---Data360_JR367862",
+    "mode": "facet CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended=Belgium",
+    "location_class": "belgium"
+   },
+   "id": "74a9bbdd6312"
+  },
+  {
+   "title": "Named Account Executive - Financial Services",
+   "company": "Salesforce",
+   "location": "Germany - Frankfurt / Germany - Munich - Remote / Germany - Berlin / Germany - Munich / Germany - Dusseldorf",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Frankfurt/Named-Account-Executive---Financial-Services_JR363892-1",
+   "source": "workday:salesforce",
+   "remote": "remote",
+   "posted": "2026-12-03",
+   "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. \n Job Category \nSales \n Job Details \n About Salesforce \n Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all.\n Ready to level-up your career at the company leading workforce transformation in the agentic era? You’re in the right place! Agentforce is the future of AI, and you are the future of Salesforce.\n The Experience\n The Strategic Enterprise Account Executive role is part of our Enterprise Sales teams specialized in Financial Services, particularly Insurance . This team is comprised of elite, forward-thinking sales leaders, industry experts, and strategic visionaries who partner with our most valuable, top-tier clients. Operating in a highly focused model, you will be in charge of a dedicated, select handful of enterprise accounts (or a singular, massive global account) to shape their overarching digital transformation and drive their evolution into an Agentic Enterprise—where autonomous AI agents and humans work together to drive unparalleled success.\n We are looking for Strategic Account Executives to lead and orchestrate our highest-value enterprise relationships. In this role, you don't just sell software; you act as a trusted advisor to C-level decision-makers, defining multi-year strategic roadmaps and translating complex business challenges into high-value AI and cloud solutions. You will lead a massive virtual matrix team to deliver a unified vision, balancing short-term commercial execution with long-term partnership value.\n What You’ll Actually Be Doing\n Success will be measured by your ability to drive annual recurring revenue (ARR), expand our strategic footprint within your assigned accounts, maintain high customer satisfaction, and successfully orchestrate internal matrixed teams to execute a unified account strategy.\n- Drive the Account Vision: Partner closely with co-account executives and stakeholders to define, own, and execute a comprehensive, multi-year strategic roadmap for complex, top-tier accounts.\n- Engage the C-Suite: Act as a trusted advisor to C-level executives. Evangelize AI-powered solutions, platform ecosystems, and digital transformation through strategic, value-based selling and compelling Points of View (POVs).\n- Orchestrate the Matrix: Function as the \"Strategic Quarterback\" leading a large virtual team. Align Specialist AEs, Solution Engineers, Customer Success, Professional Services, and Global System Integrators (GSIs) to ensure a seamless, unified customer experience.\n- Deliver Measurable Value: Translate deep industry trends into tangible business cases, ROI analyses, and strategic workshops that empower customers to achieve their global business objectives.\n- Maintain Operational Excellence: Navigate high-pressure environments, manage complex annual quota planning, deliver accurate forecasting, and consistently achieve revenue goals.\n- Financial Services Industry: Deep understanding of banking, capital markets, wealth management, or insurance. Experience dealing with strict compliance fra …[truncated]",
+   "bucket": "A",
+   "industry": "CRM / SaaS",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "detail": "https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/job/Germany---Frankfurt/Named-Account-Executive---Financial-Services_JR363892-1",
+    "mode": "facet CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended=Belgium",
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "2563a2069da4"
+  },
+  {
+   "title": "Accountmanager Fruit voor Regio Antwerpen",
+   "company": "TRIXXO",
+   "location": "Antwerpen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-Fruit-voor-Regio-Antwerpen-Antwerpen-TRIXXO--2258499-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-04",
+   "description": "Introductie\n Onze klant is actief in de distributie van fruitproducten aan bedrijven en scholen in België. Deze werkgever heeft een familiale sfeer en een warme werkcultuur. Je komt terecht in een omgeving waar service en kwaliteit centraal staan. In regio Nieuwerkerken krijg je ruimte om kansen te grijpen en jezelf te ontwikkelen\n Jouw verantwoordelijkheden\n Voor JIJ je aangesproken door deze kenmerken?  \n- Heb je een bachelordiploma of 3 jaar B2B-ervaring?\n- Ben je proactief en herken je commerciële opportuniteiten?\n- Ben je sterk in communicatie en overtuiging?\n- Kom je uit de regio Antwerpen?\n- Wil je groeien in een familiale sfeer?\n Dan ben JIJ de persoon die we zoeken! \n Wat ga je doen? \n Je doet prospectie naar nieuwe klanten in de regio Antwerpen Je bouwt relaties op met bedrijven Je volgt het volledige verkoopproces van A tot Z op Je houdt markttrends bij en reageert hierop Je biedt persoonlijke opvolging en service Je rapporteert aan je Team Lead Sales.\n Jouw profiel\n Wie ben je? \n- Je hebt een bachelor of gelijkwaardig door ervaring\n- Je hebt minimaal 2 jaar B2B-ervaring\n- Je bent commercieel ingesteld en klantgericht.\n- Je bent een echte hunter! Je bent spontaan\n- Je kan vlot communiceren en overtuigen\n- Je spreekt vlot Nederlands\n- Je ben van de provincie Antwerpen en je hebt een netwerk om op terug te vallen\n- Je vind het niet erg dat je hoofdkantoor in Sint-truiden is tussen al het overheerlijke fruit! \n Ons aanbod\n Wat mag je verwachten? \n- Verlonging volgens barema\n- Voltijdse functie van 40 uur per week dat wil dus zeggen 12 ADV dagen.\n- Familiale sfeer met ruimte voor initiatief\n- een hond op de bureau die je elke dag verwelkomt! \n Geïnteresseerd?\n Klinkt dit als een job voor jou, Solliciteer dan nu via onderstaande knop!",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-03T16:01:37.18Z",
+    "location_class": "belgium"
+   },
+   "id": "851f5be2801e"
+  },
+  {
+   "title": "Account Executive Leuven-Limburg",
+   "company": "FIDUCIAL",
+   "location": "Genk, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Executive-Leuven-Limburg-Genk-FIDUCIAL--2258343-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-03",
+   "description": "WIE ZIJN WIJ?\n FIDUCIAL Office Solutions is een van de marktleiders op het gebied van B2B-distributie van kantoorbenodigdheden en -meubilair.\n Wij hebben veel aandacht voor onze klanten en onze teams. Onze troef: een uitgebreid en creatief aanbod van kantoorbenodigdheden, kantoormeubilair, drukwerk, IT- en kantoorapparatuur, … met een tevredenheidspercentage van 98%.\n Als jij ook zin hebt om deel uit te maken van een jong en dynamisch team en een bedrijf dat doorgroeimogelijkheden biedt en een functie met afwisselende taken, dan ben jij onze toekomstige FIDUCIAL!\n Wij zijn op zoek naar een Vertegenwoordiger B2B (m/v/x) voor de regio Leuven-Limburg.\n Jouw verantwoordelijkheden\n TAKEN:\n Nadat je door de salesmanager een uitgebreide opleiding over onze producten en werkwijzen hebt gekregen, ben je verantwoordelijk voor:\n * Het werven en binnenhalen van nieuwe B2B-klanten (bedrijven, vrije beroepen, verenigingen);\n * Het onderhouden van contacten met en het behouden van je klanten;\n * De ontwikkeling van je klantenportefeuille in je regio (Oost-Vlaanderen en West-Vlaanderen) van A tot Z te verzorgen;\n * Verantwoordelijk te zijn voor de verschillende fasen van de onderhandelingen (je wordt hierbij ook bijgestaan door je sales manager);\n * Wekelijks verslag uit te brengen en alle relevante informatie (klanten, markt, concurrentie) door te geven.\n Jouw profiel\n Profiel:\n * Heb je een diploma in bedrijfskunde, marketing, communicatie of een vergelijkbare richting?\n * Heb je al enige werkervaring opgedaan in de commerciële sector, bijvoorbeeld via een stage of een studentenjob?\n * Ben je overtuigend, sociaal vaardig en heb je een goed commercieel inzicht?\n * Behoort proactiviteit, reactievermogen en zelfstandigheid tot je sterke punten?\n Ons aanbod\n Wat wij je bieden:\n * Een opleidingstraject (zowel basis als continu in de tijd) over onze producten en werkwijzen (zodat je over alle middelen beschikt om zelfstandig te werken);\n * Een vast contract en aantrekkelijke extra-wettelijke voordelen :variabele beloning, maaltijdcheques, bedrijfswagen + tankkaart, gsm + abonnement, pc, …\n * Teambuildingactiviteiten;\n * De mogelijkheid om je te ontwikkelen binnen een hecht team, in een bedrijf met een rijke cultuur en waarden;\n Voor meer informatie kun je onze avonturen volgen op onze LinkedIn\n Salary: 38000 – 41000 EUR / YEAR\n Geïnteresseerd?\nDorothée BAL\n07.63.95.78.52\n contact.recruitment.be@fiducial.net",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-02T15:35:35.093Z",
+    "location_class": "belgium"
+   },
+   "id": "0f34f38492f4"
+  },
+  {
+   "title": "Senior Account Executive",
+   "company": "Dixon Sales & Marketing",
+   "location": "Gent, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Senior-Account-Executive-Gent-Dixon-Sales-Marketing--2173500-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-04",
+   "description": "Introductie\n Voel jij je als een vis in het water in de wereld van B2B SaaS en beschik je over een bewezen trackrecord aan deals-closing? Hou je van fast-paced environments en wil je graag impact maken in een snelgroeiende organisatie?\n Onze klant, een scale-up in Gent, biedt een AI-tool die (grote) bedrijven ontzorgt op vlak van sales. Om hun steile opmars en uitbreidingsplannen te waarborgen gaan ze op zoek naar extra commerciële versterking. \n In de rol als Senior Account Executive neem je de volledige salescyclus in handen en draag je zo rechtstreeks bij aan de groei en positionering van het bedrijf. Het ideale profiel combineert sectorkennis met ondernemerschap en een hoge sales-drive.\n Jouw verantwoordelijkheden\n Als Senior Account Executive werk je nauw samen met een senior SDR en het managementteam. Je belangrijkste taken zijn:\n- Eigenaarschap nemen over het volledige traject: van eerste demo tot getekend contract\n- Slimme, gerichte outbound-activiteiten ontwikkelen in tandem met je SDR (kwaliteit primeert op kwantiteit)\n- Sterke relaties opbouwen met beslissingsnemers bij grote bedrijven\n- Aantonen hoe de AI-tool tijd en energie bespaart\n- Samen met het leiderschapsteam GTM-strategieën co-creëren en verfijnen\n Jouw profiel\n- Je hebt minstens 3 jaar bewezen ervaring als Account Executive in B2B SaaS (enterprise/corporate sales)\n- Je spreekt vlot Nederlands en Engels (kennis van Frans is een pluspunt)\n- Je bent bedreven in het managen van lange en complexe salescycli met meerdere stakeholders\n- Je bent ambitieus, veerkrachtig en creatief in je aanpak\n- Je hebt een ondernemende mindset en voelt je thuis in de dynamiek van een scale-up\n Ons aanbod\n- Een gevulde salesfunnel vanaf dag één dankzij senior SDR-support en een actieve pipeline\n- Grote verantwoordelijkheid en directe impact op de groei van het bedrijf\n- Een competitief verloningspakket inclusief commissie en hybride werkflexibiliteit\n- Een cultuur van ambitie, openheid en samen successen vieren\n Geïnteresseerd?\n Solliciteer hier via de knop 'Solliciteren'.\n Wegens sterk toenemende interesse in onze huidige vacatures, vragen we u om geen telefonisch contact op te nemen betreffende deze openstaande opportuniteit. Wij ontvangen graag uw sollicitatie/CV via mail en garanderen een antwoord binnen de 3 weken.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-03T13:45:53.883Z",
+    "location_class": "belgium"
+   },
+   "id": "846ae8db57f2"
+  },
+  {
+   "title": "Account Manager Vloerbekleding",
+   "company": "Sales Talents",
+   "location": "Zaventem, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Vloerbekleding-Zaventem-Sales-Talents--2258053-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-03",
+   "description": "Voor een internationale speler binnen de bouw- en projectmarkt zoeken we een Accountmanager Projects voor Oost- en West-Vlaanderen. Vanuit een voorschrijfmarkt werk je nauw samen met architecten, interieurarchitecten, opdrachtgevers, aannemers en plaatsers en blijf je betrokken van de eerste voorschrijving tot de uiteindelijke oplevering.\n Jouw verantwoordelijkheden\n • Als Accountmanager ben je verantwoordelijk voor de commerciële opvolging van Oost- en West-Vlaanderen , aangevuld met een beperkt deel van Vlaams-Brabant. \n • Binnen de voorschrijfmarkt bouw je een sterk netwerk uit bij architecten en interieurarchitecten en zorg je ervoor dat de vloeroplossingen in aanmerking komen voor opname in projecten en bestekken. \n • Nieuwe projecten detecteren vormt een belangrijk onderdeel van de rol, waarbij je de markt actief opvolgt en op het juiste moment nieuwe contacten binnenbrengt.\n • De volledige projectcyclus wordt opgevolgd , van de eerste voorschrijving bij de architect of opdrachtgever tot de uiteindelijke oplevering bij de eindklant. \n • Naast architecten en interieurarchitecten onderhoud je nauwe contacten met eindgebruikers, algemene aannemers, onderaannemers en gespecialiseerde plaatsers . Vooral de relatie met vaste plaatsers en vloerders krijgt hierbij de nodige aandacht.\n • De functie combineert duidelijk een hunter- en farmerluik: nieuwe projecten en relaties creëren gaat hand in hand met het verder uitbouwen en verzorgen van bestaande klanten.\n • Bij projecten met stakeholders buiten de eigen regio wordt nauw samengewerkt met collega-accountmanagers, zodat klanten en projecten op een efficiënte manier worden opgevolgd.\n • Een correcte CRM -opvolging vormt een belangrijk onderdeel van de commerciële werking. Alle contacten, projecten en relevante acties worden geregistreerd in SAP C4C.\n • De rol is sterk extern gericht, met veel vrijheid om de agenda en klantenbezoeken zelfstandig te organiseren.\n Jouw profiel\n • Een ervaren commerciële professional met een achtergrond in bouw, architectuur, interieur of een aanverwante projectomgeving. \n • Ervaring met architecten en interieurarchitecten is een must , bij voorkeur aangevuld met een bestaand netwerk binnen deze doelgroep.\n • Een combinatie van huntermentaliteit en relatiegerichtheid is belangrijk: nieuwe projecten detecteren en duurzame klantenrelaties uitbouwen.\n • Commerciële maturiteit en een langetermijnvisie zijn essentieel binnen deze project- en voorschrijfmarkt.\n • Een bachelor of gelijkwaardig door ervaring vormt de basis.\n • Een goede kennis van het Nederlands en Engels is vereist. \n Ons aanbod\n • Een bruto maandloon tot €4.500-€5.500, afhankelijk van je ervaring en expertise\n • Een bedrijfswagen met tankkaart \n • Een forfaitaire onkostenvergoeding \n • Een groepsverzekering en hospitalisatieverzekering \n • Een laptop en gsm \n • Een aantrekkelijke groepsbonus en een individueel bonusgedeelte \n • Een 39-urenweek met 6 ADV-dagen. \n • Bovenop het wettelijke verlof zijn er extra anciënniteitsdagen voorzien\n • Een sterke commerciële regio biedt veel ruimte voor verdere klanten- en projectuitbouw \n • Een ervaren team van 6 à 7 Accountmanagers en een zeer sterke binnendienst zorgen voor de nodige ondersteuning . \n • De bedrijfscultuur is sterk gericht op duurzame relaties en vertrouwen. Het uitgangspunt is duidelijk: heart sellers, geen hard sellers.\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in via de onderstaande knop.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-02T09:04:24.793Z",
+    "location_class": "belgium"
+   },
+   "id": "540d1c5501f9"
+  },
+  {
+   "title": "Sales Account Manager Voeding",
+   "company": "Dixon Sales & Marketing",
+   "location": "Keerbergen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Sales-Account-Manager-Voeding-Keerbergen-Dixon-Sales-Marketing--2257942-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "Introductie\n Onze klant is een gevestigde speler in de Belgische voedingssector. Kwaliteit, versheid en duurzaamheid staan er centraal, en de organisatie blijft groeien in binnen- en buitenland.\n Voor de verdere uitbouw van hun productgamma zoeken we een gedreven Sales Account Manager binnen de voedingssector.\n Jouw verantwoordelijkheden\n- Je staat in voor de verkoop van een assortiment verse producten.\n- Je volgt bestellingen administratief op en zorgt voor een correcte verwerking.\n- Je hebt dagelijks contact met klanten en leveranciers.\n- Klachten behandel je professioneel en oplossingsgericht.\n- Je bent regelmatig op het terrein bij klanten en leveranciers.\n- Je werkt vanuit twee vestigingen in Vlaanderen, afhankelijk van het seizoen.\n Jouw profiel\n- Je hebt minstens een bachelordiploma en relevante commerciële ervaring.\n- Affiniteit met de verse voeding is een pluspunt.\n- Je spreekt vlot Nederlands en hebt een goede kennis van Frans, Engels.\n- Je bent commercieel en ondernemend ingesteld.\n- Je communiceert vlot, zowel extern als intern.\n- Je werkt hands-on, doelgericht en positief.\n- Je blijft rustig onder druk en bent flexibel.\n Ons aanbod\n- Een gevarieerde functie met impact binnen een stevige, groeiende organisatie.\n- Een competitief loon, aangevuld met een bedrijfswagen, hospitalisatieverzekering, groepsverzekering, maaltijd- en ecocheques.\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in via de onderstaande knop.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-31T15:35:36.527Z",
+    "location_class": "belgium"
+   },
+   "id": "e8362e5ad6ff"
+  },
+  {
+   "title": "Key Account Manager België",
+   "company": "Verpoucke",
+   "location": "België, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Belgie-Belgie-Verpoucke--2258061-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-03",
+   "description": "Waar start je?\n Bij Innoptus help je industriële bedrijven hun productontwikkeling en productieprocessen te optimaliseren via geavanceerde softwareoplossingen. Innoptus levert expertise rond PTC-oplossingen voor klanten binnen de maakindustrie. Als onderdeel van de MAIT Group combineert de organisatie internationale slagkracht met een ondernemende en mensgerichte cultuur. \n Je komt terecht in een omgeving \n- waar expertise, autonomie en samenwerking centraal staan \n- die ruimte biedt voor initiatief en persoonlijke ontwikkeling \n- met uitdagende salesprojecten en langetermijnrelaties met industriële klanten \n * Deze rekrutering verloopt in exclusief contract met Verpoucke \n Waar werk je aan mee?\n Je beheert en ontwikkelt een portefeuille van Strategic en Key Accounts binnen de maakindustrie in Oost- en West-Vlaanderen. Daarbij ondersteun je C-level stakeholders met een solution selling aanpak. \nConcreet omvat jouw job als Key Account Manager: \n- Verder uitbouwen van Strategic en Key Accounts (75% farming en 25% hunting) \n- Analyseren van bedrijfsproductieprocessen en identificeren van optimalisatiekansen \n- Adviseren van C-level stakeholders rond softwareoplossingen en digitalisering \n- Begeleiden van complexe solution selling trajecten van eerste contact tot closing \n- Samenwerken met presales consultants en technische experten om PTC-oplossingen op maat uit te werken \n- Opbouwen van duurzame partnerships waarbij verkoopcycli kunnen lopen van meerdere maanden tot meer dan een jaar \n- Vertegenwoordigen van Innoptus op events en netwerkmomenten \n Wat is jouw meerwaarde?\n Jouw meerwaarde voor de vacature van Key Account Manager: \n- Minimum 5 jaar ervaring in B2B-sales, bij voorkeur binnen complexe verkooptrajecten \n- Ervaring met strategic en key accounts voor grote klanten \n- Zeer goede kennis van Nederlands en Engels \n- Sterk in relatiebeheer en accountontwikkeling \n- Affiniteit met industriële software en digitale transformatie \n- Resultaatgericht, ondernemend en communicatief sterk \n Voordelen voor jou?\n- Brutoloon tussen €4.500 tot €6.000 afhankelijk van ervaring en competentie, aangevuld met extralegale voordelen: \n- Bedrijfswagen en tankkaart \n- Netto onkostenvergoeding \n- Hospitalisatieverzekering, groepsverzekering en levensverzekering \n- Laptop \n- GSM met abonnement \n- ECO \n- Dagvergoeding \n- Commissie \n- Winstpremie \n- Leasefiets \n- Bonus \n- 29 vakantiedagen \n- Homework \n- Vast contract voor onbepaalde duur \n- Opleidingen en doorgroei \n- Parking \n- 1 woord bedrijfscultuur: scale-up bedrijf BE, NL, FR die sinds kort onderdeel is van Europese international \n- People & Party crew, afterwork (sport) activiteiten, Kerstborrel, SIntontbijt, Teamday, zomerbbq, … \n Let's do this!\n Solliciteer online of neem gerust contact op met Emilie Lebbe voor meer info via +32 2 616 20 67",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-02T09:36:09.393Z",
+    "location_class": "belgium"
+   },
+   "id": "c71f13180b34"
+  },
+  {
+   "title": "Key Account & Business Development Manager",
+   "company": "Ceres Recruitment",
+   "location": "Deerlijk, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Business-Development-Manager-Deerlijk-Ceres-Recruitment--2257711-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-01",
+   "description": "Introduction\n Do you want to drive European B2B growth in pet food ingredients? Are you a hunter and a farmer who loves closing deals and building partnerships? Do you want to work where supply chain, customer service, and innovation run smoothly behind the scenes? Apply now to shape Cima Nutrition’s European expansion. \n Cima Nutrition NV is a growing B2B specialist in nutritional ingredients for the pet food industry. Backed by the IFHS Group and family private equity Korys, Cima combines entrepreneurial agility with strong financial backing. From its own production, blending, and warehousing site in Deerlijk (Belgium), the company serves leading pet food producers across Europe. Today, Cima has a solid base in traded commodities like egg powder, tomato pulp, beet pulp, and lamb meal. At the same time, the company is expanding into high-value specialties and functional blends, such as oral health, gut health, etc. To accelerate this growth, with Germany as the #1 focus market, Cima is looking for a Key Account & Business Development Manager.\n The Team \n A driven group building success together You report directly to the CEO and join a dedicated, hands-on team in Deerlijk. Alongside you, the team consists of 3 sales colleagues, a customer service, a supply chain specialist, an office manager, a quality manager, and the warehouse crew who keep operations running smoothly every day. Furthermore, you are part of the broader IFHS Group, working closely alongside the sister team at Ingrizo in De Pinte. We are looking for someone who enjoys being present in Deerlijk on a regular basis, brings enthusiasm to build and strengthen the team together, and is eager to be an active part of the group.\n Your responsibilities\n The commercial driver behind Cima’s European growth \n In this versatile role, you balance developing existing key accounts with winning new business. You focus on mid-sized and large dry and wet pet food manufacturers across Europe. Germany is your primary growth market. The balance is 50% farming and 50% hunting.  You sell both trusted commodities and innovative, custom-made specialties. You engage directly with procurement and R&D teams. Behind the scenes, operations run smoothly. A close-knit, dedicated team covers supply chain, customer service, repacking, and custom blending. With new innovations in the pipeline and external R&D partners, you have everything you need to go to market with confidence. \n What you’ll take ownership of \n- Grow existing key accounts and develop new business across Europe. \n- Focus on the German market as your #1 priority and main growth driver. \n- Build strong relationships with procurement and R&D teams at dry and wet pet food producers. \n- Translate market trends and customer needs into tailored, winning proposals. \n- Work closely with Cima’s external R&D network and custom blending facility in Deerlijk. \n- Collaborate with internal colleagues in customer service, supply chain, and sales to ensure seamless delivery. \n- Monitor market dynamics, competitors, and sourcing trends to grow volume and margin. \n Your profile\n An entrepreneurial deal-maker with a passion for B2B ingredients \n Requirements \n- Bachelor’s or Master’s degree, or equivalent through proven commercial experience. \n- Solid track record in B2B sales, business development, or key account management. \n- Experience in pet food, feed, or food ingredients. \n- Fluent in English. Good command of German and/or Dutch (German is a major as …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-31T14:46:10.237Z",
+    "location_class": "belgium"
+   },
+   "id": "bf3abca9fd06"
+  },
+  {
+   "title": "Sales & Account Manager Belux",
+   "company": "P.V.S. NV",
+   "location": "HASSELT, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Sales-Account-Manager-Belux-HASSELT-P-V-S-NV--2257849-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-03",
+   "description": "Introductie\n Wil jij meer dan alleen een commerciële functie? Wil je meebouwen aan de verdere groei van een innovatief technisch bedrijf, verantwoordelijkheid opnemen over een volledige regio én een commercieel team aansturen? Dan ben jij misschien wel de Sales & Account Manager Belux die we zoeken!\n Wat ga je doen?\n Als Sales & Account Manager Belux ben je verantwoordelijk voor de commerciële groei en resultaten van PVS in België en Luxemburg. Je neemt zelf de commerciële activiteiten in Vlaanderen voor je rekening en stuurt daarnaast het volledige commerciële team in Belux aan.\n Je combineert een actieve salesrol met strategisch accountmanagement en people management. Je bent zowel nauw betrokken bij klanten en commerciële opportuniteiten als bij de verdere ontwikkeling en prestaties van je team.\n Je tijdsbesteding is ongeveer als volgt verdeeld:\n 25–30% Team Management: je coacht, motiveert en ontwikkelt een Belux-team van 4 commerciële professionals. 70–75% Sales & Strategic Accounts: je bent zelf commercieel actief in Vlaanderen, beheert strategische klantenrelaties en bouwt nieuwe commerciële opportuniteiten uit.\n Concreet betekent dit dat je:\n- Een team van vier commerciële professionals coacht, motiveert en verder ontwikkelt.\n- Zelf de commerciële activiteiten in Vlaanderen opneemt, bestaande klantenrelaties verder uitbouwt en actief nieuwe klanten en opportuniteiten ontwikkelt.\n- Strategische accounts beheert en duurzame klantenrelaties opbouwt, zowel op nationaal als internationaal niveau.\n- Actief meedenkt over waar en hoe PVS haar commerciële activiteiten verder kan laten groeien in België en Luxemburg.\n- De commerciële resultaten nauwgezet opvolgt en bewaakt, met aandacht voor omzet, marges, pricing, forecasts en commerciële KPI's.\n- Nauw samenwerkt met de afdelingen Marketing, Product, Support en de internationale salesorganisatie. Je deelt markt- en klantinzichten en vertaalt deze naar concrete opportuniteiten voor de organisatie.\n- Ons volledige productassortiment op een overtuigende manier presenteert aan bestaande klanten en prospecten, met bijzondere aandacht voor nieuwe producten en innovaties.\n- Klantprojecten van uiteenlopende omvang opvolgt en coördineert, afgestemd op de specifieke behoeften van de klant en in nauwe samenwerking met onze projectafdeling.\n- Na een grondige productopleiding zelfstandig productopleidingen verzorgt in ons Experience Center in Hasselt.\n Jouw profiel\n- Je hebt een goede technische achtergrond en uitstekende commerciële vaardigheden. Je denkt in groeiopportuniteiten en kijkt verder dan sales vandaag de dag.\n- Je hebt minimaal 4 jaar commerciële ervaring, waarvan 1 à 2 jaar in accountmanagement of commercieel management.\n- Je hebt ervaring met het aansturen, coachen of begeleiden van commerciële medewerkers en haalt energie uit het behalen van gezamenlijke resultaten.\n- Je combineert strategisch inzicht met een sterke hands-on mentaliteit.\n- Je neemt ownership en staat stevig in je schoenen.\n- Je krijgt energie van het ontwikkelen van mensen en klanten.\n- Je hebt interesse in AV, audio en technologie en wilt steeds de technische kant van het product echt begrijpen.\n- Je spreekt vloeiend Nederlands en Engels.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2026-12-31T15:05:59.503Z",
+    "location_class": "belgium"
+   },
+   "id": "d157ca47a9a5"
+  }
+ ]
+}
