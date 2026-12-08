@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Account Manager",
+  "company": "Adyen",
+  "location": "Brussel (Brussels)",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8243147",
+  "source": "greenhouse:adyen",
+  "remote": "unknown",
+  "posted": "2026-10-01",
+  "description": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.  \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n Why you should join the Belgium Adyen Account Management team \n At Adyen, the Account Management team is critical to the growth and success of our business, as well as expanding the Adyen brand across the globe. Being part of our Account Management team, you’ll manage relationships with innovative Belgian and international merchants, covering multiple industries and channels. You’ll have the opportunity to work on cross-functional initiatives and projects in a fast-paced, highly entrepreneurial environment with a great deal of autonomy. You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.\n We are looking for a proactive and adaptable Account Manager to join our team in Brussels. The ideal candidate is a strategic thinker with a hands-on mentality; someone who is eager to help the world’s biggest brands grow while changing an industry. You are excited to work with a global, multicultural team in a collaborative manner and help your team succeed. Your focus will be on delivering an outstanding customer experience to our Belgian, fast-growth merchants, most of them with international ambitions, finding new opportunities, and driving mutual success for Adyen and our customers.\n Account Manager \n As an Account Manager, you will be responsible for developing strong relationships by earning trust with our customers, and providing impactful payments insights to help them grow. Our Account Managers are empowered to own the customer relationship and provide best-in-class service to our customers. In this role, you’ll contribute to our ongoing momentum by understanding the unique customer need and identifying commercial opportunities, including expansion opportunities and the addition of value adding products. Self-motivated and resourceful, you’ll bring a strategic mindset and commercial approach to the role.\n Our Account Managers are encouraged to challenge each other and sharpen ideas as a team, because winning is more important than ego. In this role, you’ll get excited by working on a portfolio of merchants across a variety of verticals. \n You’ll work alongside a group of talented and driven Account Managers, in Belgium and abroad. Together, you’ll focus on efficiency and proactivity whilst developing customer relationships and driving commercial growth for your accounts.\n What You’ll Do: \n- Relationship management: Responsible for onboarding and growing customers with a focus on commercial growth, customer satisfaction, and reducing churn.\n- Commercial acumen: Drive commercial discussions for joint accounts, while striving to meet strategic and financial targets. \n- Project management: Prioritize and manage short and long term projects with varying timelines across multiple accounts, leveraging internal support teams where relevant.\n- Technical Affinity: Anal …[truncated]",
+  "bucket": "B",
+  "industry": "payments (Amsterdam, public)",
+  "salary": "",
+  "country": "",
+  "extra": {
+   "location_class": "belgium"
+  },
+  "id": "bc0034709aab",
+  "scoring": {
+   "id": "bc0034709aab",
+   "keep": true,
+   "drop_reason": "",
+   "bucket": "B",
+   "role_type": "Strategic/Named/Global Account Manager",
+   "scores": {
+    "builds": 1,
+    "aspirations": 1,
+    "pay": 1,
+    "location": 2
+   },
+   "ote_low": 80000,
+   "ote_high": 105000,
+   "pay_confidence": "rough guess",
+   "why": "Account manager for Belgian fast-growth merchants at a public payments scale-up in Brussels, with expansion targets that echo his telco account expansion work.",
+   "risk": "Portfolio is merchant relationship and churn management with onboarding, close to customer success rather than hunting; fintech is new domain and OTE not published, may sit near the 85K floor.",
+   "fit": 5
+  },
+  "verify": [
+   "live",
+   "greenhouse API 200"
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+[
+{"id":"4964073367e7","keep":false,"drop_reason":"Remote Germany, native German required; not open to Belgium-based candidate"},
+{"id":"bc0034709aab","keep":true,"drop_reason":"","bucket":"B","role_type":"Strategic/Named/Global Account Manager","scores":{"builds":1,"aspirations":1,"pay":1,"location":2},"ote_low":80000,"ote_high":105000,"pay_confidence":"rough guess","why":"Account manager for Belgian fast-growth merchants at a public payments scale-up in Brussels, with expansion targets that echo his telco account expansion work.","risk":"Portfolio is merchant relationship and churn management with onboarding, close to customer success rather than hunting; fintech is new domain and OTE not published, may sit near the 85K floor."},
+{"id":"9cbf1ff1b09a","keep":false,"drop_reason":"Pharma key account role in Wallonia East/Luxembourg, not tech and outside commute"},
+{"id":"9825adf2016d","keep":false,"drop_reason":"Requires 10+ years B2B ICT sales"}
+]

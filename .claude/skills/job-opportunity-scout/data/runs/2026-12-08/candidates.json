@@ -1,0 +1,323 @@
+{
+ "stats": {
+  "date": "2026-12-08",
+  "run_id": 14,
+  "collected": 10530,
+  "unique": 8057,
+  "already_known": 59,
+  "new_after_filter": 4,
+  "pending_for_scoring": 4,
+  "drop_reasons": {
+   "title not a target role": 3848,
+   "title excluded": 3093,
+   "location outside target": 1043,
+   "location not confirmed as Belgium/remote-Europe": 7,
+   "requires 8+ years": 2,
+   "requires 10+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Account Executive, Enterprise",
+   "company": "conga",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/conga/account-executive-enterprise-388721",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-08",
+   "description": "A career that’s the whole package! \n At Conga, we’ve built a community where our colleagues can thrive. Here you’ll find opportunities to innovate and support growth through individual and team development, all within an environment where every voice is heard.\n Conga lines up commercial operations so companies run as connected, smarter businesses. By unifying the people and processes that drive commerce, Conga aligns pricing, quoting, contracting, rebates, and communications so teams stay in sync and buyers keep moving forward. The result is trusted decisions, consistent buyer experiences, and profitable growth. More than 10,000 customers worldwide, including over 50% of the Fortune 100®, trust Conga when commercial complexity is high and global impact is on the line. \n Location:  Germany (remote)\n Reports to: RVP Sales\n Languages: native/C2 level German and English\n A Quick Snapshot…..  \n As an Account Executive, you'll be at the forefront of our revenue growth strategy, spearheading efforts to uncover and nurture new business prospects while strengthening connections with our current clientele. Your role will involve deeply understanding client requirements, crafting personalized solutions, and ensuring top-notch customer satisfaction. Collaborating closely with Sales Engineering, Business/Sales Development, Marketing, Transformation Specialists, Customer Success, Professional Services, Partners and clients, your primary focus will be on prospecting, managing and closing new business opportunities for enterprise-wide CONGA solutions with organizations across a variety of key strategic industries/verticals in the B2B space.  \n Why it’s big deal…   \n You'll have the chance to sell high-impact, mission-critical projects with substantial value, driving transformational change for our clients in Central Europe. Your role will involve skillfully crafting and implementing territory, account, and opportunity plans to optimize revenue within your assigned selling patch. You'll expertly manage sales opportunities throughout every stage of the cycle, ensuring success for both our clients and our company. \n Are you the person we are looking for?    \n Proven track record.   You have at least 5 years successful B2B technology Enterprise sales experience in the SaaS industry, in Central Europe. \n- Proficiency in revenue management principles is crucial. \n- You have a consistent track record of over achieving quota and revenue targets.  \n- You cultivate and leverage strategic relationships with partners to drive mutual business growth and success. \n- Knowledge and experience in general AI and machine learning can bring significant value. You understand how AI can enhance revenue management processes. \n Hunter mentality.  You'll have the opportunity to unleash your inner hunter and drive our growth through relentless pursuit of new business opportunities. You thrive in a fast-paced environment, leveraging your strategic mindset and tenacity to identify, pursue, and close deals with potential clients. The focus is 90% new business. \n Solution Selling.  Collaborate with prospects and clients to understand their unique challenges and business goals. Present Conga's comprehensive suite of solutions and services that align with clients' needs, demonstrating a deep understanding of how Conga can provide value. \n Drive . You have the ability to successfully leverage resources and take initiative. The most successful Conga reps are the ones who stop at nothin …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "4964073367e7"
+  },
+  {
+   "title": "Account Manager",
+   "company": "Adyen",
+   "location": "Brussel (Brussels)",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8243147",
+   "source": "greenhouse:adyen",
+   "remote": "unknown",
+   "posted": "2026-10-01",
+   "description": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition.  \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n Why you should join the Belgium Adyen Account Management team \n At Adyen, the Account Management team is critical to the growth and success of our business, as well as expanding the Adyen brand across the globe. Being part of our Account Management team, you’ll manage relationships with innovative Belgian and international merchants, covering multiple industries and channels. You’ll have the opportunity to work on cross-functional initiatives and projects in a fast-paced, highly entrepreneurial environment with a great deal of autonomy. You’ll become an expert in the global payments landscape and level up your skills through our AM Academy.\n We are looking for a proactive and adaptable Account Manager to join our team in Brussels. The ideal candidate is a strategic thinker with a hands-on mentality; someone who is eager to help the world’s biggest brands grow while changing an industry. You are excited to work with a global, multicultural team in a collaborative manner and help your team succeed. Your focus will be on delivering an outstanding customer experience to our Belgian, fast-growth merchants, most of them with international ambitions, finding new opportunities, and driving mutual success for Adyen and our customers.\n Account Manager \n As an Account Manager, you will be responsible for developing strong relationships by earning trust with our customers, and providing impactful payments insights to help them grow. Our Account Managers are empowered to own the customer relationship and provide best-in-class service to our customers. In this role, you’ll contribute to our ongoing momentum by understanding the unique customer need and identifying commercial opportunities, including expansion opportunities and the addition of value adding products. Self-motivated and resourceful, you’ll bring a strategic mindset and commercial approach to the role.\n Our Account Managers are encouraged to challenge each other and sharpen ideas as a team, because winning is more important than ego. In this role, you’ll get excited by working on a portfolio of merchants across a variety of verticals. \n You’ll work alongside a group of talented and driven Account Managers, in Belgium and abroad. Together, you’ll focus on efficiency and proactivity whilst developing customer relationships and driving commercial growth for your accounts.\n What You’ll Do: \n- Relationship management: Responsible for onboarding and growing customers with a focus on commercial growth, customer satisfaction, and reducing churn.\n- Commercial acumen: Drive commercial discussions for joint accounts, while striving to meet strategic and financial targets. \n- Project management: Prioritize and manage short and long term projects with varying timelines across multiple accounts, leveraging internal support teams where relevant.\n- Technical Affinity: Anal …[truncated]",
+   "bucket": "B",
+   "industry": "payments (Amsterdam, public)",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "bc0034709aab"
+  },
+  {
+   "title": "Key Account Manager",
+   "company": "Ferring Pharmaceuticals SA",
+   "location": "Brussels, Wallonia East, Grand Duché du Luxembourg, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Brussels-Wallonia-East-Grand-Duche-du-Luxembourg-Ferring-Pharmaceuticals-SA--2258550-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-07",
+   "description": "About Ferring’s Group\n Key Account Manager – Wallonia East and Grand Duché du Luxembourg (Reproductive Medicine & Gastro-enterology) \n At Ferring Pharmaceuticals, we help people around the world build families and live better lives. We are entrepreneurial and innovative, with a global team focused on scientific advances in the areas of reproductive and women’s health, gastroenterology and urology. Ferring + You is all about working together and sharing ideas, so that we can bring science to life for patients around the world.\n Every person at Ferring works together to change lives and help people build families. Our corporate teams offer empowering, innovative, challenging and rewarding careers – we are motivated to make a difference. To reach our full potential we collaborate, and respect and value diverse contributions so that we can grow as an organization and as professionals. Together we can influence the world around us to make life and work better.\n About the France & Belgium cluster \n Ferring France employs 80 people and Ferring Belgium employs 10 people. Thanks to its strong involvement in the treatment of disease, our cluster has gained recognition from all healthcare players by developing a quality of service and information that makes it a genuine partner and expert. \n Placing the satisfaction of healthcare professionals and patients at the heart of its processes and actions, our cluster is committed to complying with all laws and regulatory requirements applicable to its activities, products and markets.\n Ferring+You \n You will be responsible for contributing to the sustainable development of Ferring’s business in your territory by building strategic, high-value-added partnerships with healthcare professionals and healthcare organizations within the eastern part of Flanders.\n As a strategic partner, you manage your sector as a distinct business unit, combining excellence in relationship management, scientific impact, strategic vision, a performance-driven culture and improvements to the patient journey. You embody Ferring’s ACE values in their day-to-day work (Accountability, Collaboration & Entrepreneurship).\n As a key player in cross-functional collaboration, you work closely with the medical, marketing, market access, supply chain and tender management & management teams. You take part in cross-functional projects and strategic initiatives, and you help to promote best practice.\n Your day at Ferring\n Key Account Management & Client Partnerships \n- Build lasting relationships of trust with key stakeholders.\n- Identify clients’ needs and propose tailored solutions.\n- Develop high value-added partnerships.\n- Help improve the patient journey.\n Strategic regional development: \n- Analyze the performance of the region and identify the key drivers of growth.\n- Prioritize strategic accounts according to their potential.\n- Develop and manage structured action plans.\n- Ensure regular monitoring of business objectives.\n Scientific and promotional excellence: \n- Ensure a high standard of scientific expertise.\n- Produce promotional messages that are accurate and appropriate.\n- Present scientific data in a relevant and ethical manner.\n Business Management & Performance Culture \n- Make the most of business analytics tools (CRM, IQVIA, dashboards, Power BI, etc.).\n- Identify performance drivers and areas for improvement.\n- Monitor the effectiveness of actions on the ground.\n- Develop a culture of accountability and continuous improvement …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-06T10:47:02.647Z",
+    "location_class": "belgium"
+   },
+   "id": "9cbf1ff1b09a"
+  },
+  {
+   "title": "Account Manager",
+   "company": "Axians Belgium",
+   "location": "Gent, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Gent-Axians-Belgium--2258557-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-07",
+   "description": "We ontwerpen en implementeren ICT, telecom en audiovisuele oplossingen. Dit omvat zowel software als hardware.\n Onze oplossingen zijn altijd in co-creatie met onze klanten. We inspireren hen graag met innovatieve technologieën, net zoveel als wij er zelf door geïnspireerd worden.\n Axians is een merk van VINCI Energies. Als Groep hebben we de mogelijkheid om creatieve oplossingen te ontwerpen en slimme aanbiedingen te ontwikkelen, waarbij we een beroep kunnen doen op de expertise van andere merken van VINCI Energies wanneer nodig. Ons gedecentraliseerd model stelt onze mensen in staat om innovatie op lokaal niveau te ontwikkelen, waardoor producten ontstaan die vervolgens op grotere schaal kunnen worden ingezet.\n Wil jij strategische klanten helpen groeien met geïntegreerde ICT-oplossingen en tegelijk mee richting geven aan de verdere ontwikkeling van onze business? Bij Axians , het ICT-merk van VINCI Energies , bouwen we samen met onze klanten aan ICT-, telecom- en audiovisuele oplossingen: the best of ICT with a human touch . Als Account Manager in Merelbeke bouw je duurzame klantenrelaties uit, creëer je nieuwe commerciële opportuniteiten en vertaal je complexe ICT-behoeften naar oplossingen op maat.\n Dit bieden wij jou\n- Een brede commerciële rol met zichtbare impact op zowel nieuwe klanten als de groei van bestaande accounts.\n- Werken rond actuele ICT-domeinen zoals managed services, cloud, infrastructuur en cybersecurity .\n- Ruimte voor initiatief en de mogelijkheid om geleidelijk een bredere verantwoordelijkheid binnen de business op te nemen.\n- Opleidingen , coaching en groeimogelijkheden .\n- Een mensgerichte werkomgeving met flexibele werkuren , thuiswerkmogelijkheden en een competitief salarispakket met extralegale voordelen binnen VINCI Energies.\n Hier krijg jij energie van\n- Je trekt nieuwe enterprise- en upper-mid-marketklanten aan en bouwt bestaande strategische accounts verder uit.\n- Je brengt de ICT-noden van klanten in kaart en vertaalt die samen met presales, engineering en delivery naar oplossingen rond infrastructuur, cloud, cybersecurity en managed services.\n- Je leidt complexe commerciële trajecten van het eerste klantcontact tot de onderhandeling en afsluiting.\n- Je combineert projectbusiness met recurrente dienstverlening en draagt actief bij aan de verdere commerciële groei van System Engineering.\n Hier herken jij jezelf in\n- Je hebt minstens tien jaar ervaring in B2B ICT-sales , bij voorkeur binnen enterprise- of upper-mid-marketomgevingen, met bewezen resultaten in zowel new business als strategische accountgroei.\n- Je hebt een sterke achtergrond in managed services, cloud, infrastructuur en/of cybersecurity en ervaring met complexe solution selling, zowel voor projecten als recurrente dienstverlening.\n- Je bouwt duurzame relaties op C-level en weet multidisciplinaire commerciële trajecten succesvol te leiden.\n- Je hebt de ambitie om een bredere commerciële of strategische verantwoordelijkheid op te nemen en verder te groeien binnen de business.\n- Je communiceert vlot in het Nederlands en Engels en beschikt over een rijbewijs B .\n Voldoe je niet aan alle vereisten? Geen probleem!\n Herken je jezelf in de meeste punten en wil je bijleren? Solliciteer dan gerust via onderstaande knop. We kijken vooral naar je potentieel en je motivatie.\n Axians gelooft in diversiteit. We beoordelen elke kandidaat op talent en competenties, ongeacht gender, leeftijd, afkomst, geloof… \n Zo verloopt de selectie\n- Solliciteer hier onl …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-06T11:02:26.387Z",
+    "location_class": "belgium"
+   },
+   "id": "9825adf2016d"
+  }
+ ]
+}
