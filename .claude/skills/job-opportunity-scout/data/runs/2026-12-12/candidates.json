@@ -1,0 +1,396 @@
+{
+ "stats": {
+  "date": "2026-12-12",
+  "run_id": 15,
+  "collected": 10512,
+  "unique": 8083,
+  "already_known": 56,
+  "new_after_filter": 8,
+  "pending_for_scoring": 8,
+  "drop_reasons": {
+   "title not a target role": 3799,
+   "title excluded": 3169,
+   "location outside target": 1040,
+   "location not confirmed as Belgium/remote-Europe": 8,
+   "requires 8+ years": 3
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Senior GSI Partner Director- EMEA",
+   "company": "Camunda",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-gsi-partner-director-emea-34941",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-12",
+   "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\n Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. \n About the Role: \n As Senior GSI Partner Director, EMEA, you’ll own Camunda’s relationships with a portfolio of strategic global systems integrators. You’ll help those partners build practices around Camunda’s process orchestration platform and turn joint offerings into customer opportunities. This is a senior individual-contributor role: you’ll set the plan with partner leaders and work alongside regional Partners, Sales, Marketing and Enablement to put it into action.\n What you'll be doing: \n-   Build the Practice: Help Tier 1 GSIs build and grow dedicated process orchestration practices, with Camunda built into their core offerings, to grow partner-sourced ARR.\n- Strategic Development: Agree partnership models, joint value propositions and go-to-market plans with partner leaders, and turn them into joint business plans with named owners.\n- Enable and Activate: Equip GSI sales and technical teams to identify, position and deliver Camunda projects, and track when they are ready to do so.\n- Drive Pipeline and Influence: Generate partner-sourced pipeline through targeted campaigns and account mapping, and build field-level relationships that bring GSI advocacy into key deals.\n- Align with Sales: Build trust with Camunda account teams, agree how partner involvement is credited, and run a regular pipeline and forecast review.\n What you bring: \n- Ability and/or willingness to use  our product .\n- Significant experience building and scaling an enterprise technology practice with a major global systems integrator in EMEA, on either the vendor or the GSI side, with clear ownership from joint planning through execution.\n- A record of turning joint plans into partner-sourced pipeline and sales-qualified opportunities, and the ability to explain what the partner contributed and how results were measured.\n- Experience getting partner sales and technical teams ready to position and deliver enterprise software, with enough fluency in automation or process orchestration to connect the technology to customer needs.\n- A collaborative, accountable working style: you build trust with partner executives and field teams, align colleagues across functions without formal authority, raise risks early and follow through.\n Nice-to-haves: \n- Hands-on familiarity with Camunda or …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "a9125bfdfab8"
+  },
+  {
+   "title": "Channel Account Manager",
+   "company": "Tenableinc",
+   "location": "",
+   "url": "https://www.arbeitnow.ch/jobs/companies/tenableinc/channel-account-manager-208381",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-09",
+   "description": "Who is Tenable? \n Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com .  \n What makes Tenable such a great place to work? \n Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together!\n Your Role: \n Tenable is seeking a dynamic Channel Account Manager to own and drive growth with our most strategic partners in Switzerland and Austria . As a global leader in AI-powered Exposure Management, we are looking for a channel expert to empower our top focus partners, accelerate partner-sourced revenue and solidify our market position in the region.\nYou won’t just manage partnerships: you will shape the future of Tenable’s channel ecosystem in the region. We are 100% committed to a channel-first strategy, which puts your work at the centre of our regional growth engine.\nThis is a new role reporting into the VP of EMEA Channels and will join a high-performing, collaborative team that thrives on winning together and on setting a high bar for sales execution.\n Your core responsibilities: \n- Ownership of partner sourced revenue: You will develop and execute comprehensive growth plans with top-tier security resellers, system integrators, MSSPs and distributors. Increase deal registrations and revenue expansion to consistently exceed regional sales quotas.\n- Executive alignment: You will bring and develop strong, multi-level relationships within partners, turning them into highly motivated brand champions.\n- Cross-functional synergy: We win together. You will collaborate closely with Tenable’s direct sellers, marketing and technical teams, to ensure seamless alignment and joint selling with partners.\n- AI platform enablement: Champion the market leading Tenable One Exposure Management platform by orchestrating targeted enablement, joint campaigns and quarterly business reviews that align partner goals with Tenable’s objectives.\n- High activity: Visibility is a key indicator of success. You will be out with partners on a regular basis to drive engagement and activities.\n The opportunity: Why Tenable? \n Do you want to work in a top-performing, collaborative team that thrives on setting a high bar around sales execution? Are you hungry to succeed, detail focused and always going the extra mile to stand out from the competition? Our Channel Managers are at the centre of our regional growth strategy.\n- Reputation: Working for one of the most trusted brands in cyber security. A unique opportunity to lead channel growth for a company actively redefining AI-powered Exposure Management.\n- Ownership of Tenable’s largest, most strategic channel partners across Switzerland and Austria.\n- Drive strategic growth: Be the trusted point of contact for partners, aligning day-to-day operations with long-term …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "dfba0c0b05b8"
+  },
+  {
+   "title": "Enterprise Account Executive - DACH- Germany Based",
+   "company": "Clickup",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-germany-based-36547",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-11",
+   "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀\n ClickUp's mission is to make the world more productive. Our platform brings work together so teams can plan, collaborate, and execute in one place. As an Enterprise Account Executive covering DACH, you will help large organizations reduce fragmented workflows and get more value from a unified work management platform. You will own complex sales cycles, connect ClickUp's capabilities to customer outcomes, and build relationships that support long-term adoption across the region.\n The Role: \n- Build and execute a territory plan for DACH, identifying high-potential accounts and creating qualified pipeline through outbound, partner, and inbound motions.\n- Own full-cycle Enterprise SaaS sales from discovery and qualification through solution evaluation, business case, negotiation, and close.\n- Use MEDDIC/MEDDPICC or an equivalent structured methodology to uncover pain, quantify impact, map decision criteria and process, engage economic buyers, and develop champions.\n- Work with Solutions Engineering and other internal partners to tailor value-led evaluations and navigate business, operations, IT/security, and executive stakeholders.\n- Maintain accurate CRM data and a dependable forecast, inspect deal health, and surface risks early.\n- Identify opportunities to expand adoption across departments and regions, partnering with Customer Success on customer outcomes.\n- Bring actionable market and customer feedback to Sales, GTM, and Product to improve our enterprise approach in DACH.\n Qualifications: \n- 3+ years of full-cycle Enterprise or upper-mid-market SaaS sales experience, including personal ownership of complex, multi-stakeholder deals.\n- Evidence of meeting or exceeding quota and building pipeline through proactive outbound activity, not only inbound leads.\n- Demonstrated use of MEDDIC/MEDDPICC or a comparable qualification approach, with specific examples of complex deals you owned.\n- Executive communication and consultative discovery skills, with the ability to translate customer needs into a clear business case.\n- Strong judgment, forecasting discipline, collaboration, and accountability in a fast-changing environment.\n- Location: Ireland is currently listed as the approved hiring location; the territory is DACH. Confirm location/hub and travel expectations before posting.\n- Language: [[Confirm whether professional German fluency is required for customer conversations in DACH.]]\n Desirable: \n- Experience selling work-management, productivity, or collaboration software.\n- Experience expanding product-led adoption into executive-sponsored enterprise programs.\n- Familiarity with enterprise security, procurement, and multi-entity buying processes in DACH.\n Equal Opportunity Employer \n ClickUp is an Equal Opportunity Employer, and qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, or national origin. \n Privacy Notice \n ClickUp collects and processes personal data in accordance with applicable data protection laws. You can find further details by viewing our Global Candidate Privacy No …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "99f5b70f6524"
+  },
+  {
+   "title": "Senior Named Account Executive",
+   "company": "commercetools",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/commercetools/senior-named-account-executive-224964",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-10",
+   "description": "About commercetools \n Real innovation starts with a strong foundation, and at commercetools, that comes from the perfect balance of our product and our people.\n Behind every leap forward is a collective of builders, explorers, doers, makers, and problem-solvers. The kind of people who not only created composable commerce but also shaped the culture of experimentation that idea unlocked. Together they are the engine of commerce innovation today.\n At commercetools, we power the next era of commerce for our customers. Whether it’s AI-driven solutions that help enterprises make smarter business decisions, bridging digital and physical shopping experiences, or enabling entirely new ways for industries to connect with their customers, we help the world’s most ambitious companies experiment, scale, and grow without limits.\n Here the best idea wins, not the loudest voice. You will have the tools, trust, and space to not only build the future of commerce, but to build your own.\n Your Impact \n Hello! I'm Jaap-Jan Wever , leading our Enterprise Benelux Sales team at commercetools. Enterprise commerce is undergoing a massive shift as leading brands move away from rigid legacy platforms toward flexible, modern architectures. My team partners with C-level executives across Retail, CPG, and Food & Grocery to drive multi-year digital transformations—working side by side with cloud hyperscalers and global system integrators to deliver measurable commercial impact.\n We’re looking for a Senior Named Account Executive who is a true strategic hunter: someone who thrives on self-sourcing net-new enterprise logos, challenging the status quo in the boardroom, and orchestrating complex deals alongside a collaborative, remote-first team that meets monthly in Amsterdam.\"\n This role is remote - the team meets up in Amsterdam once a month.\n Your Mission \n- Net-New Logo Hunting & Self-Sourcing: Take absolute ownership of penetrating top-tier enterprise accounts in the Retail, CPG, and Food & Grocery verticals. You will proactively self-source and build your own pipeline to close complex, 6-month enterprise sales cycles.\n- Outcome-Based Executive Engagement: Engage C-Level stakeholders to align our solutions to their strategic business priorities. Lead high-impact pitches and discovery sessions that challenge the status quo, proving the commercial value of our platform against legacy competitors.\n- Political Mapping & Deal Orchestration: Create and maintain detailed political account maps (e.g., power & influence maps) to track power centers, influencers, and potential blockers within your target prospects. Lead and orchestrate cross-functional pursuit teams (Solutions Engineering, Customer Success, Product, Legal) to deliver compelling, customized solutions.\n- Strategic Ecosystem Selling: Partner closely with cloud hyperscalers (AWS, Google Cloud, Azure) and global SI partners to influence large-scale digital modernization deals and co-sell into net-new accounts.\n- Forecasting & Execution: Maintain an accurate pipeline through disciplined CRM management and forecast new business revenue with precision to consistently deliver on your targets\n What Sets You Apart \n You're a creative problem-solver who is wired to find solutions. You confidently dive into complex challenges and have a talent for making them simple for others. Your curiosity drives you to constantly grow and contribute to an environment of trust and teamwork.\n Great ideas come from many paths, and your  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "952820f6522a"
+  },
+  {
+   "title": "Account Manager",
+   "company": "Rock Recruitment",
+   "location": "Kuurne, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Kuurne-Rock-Recruitment--2258668-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-08",
+   "description": "Introductie\n Krijg jij energie van technische uitdagingen, commerciële opportuniteiten en het uitbouwen van sterke klantenrelaties? Van indrukwekkende sportcomplexen tot scholen en grote retailprojecten: met jouw technische expertise en commerciële flair draag je bij aan een gezonder binnenklimaat.\n Een uitdagende functie waarin je de vrijheid krijgt om te ondernemen, kansen te grijpen en jouw eigen commerciële successen te realiseren.\n Onze klant in Kuurne is gespecialiseerd in ventilatieoplossingen voor zowel de residentiële markt als de technisch uitdagende projectmarkt. Ze combineren de familiale sfeer van een kmo met de slagkracht van een Britse beursgenoteerde groep.\n Je komt terecht in een enthousiast team van 21 collega's, waar je kan rekenen op:\n- \n Een vlakke bedrijfscultuur met korte communicatielijnen en snelle feedback.\n- \n Een sterke teamspirit en collega's die elkaar vooruithelpen.\n- \n Een werkomgeving waar ondernemerschap en initiatief worden aangemoedigd.\n Work hard, play hard ! Samen koken, maandelijkse teamlunches, vrijdagontbijtjes, spontane verrassingen, een potje pool, een kerstfeest en een jaarlijkse teambuilding.\n Dat verschillende collega's hier al 10 tot 20 jaar werken, spreekt voor zich!\n Jouw verantwoordelijkheden\n Als technisch accountmanager ben jij het commerciële en technische aanspreekpunt voor de Vlaamse projectmarkt. Je verkoopt niet zomaar een product, maar overtuigt klanten met jouw kennis en oplossingsgericht advies.\n Jouw verantwoordelijkheden: \n- \n Uitbouwen van jouw netwerk en versterken van bestaande klantenrelaties.\n- \n Bezoeken van architecten, studiebureaus, EPB-verslaggevers, installateurs en bouwpromotoren.\n- \n Detecteren van nieuwe projecten, commerciële opportuniteiten en beslissingsnemers.\n- \n Adviseren over technische ventilatieoplossingen op maat.\n- \n Uitwerken en bespreken van offertes samen met het sales support team.\n- \n Opvolgen van projecten van A tot Z, inclusief dienst na verkoop.\n- \n Genereren van nieuwe leads tijdens vakbeurzen.\n Je organiseert jouw agenda zelfstandig, met de nodige ondersteuning van jouw Sales Manager en technische collega's.\n Op vrijdag komt iedereen samen op kantoor voor de wekelijkse salesmeeting en een informeel teamcafé. Het ideale moment om resultaten te bespreken, ervaringen uit te wisselen en samen vooruit te kijken.\n Jouw profiel\n Je bent iemand die kansen ziet, verantwoordelijkheid neemt en graag vooruitgaat. Je voelt je thuis in een ondernemende omgeving waar zelfstandigheid, collegialiteit en gezellige drukte hand in hand gaan.\n- \n Je beschikt over een technisch bachelorsdiploma of bent gelijkwaardig door ervaring.\n- \n Je hebt een sterke technische basis , bij voorkeur binnen HVAC of ventilatie.\n- \n Je combineert commerciële flair met technisch inzicht en overtuigingskracht.\n- \n Je bent proactief, zelfstandig, resultaatgericht en klantgericht.\n- \n Je spreekt uitstekend Nederlands en trekt je uit de slag in het Frans . Engels is een pluspunt.\n- \n Je beschikt over een rijbewijs B.\n Ons aanbod\n Reken op een aantrekkelijk salarispakket dat jouw talent en expertise weerspiegelt:\n- \n Bedrijfswagen met tankkaart.\n- \n € 200 netto-onkostenvergoeding.\n- \n Maaltijdcheques van € 10 en ecocheques.\n- \n Groeps- en hospitalisatieverzekering.\n- \n Niet-recurrente bonus en mogelijkheid tot fietslease via brutoloonruil.\n Je geniet van een vast contract en 32 verlofdagen dankzij een 40-urenweek. Twee weken zomerverlof, twee weken kerstverlof, brugdagen en enkele vrij  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-07T12:37:12.83Z",
+    "location_class": "belgium"
+   },
+   "id": "78d37022af40"
+  },
+  {
+   "title": "Account Manager - Public Sector",
+   "company": "Easi SA",
+   "location": "LEUVEN, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Public-Sector-LEUVEN-Easi-SA--2258906-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-10",
+   "description": "Wat houdt de functie van Account Manager in?\n Publieke organisaties transformeren vandaag razendsnel hun IT-landschap en worden geconfronteerd met uitdagingen op het vlak van Cybersecurity, Cloud, AI en Compliance . Om hen hierin te ondersteunen, investeert Easi volop in zijn Public Sector business unit .\n Daarom zijn we op zoek naar een ervaren Account Manager Public Sector die deze groei mee wil realiseren. Je ontwikkelt nieuwe opportuniteiten, bouwt strategische relaties uit en helpt Easi uit te bouwen tot dé vertrouwde IT-partner voor de Belgische publieke sector .\n Ben jij ondernemend, proactief en gedreven om duurzame partnerships op te bouwen? Dan maken we graag kennis met jou.\n Wat zijn je taken als Account Manager?\n Als Account Manager Public Sector ben je verantwoordelijk voor het ontwikkelen van nieuwe commerciële opportuniteiten binnen de publieke sector .\n Je combineert business development en relatiebeheer en begeleidt klanten gedurende hun volledige traject, van het eerste contact tot de succesvolle oplevering van projecten.\n Hiervoor werk je nauw samen met onze experten binnen Security, Microsoft, Cloud & AI om de meest geschikte oplossingen voor onze klanten uit te werken.\n Je bent meer dan een verkoper. Je bent een adviseur, een betrouwbare partner en een ambassadeur van Easi .\n Nieuwe business creëren \n- Actief prospecteren binnen publieke organisaties\n- Strategische relaties opbouwen met IT-managers, CIO’s, directieleden en andere belangrijke stakeholders\n- Nieuwe markten, raamcontracten en commerciële opportuniteiten identificeren\n Uitbouwen van sterke klantenrelaties \n- Langetermijnrelaties ontwikkelen op basis van vertrouwen\n- Regelmatig aanwezig zijn bij klanten en deelnemen aan marktinitiatieven\n- Klanten adviseren rond hun digitale transformatie en IT-strategie\n Complexe publieke dossiers begeleiden \n- Overheidsopdrachten opvolgen en commerciële trajecten coördineren\n- Offertes presenteren en verdedigen bij beslissingsnemers\n- Samenwerken met interne experten om sterke, realistische en impactvolle voorstellen uit te werken\n Mee bouwen aan de groei van Easi binnen de publieke sector \n- Easi vertegenwoordigen op events, seminaries en netwerkmomenten\n- Marktinzichten delen met collega's\n- Meewerken aan de verdere ontwikkeling van de Public Sector-strategie van Easi\n Wie zoeken we als Account Manager?\n Must-have:\n- Minstens 5 jaar ervaring in een commerciële IT-functie\n- Ervaring binnen de Belgische publieke sector\n- Kennis van overheidsopdrachten en raamcontracten\n- Sterk netwerk binnen de Vlaamse publieke sector\n- Ondernemend, proactief en resultaatgericht\n- Sterk in het opbouwen van duurzame relaties\n Nice-to-have:\n- Ervaring bij een IT-integrator en/of softwareleverancier\n- Kennis van Microsoft, Security, Cloud of Managed Services\n- Bestaand netwerk van CIO's, IT-managers en aankoopdiensten\n- Kennis van het Frans",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-07T15:37:13.727Z",
+    "location_class": "belgium"
+   },
+   "id": "3399bd7f9915"
+  },
+  {
+   "title": "Account Manager Oost-Vlaanderen",
+   "company": "Telenet Bvba",
+   "location": "MECHELEN, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Oost-Vlaanderen-MECHELEN-Telenet-Bvba--2259420-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-10",
+   "description": "Introductie\n Bij Telenet Business dragen we zakelijke klanten hoog in het vaandel en worden ze in de watten gelegd. We zetten de digitale deur wijd open voor bedrijven, organisaties en overheden, zodat ze hun concurrenten een stap voor blijven, het maximale uit online vergaderingen halen, achter hun scherm de beste deals sluiten en altijd en overal bereikbaar zijn. Dat doen we met een sterk team en een al even sterk aanbod – van internet en digitale tv tot mobiele en vaste telefonie, maar ook met digitale oplossingen op het gebied van IT, hosting, camerabewaking, gebouwbeheer, enzovoort ... We doen al heel wat, maar samen met jou als Regional Account Manager kunnen we misschien nog wel meer bereiken?\n Jouw verantwoordelijkheden\n Je taken als Regional Accountmanager voor de regio Oost Vlaanderen zijn: Als regional accountmanager ben je het aanspreekpunt voor de SME-markt in Oost Vlaanderen (Waasland). Door je netwerk uit te breiden en kansen te zoeken, fungeer je binnen de regio als contactpersoon voor bedrijven met 10 tot 200 medewerkers die op zoek zijn naar de juiste telecomoplossing.\n Jouw rol als accountmanager: \n- Kansen signaleren en omzetten in omzet. Je gaat actief op zoek naar nieuwe zakelijke klanten binnen jouw regio.\n- Klanten adviseren en begeleiden naar de juiste oplossing. Door goed te luisteren naar en inzicht te krijgen in de behoeften van de klant, kun je hen de juiste producten en oplossingen uit ons aanbod aanbieden.\n- Je activiteiten rapporteren voor een goede opvolging.\n- Het opvolgen van een groeiende klantenportefeuille. Je haalt veel voldoening uit het leggen van nieuwe contacten en het onderhouden van relaties. \n- Klanten begeleiden bij het digitaliseringsproces . Je bezoekt hen om hun behoeften in kaart te brengen en onze oplossingen te presenteren.\n Jouw profiel als accountmanager:\n- In de kern een salesprofiel met minimaal vijf jaar verkoopervaring in B2B-accountmanagement in telecomm sector en een affiniteit met technologie en digitalisering. \n- Iemand die kan denken en handelen op bachelorniveau. Of je dat diploma daadwerkelijk hebt, is minder belangrijk.\n- Je voelt je thuis in een B2B-omgeving en hebt eerder in een commerciële functie voor de SME-markt gewerkt .\n- Klantgericht en proactief. Zodra je hoort over een potentiële klant, onderneem je direct actie.\n- Resultaatgericht. Je haalt voldoening uit het sluiten van deals en het werven van nieuwe klanten.\n- Je spreekt, leest en schrijft vloeiend Nederlands en Engels.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-09T15:33:29.547Z",
+    "location_class": "belgium"
+   },
+   "id": "3fd91c5c8739"
+  },
+  {
+   "title": "Account Manager (Dutch speaker)",
+   "company": "Takeaway",
+   "location": "Antwerp, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Dutch-speaker-Antwerp-Takeaway--2259030-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-09",
+   "description": "Introduction\n Hungry for a challenge? \n That’s good, because at Just Eat Takeaway.com (JET) we have abundant opportunity or as we say, everything is on the table. We are a leading global online food delivery marketplace. Our tech ecosystem connects millions of active customers with hundreds of thousands of connected partners in countries across the globe.\n Our mission? To empower every food moment around the world, whether it’s through customer service, coding or couriers.\n About this role: \n As our Account Manager, you will lead and grow our partner portfolio with a strong strategic focus on the Antwerp region (covering North Antwerp and Limburg). Operating as a trusted industry expert and commercial advisor, you will conduct high-impact face-to-face and virtual business reviews to build long-term, mutually profitable partnerships.\n .Beyond day-to-day optimization and retention, you will take a strategic view of your territory identifying untapped growth opportunities in the Antwerp market, elevating partner performance, while acting as a brand ambassador. \n Your responsibilities\n These are some of the key ingredients to the role: \n- \n Own and grow the Antwerp & Limburg territory: Manage a segmented portfolio of high-value restaurants, with a hyper-focus on strengthening JET’s market leadership, local footprint, and partner success across the Antwerp region\n- \n Drive strategic territory planning: Define and execute a clear, data-driven regional strategy (within company guidelines) to maximize order growth, partner profitability, and market share.\n- \n Build Joint Business Plans (JBPs): Co-create, implement, and track dedicated Joint Business Plans with your key strategic partners—aligning on shared KPIs, marketing investments, operational excellence, and long-term growth milestones.\n- \n Craft tailored commercial proposals: Leverage platform data and commercial insights to negotiate sustainable commercial agreements and guide partners in adopting JET’s tools, visibility products, and services.\n- \n Act as the eyes and ears of the Antwerp market: Stay ahead of local culinary trends, competitor activity, and neighborhood dynamics in Antwerp and Limburg, proactively sharing intelligence with fellow Account Managers and leadership.\n- \n Collaborate cross-functionally: Partner closely with Marketing, Operations, and Sales teams on regional campaigns, strategic initiatives, and flagship projects such as the Best Restaurant Awards.\n- \n Champion the JET brand: Represent Just Eat Takeaway.com in the field, strengthening brand advocacy and long-term loyalty across your partner network.\n Your profile\n What will you bring to the table? \n- \n Proven strategic account management experience: A strong track record in B2B account management or consultative sales, with demonstrated success in building Joint Business Plans and influencing senior decision-makers.\n- \n Strong experience in account management and/or sales, with a track record in convincing clients / partners to follow your advice & recommendations\n- \n Fluent Dutch speaker (spoken and written) - Good level of English. \n- \n Local market affinity: Strong understanding of (or eagerness to immerse yourself in) the Antwerp hospitality and food delivery landscape.\n- \n Persuasive communicator: A proactive, self-motivated advisor with strong negotiation skills, executive presence, and a high sense of ownership.\n- \n Field-ready flexibility: Valid driver’s license and willingness to be on the road visiting  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-08T07:50:26.373Z",
+    "location_class": "belgium"
+   },
+   "id": "ebe1865d148a"
+  }
+ ]
+}
