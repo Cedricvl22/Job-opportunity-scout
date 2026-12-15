@@ -1,0 +1,454 @@
+{
+ "stats": {
+  "date": "2026-12-15",
+  "run_id": 16,
+  "collected": 10427,
+  "unique": 8041,
+  "already_known": 60,
+  "new_after_filter": 11,
+  "pending_for_scoring": 11,
+  "drop_reasons": {
+   "title not a target role": 3797,
+   "title excluded": 3128,
+   "location outside target": 1038,
+   "location not confirmed as Belgium/remote-Europe": 4,
+   "requires 8+ years": 3
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Enterprise Account Executive",
+   "company": "chainguard",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/chainguard/enterprise-account-executive-236179",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-12",
+   "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. \nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. \nChainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.\n The role, in a nutshell: \n We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers shoes and wants our customers and prospects to see the immense value and expertise Chainguard's solutions offer. \n Skills/Job Requirements: \n- Land and expand in our key target Enterprise accounts across the DACH region \n- Define and execute sales plans for your assigned territory \n- Convey value prop and product differentiators to prospects and customers \n- Forecast, meet, and exceed quota \n- Through a combination of inbound and outbound leads, develop and manage leads funnel \n- Manage business and track opportunities through CRM and other supporting tools \n- Collaborate on and improve all aspects of the sales cycle, including product, support, and sales engineering \n- Understand the competitive market, being familiar with competing companies and their offerings \n Candidate Background: \n- 5+ years of Enterprise Sales Experience \n- Domain experience with one or more of the following required: Compute platforms (Kubernetes, Docker, AWS, Azure, Google Cloud), DevOps Tooling, CICD platforms (Github, Gitlab, jenkins)  and overall SDLC. \n- Strong track record consistently overachieving sales targets \n- Ability to learn new products and processes quickly \n- Competitive/Driven \n- Excellent communication skills verbal and written \n- Team player \n- Must be willing to travel to clients to support sales relationships (if required) \n- Entrepreneurial – Willing to go the extra mile, strong work ethic, resourceful. \n Desired Qualifications: \n- SaaS or Developer tools sales experience \n- Startup experience \n- A strong sales aptitude and fundamental understanding of the sales process \n- A sound, tech-savvy business acumen and the ability to articulate a compelling value proposition in a complex and evolving business environment \n- Ability to thrive in an agile environment with an ever-evolving set of solution \n About Us\n We live and breathe our company values:\n- We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n- We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n- We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjoy the journey.\n- We trust each other and assume good intentions — We're transparent with decisions to empower team members to make well informed decisions.\n A few of the benefits we offer:\n- Flexible & Remote-First Culture: Work remotely with team meetup opportunities, bi-annual destination summits, and a monthly stipend for coworking spaces, phone and internet costs.\n- …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "6558e28b9fdf"
+  },
+  {
+   "title": "Account Director - Global Strategic Brands",
+   "company": "Form3",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/form3/account-director-global-strategic-brands-313613",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "THE ROLE 📝   \n As Account Director at Form3 you’ll have opportunity to work with some of the world’s most exciting FinTechs, Payment Service Providers and Financial Institutes.    \n You will own commercial success across new and existing accounts, winning new customers, growing relationships and progressing opportunities from initial engagement through to live service. You’ll represent Form3 in the market and bring customer needs into our internal decisions, ensuring our products a really delivering what matters.   \n- Own an annual revenue target across new customer acquisition and account expansion, with accountability for retention and net revenue growth.   \n- Lead the full sales lifecycle, from opportunity qualification and forecasting through to CRM management, deal structure and negotiation of complex, multi-year enterprise contracts.   \n- Build relationships with prospective and existing customers, leading executive-level commercial conversations across Technology, Risk, Operations and Finance.   \n- Maintain commercial governance and executive alignment throughout the sales and delivery lifecycle, including renewals, expansion and implementation.   \n- Coordinate Sales Specialists, Product Managers and other subject-matter experts to progress opportunities and win new business.   \n- Advocate for customers within Form3, aligning their needs with product and service delivery.   \n- Use your professional network and partner ecosystem to originate opportunities and develop joint propositions.   \n-  Represent Form3 in the market through customer engagement, sales campaigns, social media and industry events.   \n WE’RE LOOKING FOR 🔍   \n Essential   \n- Extensive experience selling technology to banks, FinTechs or other regulated financial institutions.   \n- A strong track record of managing complex, long-term relationships with enterprise clients.   \n- Significant experience preparing and negotiating complex contracts with internal partners such as Legal, Operations and Product.   \n- Experience leading implementation projects lasting 1–2 years, either within a bank or as a technology vendor.   \n- Strong communication, negotiation and influencing skills, with the ability to manage senior stakeholders and multiple priorities.   \n Desirable   \n- Experience in B2B SaaS, FinTech or financial technology.   \n- Experience working with or selling to mid-to-large banks, FinTechs, payment service providers or other regulated financial institutions.   \n- An understanding of payments, banking infrastructure or financial services.   \n INTERVIEW PROCESS ✍️   \n Stage 1: Screening Call with Talent Team (30 minutes)   \n Stage 2: Interview with Head of Global Strategic Brands (30 minutes)   \n Stage 3: Case Study & Presentation to Global Strategic Brands team (60 minutes)   \n Stage 4: Interview with Account Director – GSB (30 minutes)   \n We always aim to stick to the above process, however there may be occasions when an additional interview stage is needed for us to be sure we’re hiring the right fit for the role.   \n HIRING LOCATIONS📍   \n Here are the locations that we are hiring from for this position.   \n- United Kingdom   \n The team meet in person once every 2 weeks , therefore we are looking for candidates that live within a reasonable commute of London.   \n All new joiners start their first day in our office to collect the equipment needed to work remotely. We'll also arrange for some of your team to come in to say hi, ensuring you're supported and have …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "bd8d56b5e837"
+  },
+  {
+   "title": "Mid-Market Account Executive UK&I",
+   "company": "Bitwarden",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-mid-market-account-executive-uki-308330",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-12",
+   "description": "Bitwarden is the trusted identity security leader for millions of users worldwide, empowering enterprises, developers, and individuals to securely manage and share sensitive information anywhere. Bitwarden makes it easy for all users to extend robust security across their devices with password management, secrets management, and passwordless and passkey innovations. The company is headquartered in Santa Barbara, California with team members located across the globe. Learn more at bitwarden.com . \n Bitwarden is expanding its sales footprint across the UK & Ireland and is looking for a UK based Mid-Market Account Executive to drive growth across the region. \n We are seeking an energetic and motivated sales professional with strong sales skills and channel experience to join our team. The ideal candidate will have 4-8 years of new account or business development experience with a proven track record of engaging the Partner ecosystem to drive success. In your role, you will be responsible for achieving an assigned quota number while also managing lead flow, closing deals, recruiting partners and developing geographical go to market plans.\n RESPONSIBILITIES \n- Effective prospecting and lead management building a 3-5X pipeline within your territory\n- Predominant focus on closing business in companies with 1000+ employees\n- Managing and reporting a sales pipeline within our CRM, bringing the visibility of the revenue accurately, quarterly\n- Territory planning and any sales support required\n- Focus on activities and opportunities delivering short term and long-term revenue\n- Effective and regular networking to attract and influence Partner sales and grow our Partner relationships\n- Use your existing relationships to recruit and onboarding new partners, get them to agree to engage in proactive demand generation activities\n- Maintain a regional partner plan mapping partner strengths (customer relationships, vertical focus, technology specialty) to accounts and target opportunities\n- Track and manage lead flow both inbound and outbound between partners and the Bitwarden Sales team. Proactively communicate with Bitwarden sales leaders on the channel pipeline and forecast\n- Work closely with marketing to deliver marketing events/programs/campaigns that create interest and awareness among partners’ customers. Build and execute joint partner business plans with measurable success\n- Set financial goals for focus partners and ensure goals achievement \n- Drive multiple key channel initiatives in parallel across technical, professional services, and sales\n WHAT YOU BRING TO BITWARDEN \n- Located in the UK.\n- 4-8 years of outside high-tech IT sales experience. IT security product experience is desirable but not mandatory\n- Experience at a startup or pre $100M revenue company is desirable\n- A proven track-record of driving continued partner growth and revenue\n- Knowledge and strong relationships with SMB and SME focused resellers and MSP partners.\n- Ability to drive influence and build effective relationships with decision makers across all levels of partner organisations\n- Motivated and focused self-starter with strong leadership skills who can multitask, work independently or within a team\n- Exceptional communication skills including listening, writing and public speaking.\n- Can work in a fast paced, start-up environment\n- An avid channel leader who knows how to teach, enable and motivate partners to find and close business\n- Relationships and strong relat …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "7d3c4486d137"
+  },
+  {
+   "title": "Accountmanager Buderus | Regio Centraal-Vlaanderen",
+   "company": "Robert Bosch NV/SA",
+   "location": "Mechelen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-Buderus-Regio-Centraal-Vlaanderen-Mechelen-Robert-Bosch-NV-SA--2260198-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Bosch Home Comfort, met de merken Bosch en Buderus, is gespecialiseerd in innovatieve en duurzame oplossingen voor verwarming, warm water en klimaatcomfort. Vanuit België ondersteunen meer dan 200 collega's dagelijks een uitgebreid netwerk van professionele installateurs, groothandelaars en andere partners met kwalitatieve producten en een eigen technische serviceorganisatie.\n Samen bouwen we aan een duurzame toekomst waarin innovatie, kwaliteit en klantgerichtheid centraal staan.\n Heb jij een commerciële drive, bouw je graag duurzame klantenrelaties uit en zie je opportuniteiten waar anderen ze nog niet zien? Dan ben jij misschien de Accountmanager die we zoeken voor ons merk Buderus.\n Jouw verantwoordelijkheden\n Jouw bijdrage aan iets groots \n Als Accountmanager Buderus ben je verantwoordelijk voor de commerciële ontwikkeling van jouw regio in Centraal-Vlaanderen. Je bent hét aanspreekpunt voor professionele installateurs, bouwt bestaande klantenrelaties verder uit en gaat actief op zoek naar nieuwe commerciële opportuniteiten.\n Je combineert relatiebeheer met business development en draagt met jouw commerciële inzicht en marktkennis rechtstreeks bij aan de verdere groei en marktpositie van Buderus.\n Concreet omvat jouw functie:\n- Je beheert en ontwikkelt jouw bestaande klantenportefeuille van professionele installateurs.\n- Je prospecteert actief, trekt nieuwe klanten aan en bouwt duurzame commerciële partnerships uit.\n- Je adviseert en ondersteunt jouw klanten bij de overstap naar innovatieve en energie-efficiënte verwarmingsoplossingen, waaronder warmtepompen.\n- Je analyseert klantgegevens, marktontwikkelingen en verkoopresultaten en vertaalt deze naar gerichte commerciële acties.\n- Je volgt offertes en commerciële opportuniteiten proactief op en zorgt voor een correcte opvolging in CRM.\n- Je werkt nauw samen met interne collega's en Key Account Managers om de commerciële doelstellingen binnen jouw regio te realiseren.\n Jouw profiel\n Wat jou onderscheidt \n- Je beschikt over een bachelordiploma of bent gelijkwaardig door ervaring.\n- Je hebt ervaring binnen accountmanagement, business development of een commerciële buitendienstfunctie, bij voorkeur in een B2B-omgeving.\n- Je hebt technische affiniteit en interesse in HVAC, verwarmingstechnieken en duurzame energie.\n- Je bent commercieel sterk en combineert het vermogen om langdurige klantenrelaties op te bouwen met een actieve prospectieaanpak.\n- Je werkt zelfstandig, neemt initiatief en vertaalt commerciële doelstellingen naar concrete acties.\n- Je bent analytisch en resultaatgericht en gebruikt data om jouw commerciële aanpak verder te versterken.\n- Je beschikt over een uitstekende kennis van het Nederlands en een goede kennis van het Engels.\n Ons aanbod\n Jouw toekomstige werklocatie biedt jou \n Bij Bosch Home Comfort kom je terecht in een internationale en innovatieve organisatie waar ondernemerschap, samenwerking en persoonlijke ontwikkeling centraal staan. Je krijgt de autonomie om jouw regio verder uit te bouwen en de ondersteuning om jezelf professioneel te blijven ontwikkelen.\n Wij bieden jou:\n- Een contract van onbepaalde duur.\n- Een competitief salarispakket met een prestatiegerichte bonus.\n- Een bedrijfswagen met tankkaart.\n- Maaltijd- en ecocheques en een netto onkostenvergoeding.\n- Een hospitalisatie- en groepsverzekering.\n- Een laptop, smartphone en abonnement.\n- 29 verlofdagen.\n- Flexibele werktijden en de mogelijkheid tot thuiswerk.\n- Continue opleidings- en doorgroeimo …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T15:01:07.21Z",
+    "location_class": "belgium"
+   },
+   "id": "235d8b940d31"
+  },
+  {
+   "title": "ACCOUNTMANAGER SANITAIR & VERWARMING | REGIO NOORD-ANTWERPEN | NL",
+   "company": "Manpower",
+   "location": "Wijnegem, Belgium",
+   "url": "https://www.stepstone.be/vacatures--ACCOUNTMANAGER-SANITAIR-VERWARMING-REGIO-NOORD-ANTWERPEN-NL-Wijnegem-Manpower--2260143-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "ACCOUNTMANAGER SANITAIR & VERWARMING | REGIO NOORD-ANTWERPEN | NL \n Manpower Office People is specialist in de rekrutering van bediendeprofielen. Wij gaan steeds voor de ‘perfecte match’ tussen werkgever en sollicitant! Voor onze klant, actief binnen de distributie van sanitair, verwarming en installatiematerialen, zijn wij op zoek naar een Accountmanager Sanitair & Verwarming. \n Onze klant behoort tot de gevestigde waarden binnen de technische groothandelssector en ondersteunt dagelijks professionele installateurs en vakmensen met kwalitatieve producten, deskundig advies en een sterke service. Dankzij een uitgebreid aanbod en jarenlange expertise bouwen zij voortdurend aan duurzame klantenrelaties binnen de bouw- en installatiewereld.\n Jouw verantwoordelijkheden\n WAT GA JE DOEN ALS ACCOUNTMANAGER SANITAIR & VERWARMING? \n In deze gevarieerde commerciële functie beheer je een klantenportefeuille in de regio Noord-Antwerpen en bouw je deze verder uit. Je krijgt veel autonomie om je planning en klantenbezoeken zelf te organiseren.\n- Je bezoekt bestaande klanten en geeft professioneel advies over het productaanbod. \n- Je bouwt langdurige relaties uit en denkt mee met de noden van de klant. \n- Je gaat actief op zoek naar nieuwe opportuniteiten binnen jouw regio. \n- Je stelt offertes op en volgt deze nauwkeurig op. \n- Je vertegenwoordigt het bedrijf tijdens salesmeetings en werkt nauw samen met je collega's. \n Jouw profiel\n WAT VERWACHTEN WE VAN JOU ALS ACCOUNTMANAGER SANITAIR & VERWARMING? \n Je voelt je thuis in een commerciële omgeving en haalt energie uit klantencontacten. Dankzij jouw technische kennis en enthousiaste aanpak weet je vertrouwen op te bouwen bij klanten.\n- Je hebt kennis van sanitair en verwarmingssystemen; ervaring binnen de sector is een mooie troef. \n- Je beschikt over ervaring binnen een commerciële buitendienstfunctie of accountmanagement. \n- Je communiceert vlot en professioneel met klanten. \n- Je bent ondernemend, klantgericht en weet opportuniteiten te herkennen. \n- Je werkt zelfstandig en organiseert je agenda efficiënt. \n Ons aanbod\n WAT BIEDEN WIJ JOU ALS ACCOUNTMANAGER SANITAIR & VERWARMING? \n Je komt terecht in een vooruitstrevende organisatie waar initiatief, verantwoordelijkheid en persoonlijke ontwikkeling centraal staan.\n- Een afwisselende commerciële functie met veel klantencontact.\n- Ruimte om jezelf verder te ontwikkelen dankzij opleidingen en ondersteuning.\n- Een professionele werkomgeving met korte communicatielijnen.\n- Werkzekerheid binnen een sterke en groeiende sector.\n- Een aantrekkelijk salarispakket afgestemd op jouw ervaring en expertise.\n Tewerkgesteld via Manpower geniet je bovendien van talrijke kortingen via BenefitsAtWork! \n Interesse in deze uitdaging als ACCOUNTMANAGER SANITAIR & VERWARMING? Stel je nu kandidaat online of via onderstaande knop. (ref: 3419026) \n Meer info? Bel 03 660 23 13. We kijken ernaar uit om u meer informatie te geven over deze vacature en de organisatie achter deze opportuniteit.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T10:36:37.65Z",
+    "location_class": "belgium"
+   },
+   "id": "c00d24edd81d"
+  },
+  {
+   "title": "ACCOUNTMANAGER | REGIO GEEL",
+   "company": "Manpower",
+   "location": "Geel, Belgium",
+   "url": "https://www.stepstone.be/vacatures--ACCOUNTMANAGER-REGIO-GEEL-Geel-Manpower--2260141-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Manpower Office People is specialist in de rekrutering van bediendeprofielen. Wij gaan steeds voor de ‘perfecte match’ tussen werkgever en sollicitant! Voor onze klant, actief binnen de distributie van bouwmaterialen en bouwtechnische oplossingen, zijn wij op zoek naar een ACCOUNTMANAGER | REGIO GEEL. \n Onze klant is een gevestigde speler in de distributie van bouwmaterialen en bouwtechnische oplossingen. Met een sterk logistiek netwerk en technische expertise helpen ze dagelijks professionele klanten vooruit, van aannemers tot bouwbedrijven en openbare besturen. In deze rol als ACCOUNTMANAGER | REGIO GEEL werk je in een omgeving waar klantgerichtheid geen slogan is, maar een dagelijkse manier van doen. En ja, je voelt het: samenwerking en vakkennis lopen hier als een soort ruggengraat door alles heen. Ook als je nog niet alles weet, krijg je de juiste ondersteuning om snel mee te draaien. Zo wordt jouw job als ACCOUNTMANAGER | REGIO GEEL geen “verkopen om te verkopen”, maar eerder het bouwen van duurzame relaties—zoals je een stevige fundering legt voor een project dat lang meegaat.\n Jouw verantwoordelijkheden\n Wat ga je doen als ACCOUNTMANAGER? \n Als ACCOUNTMANAGER | REGIO GEEL ga je aan de slag in de commerciële buitendienst. Je onderhoudt bestaande klantenrelaties en volgt projecten en behoeften actief op, zodat je altijd net iets sneller bent dan de vraag. Je adviseert klanten over producten en toepassingen, en je denkt mee over nieuwe mogelijkheden binnen het assortiment. Daarnaast werk je offertes uit, volgt je ze verder op en zorg je voor een vlotte afhandeling. Maar je blijft niet hangen in wat er al is: je zoekt actief naar nieuwe klanten en opportuniteiten in jouw regio. Ook digitale tools horen erbij: je stimuleert online bestelplatformen en andere toepassingen. Alles komt samen in het CRM, waar je klantinformatie netjes bijhoudt en nauw samenwerkt met de commerciële binnendienst—want als ACCOUNTMANAGER | REGIO GEEL ben jij de schakel die het geheel laat kloppen.\n Jouw profiel\n Wat verwachten we van jou als ACCOUNTMANAGER? \n Jij bent iemand die energie krijgt van klantencontact en die commerciële drive combineert met echte interesse in de bouwsector. Ervaring in sales is belangrijk, liefst in een B2B-omgeving, maar vooral: je voelt je comfortabel in gesprekken waarin je luistert, doorvraagt en oplossingen aanreikt. Je communiceert vlot, bouwt snel vertrouwen op en werkt zelfstandig met een goed georganiseerde agenda. Woon je bij voorkeur in de regio Geel? Dan zit je helemaal op je plek. Je denkt commercieel, maar je blijft menselijk—zoals een goede werfleider die niet alleen plannen maakt, maar ook mensen mee krijgt.\n In deze functie als ACCOUNTMANAGER | REGIO GEEL krijg je bovendien ruimte om te groeien: je leert het aanbod kennen, bouwt je expertise verder uit en ontwikkelt je salesvaardigheden stap voor stap, zodat jij steeds sterker wordt in je rol als ACCOUNTMANAGER | REGIO GEEL. \n Ons aanbod\n Wat bieden we jou als ACCOUNTMANAGER? \n- Je komt terecht in een groeiende organisatie waar initiatief echt telt en waar je samen met collega’s resultaten boekt.\n- Als ACCOUNTMANAGER | REGIO GEEL krijg je een uitdagende job met veel autonomie en veel klantencontact, zodat je elke dag impact ziet.\n- Je start met een grondige opleiding, zodat je het aanbod en de klanten snel leert kennen.\n- Je werkt in een enthousiast team met korte communicatielijnen, en je krijgt ruimte om bij te leren en jezelf verder te ontwikkelen.\n- Daarnaast m …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T10:30:46.273Z",
+    "location_class": "belgium"
+   },
+   "id": "ead5302119f4"
+  },
+  {
+   "title": "ACCOUNTMANAGER BOUWSECTOR | REGIO GEEL",
+   "company": "Manpower",
+   "location": "GEEL, Belgium",
+   "url": "https://www.stepstone.be/vacatures--ACCOUNTMANAGER-BOUWSECTOR-REGIO-GEEL-GEEL-Manpower--2260140-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Manpower Office People is specialist in de rekrutering van bediendeprofielen. Wij gaan steeds voor de ‘perfecte match’ tussen werkgever en sollicitant! Voor onze klant, actief binnen de distributie van bouwmaterialen en bouwtechnische oplossingen, zijn wij op zoek naar een ACCOUNTMANAGER BOUWSECTOR | REGIO GEEL. \n Onze klant is een gevestigde speler binnen de bouwsector en ondersteunt dagelijks professionele klanten met een uitgebreid assortiment aan bouwproducten. Dankzij gespecialiseerde expertise, een sterk logistiek netwerk en technisch advies op maat biedt het bedrijf totaaloplossingen aan aannemers, bouwbedrijven, openbare besturen en andere bouwprofessionals. Je komt terecht in een omgeving waar klantgerichtheid, vakkennis en samenwerking centraal staan.\n Jouw verantwoordelijkheden\n Wat ga je doen als ACCOUNTMANAGER BOUWSECTOR? \n In deze commerciële buitendienstfunctie bouw je duurzame relaties op met professionele klanten en help je hen met gericht advies en oplossingen op maat.\n- Je onderhoudt bestaande klantenrelaties en volgt hun projecten en behoeften actief op. \n- Je adviseert klanten over producten, toepassingen en nieuwe mogelijkheden binnen het assortiment. \n- Je werkt offertes uit, volgt deze verder op en zorgt voor een vlotte afhandeling. \n- Je gaat actief op zoek naar nieuwe klanten en opportuniteiten binnen jouw regio. \n- Je stimuleert het gebruik van online bestelplatformen en digitale toepassingen. \n- Je registreert klanteninformatie in het CRM-systeem en werkt nauw samen met de commerciële binnendienst. \n Jouw profiel\n Wat verwachten we van jou als ACCOUNTMANAGER BOUWSECTOR? \n Je haalt energie uit klantencontacten en combineert commerciële feeling met een oprechte interesse in de bouwsector.\n- Je hebt ervaring binnen sales, bij voorkeur in een B2B-omgeving. \n- Je hebt interesse in bouwproducten of ervaring binnen een bouwgerelateerde sector. \n- Je communiceert vlot en bouwt makkelijk vertrouwen op bij klanten. \n- Je werkt zelfstandig en organiseert jouw agenda efficiënt. \n- Je denkt commercieel, luistert naar de behoeften van klanten en zoekt mee naar oplossingen. \n- Je woont bij voorkeur in de regio Geel. \n Ons aanbod\n Wat bieden we jou als ACCOUNTMANAGER BOUWSECTOR? \n Je komt terecht binnen een groeiende organisatie waar initiatief gewaardeerd wordt en waar mensen samen resultaten boeken.\n- Een uitdagende functie met veel autonomie en klantencontact.\n- Een grondige opleiding zodat je het aanbod en de klanten goed leert kennen.\n- Een enthousiast team met korte communicatielijnen.\n- Ruimte om bij te leren en jezelf verder te ontwikkelen.\n- Een aantrekkelijk salarispakket aangevuld met extralegale voordelen.\n Tewerkgesteld via Manpower geniet je bovendien van talrijke kortingen via BenefitsAtWork! \n Interesse in deze uitdaging als ACCOUNTMANAGER BOUWSECTOR REGIO GEEL? Stel je nu kandidaat online of via onderstaande knop. (ref: 3416852) \n Meer info? Bel 03 660 23 13. We kijken ernaar uit om u meer informatie te geven over deze vacature en de organisatie achter deze opportuniteit.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T10:30:45.053Z",
+    "location_class": "belgium"
+   },
+   "id": "2e640bf4c4fc"
+  },
+  {
+   "title": "Account Manager Wallonia - Composants Industriels",
+   "company": "Michael Page",
+   "location": "Walloon Region, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Wallonia-Composants-Industriels-Walloon-Region-Michael-Page--2260129-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Pour une entreprise internationale spécialisée dans les composants techniques destinés à l'industrie, nous recherchons un Account Manager pour développer les activités en Wallonie.\n Il s'agit d'une création de fonction, avec un portefeuille de clients existants à reprendre et un véritable potentiel de développement commercial sur une région encore peu exploitée.\n Notre client est un groupe international spécialisé dans la conception, la production et la distribution de composants techniques destinés aux entreprises industrielles.\n Présent à l'international, il accompagne ses clients dans différents secteurs, notamment les machines agricoles, les équipements industriels et l'industrie alimentaire.\n Grâce à ses équipes d'ingénieurs et à ses capacités de production internationales, l'entreprise propose des solutions adaptées aux besoins techniques de ses clients.\n En Belgique, la société compte une vingtaine de collaborateurs répartis sur deux sites. Elle souhaite aujourd'hui renforcer sa présence commerciale en Wallonie, une région qui présente un potentiel de croissance important.\n Vos responsabilités\n En tant qu' Account Manager Wallonia, vous prenez en charge le développement commercial de la région wallonne, avec une forte orientation vers l'acquisition de nouveaux clients industriels.\n Vous reprenez un portefeuille existant d'environ 1,5 million d'euros de chiffre d'affaires, tout en ayant pour mission principale de développer de nouvelles relations commerciales sur un marché encore largement inexploité.\n Vos principales responsabilités :\n- Développer le marché wallon en identifiant et prospectant de nouveaux clients industriels, principalement dans les secteurs de la construction de machines, des équipements agricoles et de l'industrie manufacturière.\n- Construire et entretenir des relations durables avec les décideurs techniques et commerciaux : responsables achats, directeurs de production, responsables engineering, etc.\n- Comprendre les activités, les processus de fabrication et les besoins techniques de vos prospects afin d'identifier de nouvelles opportunités commerciales.\n- Présenter les solutions de l'entreprise et accompagner les clients dans leurs projets, du premier contact jusqu'à la concrétisation des commandes.\n- Développer le portefeuille de clients existants en identifiant de nouveaux projets et des opportunités de collaboration supplémentaires.\n- Collaborer étroitement avec les équipes d'ingénieurs et d'Inside Sales pour construire des offres techniques et commerciales adaptées.\n- Assurer un suivi structuré de vos activités commerciales et de votre pipeline via le CRM.\n Le poste comporte une dimension importante de prospection, avec des cycles de vente relativement longs, pouvant aller de 12 à 24 mois.\n Vous travaillez de manière autonome sur votre région, tout en bénéficiant du soutien des équipes commerciales et techniques basées en Belgique et à l'international.\n Votre profil\n Nous recherchons avant tout un commercial expérimenté, capable de développer un marché sur le long terme et de construire des relations de confiance avec des interlocuteurs industriels.\n- Vous disposez de plusieurs années d'expérience dans une fonction commerciale B2B, idéalement auprès de clients industriels ou manufacturiers.\n- Vous connaissez le fonctionnement des entreprises de production et êtes à l'aise dans un environnement technique. Une expérience dans les composants mécaniques, les équipements industriels ou la construction de mach …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T09:36:42.757Z",
+    "location_class": "belgium"
+   },
+   "id": "7b60aea0ef6a"
+  },
+  {
+   "title": "Key Account Manager Retail & Grande Distribution",
+   "company": "Groupe Editor",
+   "location": "Wallonie, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Retail-Grande-Distribution-Wallonie-Groupe-Editor--2260117-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Et si votre talent commercial était au service des émotions ? Rejoignez un groupe leader et évoluez dans un univers créatif où les collections accompagnent les petits et grands moments de la vie et contribuent à créer du lien entre les personnes. \n A propos du Groupe EDITOR \n Le groupe EDITOR, fondé en 1972, est aujourd’hui le leader de la carterie et de l’emballage cadeau en Europe continentale . En Belgique, notre équipe compte 40 collaborateurs basés à Nivelles et s’appuie sur la force d’un groupe de plus de 500 collaborateurs en France.\n Ce qui fait notre différence :\n- La créativité : nous disposons du plus grand studio de création du secteur , composé de 35 collaborateurs, et collaborons avec plus de 60 agences et artistes internationaux pour proposer des collections uniques et inspirantes.\n- La qualité et l'engagement environnemental : nos produits sont fabriqués en France dans le cadre d'une démarche écoresponsable et bénéficient des certifications FSC® et PEFC, qui contribuent à une gestion responsable des ressources forestières : pour chaque arbre prélevé, de nouvelles plantations contribuent au renouvellement des forêts.\n- L'humain et les valeurs : notre force repose sur des équipes engagées, animées par des valeurs de solidarité et de responsabilité. Notre collaboration avec l'UNICEF illustre notre volonté de mettre notre créativité et notre savoir-faire au service d'une cause essentielle : aider les enfants à travers le monde.\n Vos responsabilités\n Votre mission : être un acteur clé de notre développement en Wallonie \n Véritable partenaire commercial de vos clients, vous êtes responsable du développement et de la rentabilité d'un portefeuille de comptes stratégiques, en combinant fidélisation, négociation et conquête de nouveaux clients.\n Vous accompagnez vos partenaires dans la valorisation de nos collections et exploitez les temps forts saisonniers pour stimuler leurs ventes et construire des collaborations durables, créatrices de valeur pour chacun.\n Vos responsabilités : \n Développement commercial et gestion des comptes clés \n- Fidéliser et développer un portefeuille de clients stratégiques.\n- Prospecter de nouveaux clients et identifier les opportunités de croissance.\n- Négocier les accords commerciaux annuels et assurer le suivi des contrats.\n- Élaborer et mettre en œuvre des plans de développement adaptés à chaque compte stratégique.\n Activation commerciale et collaboration interne \n- Stimuler les ventes en valorisant nos collections, nos nouveaux concepts et nos offres saisonnières.\n- Coordonner les opérations promotionnelles et les plans d'activation en magasin.\n- Collaborer étroitement avec les équipes de merchandising, le service clientèle et la direction.\n Pilotage de la performance \n- Analyser les performances commerciales et identifier les leviers d'amélioration.\n- Piloter l'activité commerciale afin d'atteindre les objectifs de chiffre d'affaires et de rentabilité.\n- Assurer un reporting régulier auprès des clients et de la direction.\n Votre profil\n Vous vous reconnaissez dans ce profil ? \n Votre expérience et vos compétences :\n- Vous disposez d'au moins 5 ans d'expérience commerciale en tant que Key Account Manager, Account Manager ou Business Developer.\n- Une expérience dans la grande distribution (GMS), le retail ou les biens de consommation constitue un réel atout.\n- Vous maîtrisez les techniques de négociation et de développement commercial.\n- Vous êtes à l'aise avec l'analyse des chiffres et des indicat …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T08:41:29.177Z",
+    "location_class": "belgium"
+   },
+   "id": "67425157af55"
+  },
+  {
+   "title": "Key Account Manager Retail & Grootdistributie",
+   "company": "Groupe Editor",
+   "location": "Vlaanderen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Retail-Grootdistributie-Vlaanderen-Groupe-Editor--2260115-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Wat als u uw commercieel talent zou inzetten om emoties te verbinden? Kom werken bij een toonaangevende groep en ontdek een creatieve wereld waarin onze collecties de kleine en grote momenten van het leven begeleiden en mensen dichter bij elkaar brengen. \n Over de EDITOR-groep \n De EDITOR-groep, opgericht in 1972, is vandaag marktleider in wenskaarten en geschenkverpakkingen in continentaal Europa. In België telt ons team 40 medewerkers in Nijvel en kunnen we rekenen op de kracht van een groep met meer dan 500 medewerkers in Frankrijk.\n Wat ons onderscheidt:\n- Creativiteit: we beschikken over de grootste ontwerpstudio in de sector, met 35 medewerkers, en werken samen met meer dan 60 internationale agentschappen en kunstenaars om unieke en inspirerende collecties aan te bieden.\n- Kwaliteit en milieubewust engagement: onze producten worden in Frankrijk vervaardigd volgens een milieubewuste aanpak en dragen de FSC®- en PEFC-certificeringen, die bijdragen aan verantwoord bosbeheer. Voor elke gekapte boom helpen nieuwe aanplantingen de bossen te vernieuwen.\n- Mensen en waarden: onze kracht ligt bij geëngageerde teams die solidariteit en verantwoordelijkheid hoog in het vaandel dragen. Onze samenwerking met UNICEF toont hoe we onze creativiteit en expertise inzetten voor een essentieel doel: kinderen wereldwijd helpen.\n Jouw verantwoordelijkheden\n Uw missie: een sleutelrol spelen in onze groei in Vlaanderen. \n Als echte commerciële partner van uw klanten bent u verantwoordelijk voor de groei en rendabiliteit van een portefeuille strategische klanten. Daarbij combineert u klantenbinding, onderhandelingen en het aantrekken van nieuwe klanten.\n U helpt uw partners onze collecties optimaal in de markt te zetten en benut seizoensgebonden verkoopmomenten om hun omzet te stimuleren en duurzame samenwerkingen op te bouwen die voor beide partijen waarde creëren.\n Uw verantwoordelijkheden: \n Commerciële ontwikkeling en beheer van keyaccounts \n- Een portefeuille strategische klanten onderhouden en verder uitbouwen.\n- Nieuwe klanten prospecteren en groeikansen identificeren.\n- Jaarlijkse commerciële overeenkomsten onderhandelen en contracten opvolgen.\n- Ontwikkelingsplannen op maat van elke strategische klant opstellen en uitvoeren.\n Commerciële activatie en interne samenwerking \n- De verkoop stimuleren door onze collecties, nieuwe concepten en seizoensaanbiedingen in de kijker te zetten.\n- Promotionele acties en activatieplannen in de winkels coördineren.\n- Nauw samenwerken met de merchandisingteams, de klantendienst en de directie.\n Resultaten opvolgen en aansturen \n- Commerciële resultaten analyseren en verbeterkansen identificeren.\n- De commerciële activiteiten aansturen om de omzet- en rendabiliteitsdoelstellingen te behalen.\n- Regelmatig rapporteren aan klanten en de directie.\n Jouw profiel\n Herkent u zichzelf in dit profiel? \n Uw ervaring en vaardigheden:\n- U hebt minstens 5 jaar commerciële ervaring als Key Account Manager, Account Manager of Business Developer.\n- Ervaring in de grootdistributie, retail of consumentengoederen is een belangrijke troef.\n- U beheerst onderhandelings- en commerciële ontwikkelingstechnieken.\n- U kunt vlot overweg met cijferanalyses en prestatie-indicatoren.\n- U beheerst het Nederlands uitstekend.\n- U hebt een goede kennis van Microsoft Office, in het bijzonder Excel en PowerPoint.\n Wat voor ons het verschil maakt:\n- Uw commerciële gedrevenheid en uw vermogen om kansen om te zetten in resultaten.\n- Uw sterke communicat …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T08:34:32.73Z",
+    "location_class": "belgium"
+   },
+   "id": "bc5b7cf6df13"
+  },
+  {
+   "title": "Key Account Manager",
+   "company": "The Adecco Group",
+   "location": "Dilbeek, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Dilbeek-The-Adecco-Group--2260157-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-14",
+   "description": "Introductie\n Nieuwe klanten aantrekken. Bestaande klanten laten groeien. Commerciële opportuniteiten omzetten in resultaat. \n Krijg jij energie van nieuwe klanten binnenhalen én bestaande klantenrelaties verder ontwikkelen? Bij Adecco Career Center krijg je de kans om beide te combineren.\n We zoeken een commerciële professional die graag nieuwe deuren opent, opportuniteiten detecteert en bedrijven overtuigt van de meerwaarde van onze HR-dienstverlening.\n Je combineert actieve B2B-prospectie met het verder uitbouwen van je bestaande klantenportefeuille. Je begrijpt de uitdagingen van bedrijven op vlak van personeel en talent en weet die te vertalen naar passende HR-oplossingen.\n We zoeken geen klassieke accountmanager die uitsluitend bestaande klanten beheert, maar een commerciële ondernemer die graag prospecteert, nieuwe samenwerkingen opstart en duurzame partnerships uitbouwt.\n Ervaring in B2B-sales binnen de dienstensector is hierbij belangrijk. Ervaring binnen HR, recruitment, staffing of consultancy is een sterke troef.\n Wat ga je doen? \n Je combineert twee belangrijke commerciële verantwoordelijkheden:\n Nieuwe klanten aantrekken \n- Je gaat actief op zoek naar nieuwe B2B-klanten en commerciële opportuniteiten.\n- Je prospecteert via telefoon, LinkedIn, netwerking, klantenbezoeken en andere kanalen.\n- Je brengt de behoeften en uitdagingen van potentiële klanten in kaart.\n- Je overtuigt decision makers van de meerwaarde van Adecco en onze HR-oplossingen.\n- Je voert commerciële gesprekken, onderhandelt voorstellen en sluit nieuwe samenwerkingen af.\n- Je bouwt een sterke commerciële pipeline uit en volgt je opportuniteiten nauwgezet op.\n Bestaande klanten laten groeien \n- Je beheert en ontwikkelt je eigen klantenportefeuille.\n- Je bouwt duurzame klantenrelaties op en groeit uit tot een vertrouwde commerciële gesprekspartner.\n- Je detecteert bijkomende behoeften en commerciële opportuniteiten.\n- Je speelt proactief in op toekomstige personeelsbehoeften en uitdagingen van klanten.\n- Je vertaalt de noden van klanten naar passende HR-oplossingen binnen het aanbod van Adecco.\n- Je volgt klantentevredenheid en commerciële resultaten op.\n- Je werkt nauw samen met interne teams om klanten de juiste oplossingen te bieden en rapporteert over je commerciële activiteiten en resultaten.\n Wie zoeken we? \n We zoeken iemand met commerciële drive, initiatief en doorzettingsvermogen. Iemand die graag deuren opent, kansen ziet en niet bang is om ervoor te gaan.\n- Je hebt enkele jaren ervaring in B2B-sales, business development of accountmanagement.\n- Je hebt ervaring binnen de dienstensector. Denk aan HR, recruitment, staffing, consultancy, outsourcing, facility of professionele dienstverlening.\n- Ervaring binnen de HR-sector is een sterke troef.\n- Actieve prospectie geeft je energie en je durft nieuwe klanten te benaderen.\n- Je bent sterk in communicatie, overtuigen en onderhandelen.\n- Je denkt commercieel, bent resultaatgericht en hebt oog voor opportuniteiten.\n- Je bouwt gemakkelijk duurzame klantenrelaties op.\n- Je werkt zelfstandig, neemt initiatief en gaat doelgericht te werk.\n- Je spreekt en schrijft vlot Nederlands en Frans.\n- Je beschikt over een rijbewijs B.\n Ons aanbod\n What's in it for you? \n- Een vast contract met aantrekkelijk loonpakket en bonusregeling.\n- Bedrijfswagen met tankkaart.\n- Maaltijdcheques.\n- Laptop en mobiel abonnement.\n- Groeps- en hospitalisatieverzekering.\n- 20 wettelijke verlofdagen + 12 ADV-dagen.\n- Opleidingen, coaching e …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-13T14:11:25.667Z",
+    "location_class": "belgium"
+   },
+   "id": "e1a265735464"
+  }
+ ]
+}
