@@ -1,0 +1,584 @@
+{
+ "stats": {
+  "date": "2026-12-19",
+  "run_id": 17,
+  "collected": 10341,
+  "unique": 8011,
+  "already_known": 50,
+  "new_after_filter": 18,
+  "pending_for_scoring": 18,
+  "drop_reasons": {
+   "title not a target role": 3714,
+   "title excluded": 3169,
+   "location outside target": 1048,
+   "location not confirmed as Belgium/remote-Europe": 8,
+   "requires 8+ years": 3,
+   "requires 10+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Majors Account Executive, DACH",
+   "company": "vercel",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/vercel/majors-account-executive-dach-221010",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-18",
+   "description": "About Vercel:\n Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience. \n Now we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide. \n About the Role:\n Vercel's sales team is filled with hardworking, deeply technical people spanning a range of business functions (developers, operations, marketing, product, IT) to help create a new category. We are a fast-growing organization with a strong preference to grow team members and promote from within! You will be the dominant driver of revenue growth and be on the front- lines of evangelizing our platform to both new and existing customers.\n If you’re based within a pre-determined commuting distance of one of our offices (SF, NY, London, or Berlin), the role includes in-office anchor days on Monday, Tuesday, and Friday. If you're located beyond that distance, the role is fully remote. For location-specific details, please connect with our recruiting team.\n What You Will Do:\n- Build and execute multi-year account plans across a curated set of named Major Accounts in DACH, with cloud, SI, and agency partners embedded in the strategy from day one\n- Develop and activate partner relationships to source pipeline, co-sell into accounts, and accelerate deal cycles\n- Drive net-new revenue through outbound ownership, deep discovery, executive alignment, and multi-threaded deal execution spanning engineering, product, procurement, legal, and the C-suite\n- Translate Vercel's platform into board-level narratives around developer productivity, infrastructure consolidation, and AI transformation as operational levers\n- Own complex commercial negotiations and position Vercel as a long-term strategic infrastructure partner embedded in your accounts' roadmaps for web and AI transformation\n About You:\n- 5-10+ years enterprise SaaS, with a track record of closing six and seven-figure deals in major or strategic accounts\n- Experienced working a partner-influenced or co-sell motion — you know how to activate a hyperscaler or SI/ISV relationship to open doors and accelerate deals, not just list them as references\n- Fluent in German and English; equally comfortable with a CTO on architecture and a CFO on TCO\n- A disciplined account planner who thinks in years, builds executive relationships from scratch, and sequences complex accounts to maximise long-term revenue\n- Fluent in MEDDPICC\n- Genuinely able to articulate AI and modern web technology - enough to lead credible conversations with senior engineering and product leadership without leaning on a solutions engineer initially\n- A value seller who leads with business outcomes, not feature lists\n- A disciplined forecaster and curator of tight systems hygiene\n Bonus If You:\n- Have a background in web development, developer tooling, web infrastructure, cloud, or AI/ML platforms\n- Come equipped with existing relationships with AWS, or other major SI/ISV players active in DACH\n- Have experience navigating ELAs, global framework agreements, or regulated industry procurement in the DACH market\n Benefits:\n- Great compensation package and stock options.\n- Inclusive Healthcare Package.\n- Learn and Grow - we provide mentorship and send you to events that help you build your network and …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "7c074306d159"
+  },
+  {
+   "title": "Enterprise Account Executive - Benelux",
+   "company": "chainguard",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/chainguard/enterprise-account-executive-benelux-76890",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-18",
+   "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. \nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. \nChainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.\n The role, in a nutshell: \n We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers shoes and wants our customers and prospects to see the immense value and expertise Chainguard's solutions offer. \n Skills/Job Requirements: \n- Define and execute sales plans for your assigned territory \n- Convey value prop and product differentiators to prospects and customers \n- Forecast, meet, and exceed quota \n- Through a combination of inbound and outbound leads, develop and manage leads funnel \n- Manage business and track opportunities through CRM and other supporting tools \n- Collaborate on and improve all aspects of the sales cycle, including product, support, and sales engineering \n- Understand the competitive market, being familiar with competing companies and their offerings \n Candidate Background: \n- 5+ years of Enterprise Sales Experience \n- Domain experience with one or more of the following required: Compute platforms (Kubernetes, Docker, AWS, Azure, Google Cloud), DevOps Tooling, CICD platforms (Github, Gitlab, jenkins)  and overall SDLC. \n- Strong track record consistently overachieving sales targets \n- Ability to learn new products and processes quickly \n- Competitive/Driven \n- Excellent communication skills verbal and written \n- Team player \n- Must be willing to travel to clients to support sales relationships (if required) \n- Entrepreneurial – Willing to go the extra mile, strong work ethic, resourceful.\n- Native Dutch or French and professional English \n Desired Qualifications: \n- SaaS or Developer tools sales experience \n- Startup experience \n- A strong sales aptitude and fundamental understanding of the sales process \n- A sound, tech-savvy business acumen and the ability to articulate a compelling value proposition in a complex and evolving business environment \n- Ability to thrive in an agile environment with an ever-evolving set of solution \n About Us\n We live and breathe our company values:\n- We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n- We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n- We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjoy the journey.\n- We trust each other and assume good intentions — We're transparent with decisions to empower team members to make well informed decisions.\n A few of the benefits we offer:\n- Flexible & Remote-First Culture: Work remotely with team meetup opportunities, bi-annual destination summits, and a monthly stipend for coworking spaces, phone and internet costs.\n- Our Approach to Equity: Recei …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "acfd84e48617"
+  },
+  {
+   "title": "Senior Account Executive",
+   "company": "mozilla",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mozilla/senior-account-executive-193721",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-18",
+   "description": "Why Mozilla? \n Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media, security and more. And we’re doing this while never losing our focus on our core mission – to make the internet better for people.  \n The Mozilla Corporation is wholly owned by the non-profit 501(c) Mozilla Foundation. This means we aren’t beholden to any shareholders — only to our mission. Along with thousands of volunteer contributors and collaborators all over the world, Mozillians design, build and distribute open-source software that enables people to enjoy the internet on their terms. \n About this team and role: \n Mozilla is seeking a proven, self-motivated, creative and resourceful individual to join as an  Account Executive on our global advertising sales team, focusing on Firefox.  \n The ideal candidate will have strong relationships, experience, and a sterling track record selling into Fortune 500 brands and their agencies.   \n What you’ll do: \n- Develop direct to client and agency relationships across UK & EU countries \n- Sell Mozilla's key suite of advertising products including Suggested Shortcuts, Search and Display / Native Advertising placements \n- Consistently meet and exceed sales goals (revenue and logo targets) \n- Understand client needs and present relevant solutions \n- Develop and maintain a strong sales pipeline via prospecting, outreach, and industry events \n- Track, analyze and communicate performance of advertiser campaigns \n- Keep up-to-date and detailed records of sales activity through our CRM tools \n- Present client feedback to Mozilla product and marketing teams and work to develop new sales offerings to meet client needs \n- Represent Mozilla values with prospects and clients regarding consumer choice, trust and privacy \n What you'll bring: \n- 5 - 7 years of related work experience in sales roles within the digital media industry \n- Bachelor’s Degree \n- Multi-lingual is preferred \n- Experience selling across all major markets across Europe \n- Strong rolodex of major agency and brands \n- Detailed knowledge of online media planning terms and processes \n- Deep understanding of Display, Search, ReTargeting, and similar performance media ad products \n- Understanding of cross platform sales (desktop, mobile, in app, content marketing) \n- Demonstrated record of success in a dynamic, goal-oriented sales environment \n- Dynamic, flexible, hard-working and highly organized approach \n- Excellent verbal and written communication skills \n- Self starter that is well organized with good attention to detail \n- Open to feedback (from clients and internal stakeholders) and quick to incorporate and adjust approach, as needed \n- Strong multi-tasking abilities \n- Strong project management skills \n- Proficiency with CRM systems \n- Passion for technology and privacy \n What you’ll get: \n- Generous performance-based bonus plans to all eligible employees - we share in our success as one team \n- Rich medical, dental, and vision coverage \n- Generous retirement contributions with 100% immediate vesting (regardless of whether you contribute) \n- Quarterly all-compa …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "278ad922c072"
+  },
+  {
+   "title": "Account Executive New Business, French Market (based in Barcelona)",
+   "company": "Theknotworldwide",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-18",
+   "description": "ABOUT US \n In more than ten countries around the world, The Knot Worldwide champions the power of celebration. Our global family of brands provide best-in-class products, services and content to take celebration planning from inspiration to action. At the core of our business is our industry-leading global online wedding Vendor Marketplace, connecting couples with local wedding professionals and a comprehensive suite of personalized wedding websites, planning tools, invitations, and registry services that make wedding planning easier for couples around the globe. Each year, we connect more than 4.5 million users with around 900,000 global small businesses through our Vendor Marketplace.\n LIFE AT TKWW \n At The Knot Worldwide, we believe in doing work that matters. Each year, we help millions of couples around the world celebrate life’s most meaningful moments, while also helping hundreds of thousands of global small business owners get discovered and scale. Life here means working alongside a team that cares deeply, not just about the work you do, but about the life you live. We prioritize employee well-being and development through meaningful opportunities for growth, and we celebrate milestones and wins in a big way. After all, celebrations are what we do best.\n ABOUT THE ROLE AND THE TEAM: \n We are a team of 80 Sales Representatives who love sales. We provide extensive training and professional development opportunities for significant career growth. This is not just a sales role—it is a consultative position where you will act as a trusted advisor to vendors. As a leading marketplace in the wedding sector, we are the go-to reference for businesses operating in this industry. This allows us to take a consultative sales approach, not only advising clients with personalized campaigns but also training them in marketing and sales strategies to help them grow their business.\n RESPONSIBILITIES: \n- Acquisition of new clients: Acquisition of new clients already present on the platform in a free format, to whom we offer up-selling to premium. Proactively identify and pursue new business opportunities through targeted outreach and relationship-building. \n- Management and expansion of the assigned client portfolio \n- Training and consulting for clients:  Provide guidance and support to clients, helping them understand and leverage products/services to meet their business needs.\n- Manage outbound sales activities : Conduct cold calling and prospecting activities to identify and engage new clients, leveraging a comprehensive understanding of the full sales cycle. \n- Manager inbound leads: Reach out to clients interested in learning more about our premium services guiding them through the benefits and opportunities available.\n SUCCESSFUL CANDIDATES HAVE: \n- Able to work on-site in our Barcelona office 2 days per week \n- Minimum 1 years of experience in sales and B2B  client management (new business development, client retention, and account management)\n- Strong commercial acumen and proven negotiation skills \n- Excellent listening and communication abilities\n- Highly results-oriented , determined, and team-driven\n- A strong passion for sales and a proactive approach to feedback and continuous improvement\n- Ability to work in multicultural, structured, and dynamic environments\n- Native-level French and fluent English proficiency \n WORK MODEL: \n This role is Together@TKWW-eligible and based near one of our office hubs. You’ll be expected to work in  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "69dfeed7ab35"
+  },
+  {
+   "title": "Senior Account Executive - Americas",
+   "company": "Hopae",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/hopae/remote-senior-account-executive-americas-116695",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-17",
+   "description": "🌍 About Hopae \n At Hopae , we're building the world's most trusted digital identity platform — private, secure, and built for real life. We believe identity should be in your control — not locked behind outdated systems or centralized gatekeepers.\n Our product, Hopae Connect, lets businesses verify real people across borders through a single API — no need to build country-by-country integrations themselves. Our technology powers instant, privacy-first verification across fintech, credentials, supply chain, and gaming — for IDV providers, e-signature platforms, and enterprises who need identity to just work, everywhere.\n Backed by top global investors, Hopae operates across Seoul, Paris, Luxembourg, and San Francisco , bringing together exceptional talent from over 10 nationalities. We move fast, think globally, and build products that define the future of identity.\n 💡 Why You’ll Love It Here\n- Global DNA: Work with exceptional peers across Seoul, Paris, and San Francisco\n- High Impact: Build technology shaping the global trust and identity landscape\n- Ownership Culture: No micromanagement — full trust, full accountability\n- Elite Standards: Work fast, learn fast, and grow with world-class peers\n- Inclusive & Respectful: 10+ nationalities, diverse perspectives, one vision\n- Growth Mindset: Access mentorship, leadership visibility, and continuous learning\n This position is open only for candidates based in the US & LATAM \n 🎯 What You'll Do \n The Americas is where Hopae’s next wave of growth gets built. The US, Brazil, Mexico and\n Argentina are live on Hopae Connect, and demand is coming from three directions at once: IDV providers adding government eID coverage, eSignature platforms facing new compliance deadlines, and regulated industries that need to verify real people across borders. \n As Senior Account Executive, Americas, you own that territory end to end. You are accountable to revenue, not activity.\n • Own the full cycle . First conversation to signed contract: qualification, technical discovery, commercial structuring, negotiation, and close. No handoffs to hide behind.\n • Sell across all three of our buyer types. IDV’s, eSignature providers, and medium to large regulated industry players. You will learn to move between a platform integration conversation and a bank compliance conversation in the same week.\n • Sell the recurring motion, not just the one-time check. Our strongest accounts use eID verification for ongoing login and session assurance, not a single onboarding event. Building that story into every deal is a core part of the job.\n • Work direct and through resellers . A meaningful share of Americas revenue arrives through resellers whose own customers are the real relying party. You will also sell directly to large platform companies that need ID verification in many countries. (banks, casinos, crypto, ride share, etc.)\n • Partner with BDR and Marketing on pipeline . You will inherit a researched target list and a BDR to work with, and you are expected to self-source alongside it.\n • Run a credible technical sale . Work directly with Engineering and Product on integration scoping, sandbox evaluations, and production testing, so deals close on substance rather\n than enthusiasm.\n • Keep the forecast honest. Clean HubSpot hygiene, real stage discipline, and a number you stand behind. We would rather hear bad news early than good news that does not land.\n • Be the voice of the Americas internally. Which countries, rails and …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "c56302b549eb"
+  },
+  {
+   "title": "Senior Account Executive, Commercial Accounts",
+   "company": "veeamsoftware",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-18",
+   "description": "Veeam is the Data and AI Trust Company, specializing in helping organizations ensure their data and AI are fully understood, secured, and resilient to enable the acceleration of safe AI at scale. As the market leader in both data resilience and data security posture management, Veeam is built for the convergence of identity, data, security, and AI risk. Headquartered in Seattle with offices in more than 30 countries, Veeam protects over 550,000 customers worldwide, who trust Veeam to keep their businesses running. Join us as we go fearlessly forward together, growing, learning, and making a real impact for some of the world’s biggest brands.\n About the Role \n As a   Commercial Account Executive , you will be responsible for developing and closing business opportunities in your assigned territory, working closely with our channel partners. Your focus will be on identifying, developing, and accelerating sales opportunities with partners, closing deals, and growing existing accounts through upselling and cross-selling.\n Location:   French-speaking Switzerland (Romandie) \n What You’ll Do \n- Develop sales opportunities in your territory and turn them into closed deals.\n- Work with channel partners to close deals with their end customers.\n- Proactively reach out to prospective customers, including through cold calling, to build a pipeline across mid-market and upper-mid-market accounts.\n- Identify and pursue upselling and cross-selling opportunities within the existing customer base.\n- Maintain accurate forecasts, account records, and opportunity information in Salesforce.\n- Propose, coordinate, and participate in marketing activities across your territory.\n What You’ll Bring \n- Experience in direct sales and new customer acquisition.\n- Familiarity with virtualization, cloud, or SaaS vendors is an advantage.\n- Ability to sell both through channel partners and directly to customers.\n- A proven track record of selling to IT infrastructure specialists.\n- A strong ability to create and develop new sales opportunities.\n- High motivation, energy, and a focus on closing deals.\n- Based in French-speaking Switzerland.\n- Willingness to travel at least 50% of the time.\n- Fluency in English, and French.\n What You’ll Get  \n- 25 paid vacation days annually, plus 4 extra global VeeaMe Days for self-care and 24 paid volunteer hours annually through Veeam Cares\n- Monthly medical allowance for flexible healthcare support\n- Mandatory pension plan with employer and employee contributions\n- Life insurance coverage \n- Disability pension providing income protection during long-term illness\n- Comprehensive accident insurance for both work-related and personal incidents\n- Daily indemnity insurance for income protection during illness\n- Access up to 12 free therapy sessions annually, plus legal and financial advice\n- Opportunities to learn and grow through on-demand libraries (LinkedIn Learning, O’Reilly), mentoring, workshops and learning events like our annual Global Day of Learning\n Veeam Software is an equal opportunity employer and does not tolerate discrimination in any form on the basis of race, color, religion, gender, age, national origin, citizenship, disability, veteran status or any other classification protected by federal, state or local law. All your information will be kept confidential.\n Personal data collected during the recruitment process will be processed in accordance with our Recruiting Privacy Notice , which explains how your information is col …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "dd089a873c88"
+  },
+  {
+   "title": "Strategic Account Executive - France",
+   "company": "Dragos",
+   "location": "",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dragos/strategic-account-executive-france-176114",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-19",
+   "description": "About the Company \n At Dragos, the mission is personal. The systems we protect deliver the water you drink, power your home, and keep the hospitals your community depends on running. Those critical infrastructure systems that power our civilization around the world are under attack every day by adversaries. When those systems fail, people are immediately  at risk.  We are the global leader in  xOT  cybersecurity, combining technology, threat intelligence, and expert services. The people here chose this work because they understand  what is  at stake . Here, you will find a remote-first mission-driven team across North America, Europe, the Middle East, and APAC built on authenticity, transparency, and trust. If safeguarding the systems that protect your family, friends, and community is the kind of work that matters to you, you are in the right place.   \n About the Role :   \n As a Senior Enterprise Sales Executive at Dragos, you’ll be at the forefront of driving revenue growth in your assigned territory. Your mission: win new business, expand strategic partnerships, and champion our full suite of cybersecurity solutions—including the Dragos Platform, Threat Intelligence and Professional Services. This role isn’t just about closing deals; it’s about building lasting relationships in the ICS/OT market, solving complex security challenges, and positioning Dragos as the trusted leader in the EU region. This role requires a strategic thinker who thrives in a fast-moving environment, taking ownership of complex deals and driving impact without excessive oversight.   \n Responsibilities :   \n- Identify, qualify, and secure new enterprise accounts within assigned territories, driving predictable revenue growth according to the Dragos GTM strategy.    \n- Develop and execute strategic account plans, ensuring long-term alignment between client needs and Dragos' solutions.   \n- Build and manage complex, multi-stakeholder sales cycles at both plant level and corporate level. Successfully navigate enterprise procurement processes.   \n- Promote and sell Dragos' full suite of solutions including the Dragos Platform, Threat Intelligence and Professional Services with a consultative approach.   \n- Maintain deep engagement across critical industries, including energy, manufacturing, utilities, and other infrastructure sectors.     \n- Collaborate cross-functionally with Solution Architects, Marketing Professionals, Channel Managers and Executives to refine strategy and execution.   \n- Partner with OEMs and channel partners to amplify business opportunities.   \n- Drive predictable forecasting and pipeline management using methodical sales frameworks (e.g., MEDDPICC, Value Selling).   \n- Craft compelling ROI narratives that demonstrate measurable business value, making it easy for customers to justify investment.    \n Qualifications :   \n- A French national   \n- 7+ years of enterprise sales experience in cybersecurity, ideally with exposure to the ICS/OT market.    \n- Proven ability to navigate enterprise buying processes, including budget management, stakeholder influence and procurement cycles.    \n- Strong relationships with C-level executives and experience managing multi-stakeholder negotiations.     \n- Track record of quota attainment in new ARR within complex accounts.     \n- Experience working with channel partners, including OEMs, VARs, Distributors, and GSIs.   \n- Technical awareness of threat intelligence, vulnerability management, and cybersecurity …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "a613429acd6a"
+  },
+  {
+   "title": "Account Manager",
+   "company": "Telenet Group",
+   "location": "Oost-Vlaanderen, Waasland, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Oost-Vlaanderen-Waasland-Telenet-Group--2260726-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-18",
+   "description": "Introductie\n Bij Telenet Business dragen we zakelijke klanten hoog in het vaandel en worden ze in de watten gelegd. We zetten de digitale deur wijd open voor bedrijven, organisaties en overheden, zodat ze hun concurrenten een stap voor blijven, het maximale uit online vergaderingen halen, achter hun scherm de beste deals sluiten en altijd en overal bereikbaar zijn. Dat doen we met een sterk team en een al even sterk aanbod – van internet en digitale tv tot mobiele en vaste telefonie, maar ook met digitale oplossingen op het gebied van IT, hosting, camerabewaking, gebouwbeheer, enzovoort ... We doen al heel wat, maar samen met jou als Regional Account Manager kunnen we misschien nog wel meer bereiken?\n Jouw verantwoordelijkheden\n Je taken als Regional Accountmanager voor de regio Oost Vlaanderen zijn: \nAls regional accountmanager ben je het aanspreekpunt voor de SME-markt in Oost Vlaanderen (Waasland). Door je netwerk uit te breiden en kansen te zoeken, fungeer je binnen de regio als contactpersoon voor bedrijven met 10 tot 200 medewerkers die op zoek zijn naar de juiste telecomoplossing.\n Jouw rol als accountmanager: \n- Kansen signaleren en omzetten in omzet. Je gaat actief op zoek naar nieuwe zakelijke klanten binnen jouw regio.\n- Klanten adviseren en begeleiden naar de juiste oplossing. Door goed te luisteren naar en inzicht te krijgen in de behoeften van de klant, kun je hen de juiste producten en oplossingen uit ons aanbod aanbieden.\n- Je activiteiten rapporteren voor een goede opvolging.\n- Het opvolgen van een groeiende klantenportefeuille. Je haalt veel voldoening uit het leggen van nieuwe contacten en het onderhouden van relaties. \n- Klanten begeleiden bij het digitaliseringsproces . Je bezoekt hen om hun behoeften in kaart te brengen en onze oplossingen te presenteren.\n Jouw profiel als accountmanager\n- In de kern een salesprofiel met minimaal vijf jaar verkoopervaring in B2B-accountmanagement in telecomm sector en een affiniteit met technologie en digitalisering. \n- Iemand die kan denken en handelen op bachelorniveau. Of je dat diploma daadwerkelijk hebt, is minder belangrijk.\n- Je voelt je thuis in een B2B-omgeving en hebt eerder in een commerciële functie voor de SME-markt gewerkt .\n- Klantgericht en proactief. Zodra je hoort over een potentiële klant, onderneem je direct actie.\n- Resultaatgericht. Je haalt voldoening uit het sluiten van deals en het werven van nieuwe klanten.\n- Je spreekt, leest en schrijft vloeiend Nederlands en Engels.  \n Ons aanbod voor jou\n Bij Telenet group krijg je meer dan alleen een aantrekkelijk brutoloon. We geloven sterk in resultaten en ownership : we verwachten engagement en impact, en geven jou ook het vertrouwen en de ruimte om het verschil te maken. Wat jij realiseert, telt echt.\n Naast een dertiende maand en vakantiegeld kan je rekenen op een uitgebreid pakket aan extralegale voordelen dat je ondersteunt in je dagelijkse leven én je werk.\n Wat mag je concreet verwachten? \n- Mobiliteitsbudget:  bedrijfswagen\n- Maaltijdcheques en ecocheques\n- Telewerkvergoeding of forfaitaire onkostenvergoeding\n- Smartphone, mobiel abonnement, laptop \n- Personeelskorting op jouw internet thuis, digitale TV en mobiele abonnement(en)\n- Collectieve bonus \n- Hospitalisatieverzekering (inclusief ambulant plan) en groepsverzekering\n- 20 wettelijke verlofdagen en 12 ADV-dagen\n We vinden het belangrijk dat je je kan blijven ontwikkelen. Daarom investeren we in jouw groei via ons intern leerplatform , coaching en leren …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-15T10:52:45.38Z",
+    "location_class": "belgium"
+   },
+   "id": "2c328dd6f855"
+  },
+  {
+   "title": "Account Manager | Bedrijfsevents & Partnerships",
+   "company": "Sales Talents",
+   "location": "Gent, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Bedrijfsevents-Partnerships-Gent-Sales-Talents--2260385-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-15",
+   "description": "Hoe krijg je een Oost-Vlaams bedrijf zover om zijn volgende event of teambuilding bij jou te organiseren? Dat begint met weten wie beslist, wat het bedrijf wil bereiken en wanneer je aan tafel moet zitten. Als Account Manager krijg je de ruimte om zelf die gesprekken te openen en je regio verder uit te bouwen.\n Jouw verantwoordelijkheden\n- Je brengt je regio in kaart, bepaalt welke bedrijven je wil bereiken en neemt zelf het initiatief om afspraken te maken.\n- Je bouwt relaties op met zaakvoerders, directieleden en verantwoordelijken binnen HR, marketing en communicatie.\n- Je vraagt door naar de bedoeling van een evenement, het aantal gasten, het budget en de timing. Op basis daarvan werk je een commercieel voorstel uit.\n- Je begeleidt het volledige verkooptraject, van het eerste contact en de offerte tot de onderhandelingen en het akkoord.\n- Je ontwikkelt bestaande klanten verder. Een bedrijf dat vandaag tickets aanbiedt als personeelsvoordeel, kan morgen bij jou aankloppen voor een familiedag.\n- Je stemt voorstellen af met de interne eventteams, houdt je pipeline bij in het CRM en rapporteert rechtstreeks aan de Sales Director.\n Jouw profiel\n- Je hebt een stevig trackrecord in B2B-sales, idealiter in dienstenverkoop, en kan voorbeelden geven van klanten die je zelf hebt aangebracht en uitgebouwd.\n- Je krijgt energie van actieve prospectie en voelt je thuis in gesprekken met beslissers.\n- Je kan schakelen tussen een voorstel dat snel rond is en een dossier dat meerdere maanden opvolging vraagt.\n- Je werkt zelfstandig en planmatig. Je brengt structuur in je regio, houdt overzicht over je dossiers en maakt duidelijke afspraken met klanten.\n- Je spreekt en schrijft uitstekend Nederlands en hebt een basiskennis Frans. Engels is een plus.\n- Ervaring met Microsoft Dynamics, LinkedIn Sales Navigator of vergelijkbare tools is mooi meegenomen.\n Ons aanbod\n- Een vast brutomaandloon tot € 4.500, afhankelijk van jouw ervaring .\n- Een jaarlijkse prestatiebonus van circa € 12.000 tot € 13.000 bruto .\n- Een volledig elektrische bedrijfswagen , zoals een VW ID.4 of Mercedes CLA 200.\n- Maaltijdcheques van € 4,75 vanaf één jaar anciënniteit.\n- Een groepsverzekering .\n- Een hospitalisatieverzekering voor jou en je volledige gezin .\n- Een laptop en gsm .\n- 12 ADV-dagen boven op je wettelijke vakantiedagen, binnen een voltijdse werkweek van 40 uur.\n- Bijkomende voordelen via de groep.\n- Twee kantoordagen per week en veel autonomie om je prospectie op het terrein te organiseren.\n- Een extra commerciële functie waarin je mee bepaalt hoe je het B2B-netwerk in Oost-Vlaanderen uitbreidt.\n- Een familiaal team met vier verkopers op het terrein en ondersteuning om de interne tools te leren kennen.\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in via de onderstaande knop.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T15:16:11.47Z",
+    "location_class": "belgium"
+   },
+   "id": "29167f99247a"
+  },
+  {
+   "title": "Account Manager",
+   "company": "International SOS France",
+   "location": "Brussels, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Brussels-International-SOS-France--2260816-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-17",
+   "description": "International SOS is the world’s leading medical and security services company. We help organizations and their people reduce exposure to health and security risks through tailored services, medical assistance, and emergency response in over 90 countries. Our clients include multinational corporations, governments, and NGOs.\n As an Account Manager , you will play a vital role in supporting and growing our portfolio of corporate clients across the Belux region, with a focus on Belgium. Working alongside senior account managers and cross-functional teams, you will ensure client satisfaction, retention, and expansion opportunities through proactive relationship management and service excellence. \n You report directly to the Sales & Marketing Director Belux. You will be based in the Brussels Office.\n Jouw verantwoordelijkheden\n Key responsibilities \n- Account Support & Management: Assist in managing a portfolio of B2B clients, ensuring their ongoing satisfaction with International SOS services.\n- Client Relationship Building : Develop and nurture trusted relationships with key client contacts through regular communication and service reviews.\n- Upselling & Renewals : Identify opportunities to upsell or cross-sell additional services and support renewal processes in collaboration with senior team members.\n- Reporting & Insights : Prepare usage reports, client presentations, and performance reviews to support strategic decision-making and client engagement.\n- Onboarding & Training : Support the onboarding of new clients and deliver basic training on our services and platforms.\n- Internal Collaboration : Liaise with operations, medical, security, and billing teams to resolve client queries and ensure service delivery meets client expectations.\n- Market Intelligence : Stay informed about industry trends, competitor activities, and client needs in the B2B and travel risk management space.\n Jouw profiel\n About you \n- Bachelor’s or Master degree in Business, Communications, International Relations, or related field\n- 5 years of experience in a client-facing or B2B support role \n- Strong verbal and written communication skills in English, Dutch and French \n- Ability to juggle multiple account management projects at a time, while maintaining sharp attention to detail\n- Excellent listening, negotiation and presentation abilities\n- Excellent interpersonal and organizational skills\n- Proactive, customer-focused mindset with an eye for detail\n- Ability to manage multiple priorities and deadlines\n- Good knowledge of MS Office and CRM tools (Salesforce is a plus)\n- Enthusiasm for working in a dynamic, multicultural, and mission-driven environment\n- Personality: A proactive, adaptable individual who thrives in a dynamic, ever-changing environment\n- Customer Focus: A strong desire to understand clients' challenges and deliver solutions that meet their needs while identifying opportunities for growth\n- Organization: The ability to manage multiple priorities effectively, with a structured and detail-oriented approach\n- Moderate travel may be required within Europe (France, Luxembourg, London)\n Ons aanbod\n Benefits \n- A career-launching role within a global leader in medical and security assistance\n- Mentorship and training from experienced account managers\n- Exposure to a wide range of industries and international clients\n- Competitive salary and benefits package (group & hospital insurance, meal vouchers)\n- Be a part of an international, innovative and highl …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-16T13:43:53.9Z",
+    "location_class": "belgium"
+   },
+   "id": "b42f4cd4c190"
+  },
+  {
+   "title": "Account Manager HVAC",
+   "company": "Sales Talents",
+   "location": "Zellik, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-HVAC-Zellik-Sales-Talents--2260386-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-15",
+   "description": "Ben jij een commercieel talent met een passie voor techniek en interesse in de HVAC-sector? Voor een gevestigde speler binnen de wereld van verwarming, ventilatie en klimaatoplossingen zoeken we een gedreven Accountmanager HVAC . In deze functie krijg je de kans om duurzame klantenrelaties uit te bouwen, nieuwe commerciële opportuniteiten te ontwikkelen en mee te werken aan de verdere groei van het bedrijf. We zoeken iemand die dit wil doen in de regio van Antwerpen, Limburg en het oosten van Vlaams-Brabant.\n Jouw verantwoordelijkheden\n- Je bent verantwoordelijk voor het beheren en verder uitbouwen van een bestaande klantenportefeuille binnen de HVAC-sector.\n- Je gaat actief op zoek naar nieuwe commerciële opportuniteiten en bouwt duurzame relaties uit met potentiële klanten (vnl. installateurs.\n- Je adviseert klanten over technische HVAC-oplossingen en denkt mee na over de meest geschikte toepassingen voor hun projecten.\n- Je onderhoudt nauwe contacten met klanten en volgt hun behoeften, projecten en commerciële opportuniteiten proactief op.\n- Je onderhandelt over commerciële voorwaarden en begeleidt het volledige verkoopproces, van eerste contact tot afsluiting.\n- Je werkt nauw samen met interne technische en commerciële collega's om klanten een optimale service te bieden.\n- Je volgt marktontwikkelingen en trends binnen de HVAC-sector op en vertaalt deze naar nieuwe commerciële mogelijkheden.\n- Je bewaakt je commerciële doelstellingen en zorgt voor een nauwkeurige opvolging van je activiteiten en resultaten.\n Jouw profiel\n- Je beschikt over een commerciële achtergrond en een sterke affiniteit met techniek , bij voorkeur binnen HVAC of een aanverwante technische sector.\n- Je hebt ervaring in B2B-sales en voelt je thuis in een omgeving waar technische oplossingen centraal staan.\n- Je bent een geboren relatiebouwer die commerciële opportuniteiten weet te herkennen en te benutten.\n- Je combineert een klantgerichte aanpak met commercieel inzicht en sterke onderhandelingsvaardigheden.\n- Je werkt zelfstandig, neemt initiatief en weet je agenda en klantenportefeuille efficiënt te beheren.\n- Je bent communicatief sterk en weet zowel technische als commerciële gesprekspartners te overtuigen.\n- Je bent resultaatgericht, gedreven en haalt energie uit het realiseren van commerciële doelstellingen.\n- Je bent leergierig en volgt nieuwe ontwikkelingen en innovaties binnen de HVAC-sector met interesse op.\n Ons aanbod\n- Een uitdagende commerciële functie binnen een stabiele en professionele omgeving in de HVAC-sector.\n- Een gevarieerde rol met ruimte voor zelfstandigheid, initiatief en persoonlijke ontwikkeling.\n- De mogelijkheid om duurzame klantenrelaties uit te bouwen en een concrete bijdrage te leveren aan de verdere commerciële groei.\n- Een aantrekkelijk bruto maandloon afhankelijk van je ervaring en expertise.\n- Een jaarlijkse brutobonus gekoppeld aan het behalen van KPI's.\n- Een representatieve bedrijfswagen met laadpas voor Europa en tankmogelijkheden in België.\n- Maaltijdcheques van € 8 per gewerkte dag.\n- Ecocheques ter waarde van € 250 per jaar.\n- Een netto-onkostenvergoeding per maand .\n- Een groepsverzekering met een werkgeversbijdrage van 5% .\n- Een hospitalisatieverzekering , met mogelijkheid tot aansluiting van kinderen en de samenwonende partner.\n- Een laptop om je werkzaamheden optimaal te ondersteunen.\n- Een 40-urenwerkweek met 12 ADV-dagen , boven op de wettelijke vakantiedagen.\n Geïnteresseerd?\n Dien je sollicitatie alstublieft in  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T15:16:14.903Z",
+    "location_class": "belgium"
+   },
+   "id": "45689c1ace21"
+  },
+  {
+   "title": "Account Manager Automation",
+   "company": "Sales Talents",
+   "location": "Leuven, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Automation-Leuven-Sales-Talents--2260383-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-15",
+   "description": "Ben jij commercieel gedreven, technisch geïnteresseerd en klaar voor een internationale uitdaging? Voor een innovatieve speler binnen de wereld van automation en machine vision zoeken we een Accountmanager Automation die mee wil bouwen aan de verdere groei van het internationale partnernetwerk. In deze functie combineer je relatiebeheer met business development en krijg je de kans om actief samen te werken met distributeurs en commerciële partners in verschillende landen.\n Jouw verantwoordelijkheden\n- Je bent het eerste aanspreekpunt voor internationale partners, resellers en distributeurs en bouwt duurzame commerciële relaties met hen uit.\n- Je beheert en ontwikkelt bestaande partnerships en gaat actief op zoek naar nieuwe commerciële opportuniteiten.\n- Je bezoekt regelmatig partners in het buitenland om de samenwerking te versterken, hun behoeften te begrijpen en verdere groei te stimuleren.\n- Je ondersteunt partners bij commerciële en productgerelateerde vragen en schakelt waar nodig met interne technische specialisten.\n- Je begeleidt nieuwe partners tijdens hun onboarding en organiseert producttrainingen en commerciële opleidingen.\n- Je volgt commerciële leads en opportuniteiten op en ondersteunt partners bij het succesvol afronden van verkooptrajecten.\n- Je analyseert verkoopresultaten en KPI's, detecteert groeimogelijkheden en werkt samen met het salesmanagement aan het behalen van de commerciële doelstellingen.\n- Je zorgt voor een nauwkeurige opvolging van commerciële activiteiten, klantencontacten en opportuniteiten in het CRM-systeem.\n- Je werkt nauw samen met interne afdelingen zoals sales, productmanagement en technische ondersteuning.\n Jouw profiel\n- Je beschikt over een bachelordiploma , bij voorkeur in een commerciële, bedrijfskundige of technische richting.\n- Je hebt een eerste commerciële ervaring binnen B2B-sales, accountmanagement of partner management.\n- Je hebt affiniteit met technische producten en interesse in automation, industriële technologie of machine vision.\n- Je bent communicatief sterk, klantgericht en weet op een natuurlijke manier duurzame professionele relaties op te bouwen.\n- Je combineert commercieel inzicht met een proactieve aanpak en weet opportuniteiten om te zetten in concrete resultaten.\n- Je spreekt en schrijft vloeiend Engels, Nederlands en Frans .\n- Je werkt vlot met MS Office, voornamelijk Excel en Word. Ervaring met CRM- en ERP-systemen is een pluspunt.\n- Je bent zelfstandig, organisatorisch sterk en weet verschillende projecten en contacten efficiënt op te volgen.\n- Je bent flexibel, oplossingsgericht en voelt je thuis in een internationale werkomgeving.\n- Je bent bereid om 25 tot 30% van je tijd internationaal te reizen , voornamelijk binnen Europa, maar ook naar landen zoals Turkije en Israël.\n Ons aanbod\n- Een uitdagende internationale commerciële functie binnen een innovatieve en technologisch gedreven omgeving.\n- De mogelijkheid om een internationaal partnernetwerk verder uit te bouwen en een concrete bijdrage te leveren aan de commerciële groei.\n- Een gevarieerde functie met een mooie combinatie van accountmanagement, business development en internationale contacten.\n- Een zelfstandige rol met ruimte voor initiatief en persoonlijke ontwikkeling.\n- Een aantrekkelijk bruto maandloon , aangevuld met een jaarlijkse bonus.\n- Een bedrijfswagen met tankkaart of laadpas .\n- Maaltijdcheques van € 6 per gewerkte dag.\n- Een DKV-hospitalisatieverzekering .\n- De mogelijkheid om remote te werken, g …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T15:16:09.883Z",
+    "location_class": "belgium"
+   },
+   "id": "faaea4a93c7b"
+  },
+  {
+   "title": "Accountmanager | Klimatisatie",
+   "company": "Sales Talents",
+   "location": "Zellik, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-Klimatisatie-Zellik-Sales-Talents--2260384-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-15",
+   "description": "Wil jij werken bij een marktleider én binnen jouw regio dé referentie zijn in HVAC? Voor een sterk verankerde speler binnen klimaatoplossingen zoeken we een Accountmanager (Oost- & West-Vlaanderen) . Deze organisatie heeft een uitstekende reputatie bij professionele installateurs en distributiepartners en blijft investeren in duurzame groei, innovatie en lange termijn relaties.\n Jouw verantwoordelijkheden\n Als Accountmanager ben je verantwoordelijk voor het onderhouden van een bestaand netwerk van installateurs, aangevuld met gerichte prospectie. Je combineert relatiebeheer (60–70%) met actieve business development (30–40%) .\n- Je beheert en versterkt relaties met installateurs in jouw regio\n- Je detecteert opportuniteiten en vertaalt deze naar concrete sales\n- Je bouwt actief jouw klantenportefeuille verder uit\n- Je fungeert als sparringpartner voor klanten binnen hun projecten\n- Je werkt nauw samen met interne sales, marketing en projectteams\n- Je houdt voeling met de markt en weet perfect wie de relevante spelers zijn\n- Je krijgt hierbij veel autonomie en verantwoordelijkheid, met focus op resultaat en impact.\n Jouw profiel\n We zoeken een commerciële go-getter met technische feeling en een sterke aanwezigheid in de sector.\n- Min. 5 jaar ervaring in B2B sales\n- Ervaring binnen een technische sector (HVAC, bouw, projectmarkt, …)\n- Kennis van of affiniteit met installateurs\n- Sterke commerciële drive en ownership\n- Nederlands zeer goed, Frans en Engels zijn een plus\n Ons aanbod\n- Vast bruto maandloon tot €5.700 , afhankelijk van jouw ervaring\n- Een bonus\n- Bedrijfswagen (VW Arteon) + laadpas\n- Netto onkostenvergoeding\n- Maaltijdcheques: €8/dag\n- Groepsverzekering (5%)\n- Hospitalisatieverzekering (incl. gezin)\n- Ecocheques: €250\n- 12 ADV-dagen (40u/week)\n- Laptop + professionele tools\n- Daarnaast krijg je een grondige onboarding en productopleiding , aangevuld met training on-the-job.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T15:16:10.767Z",
+    "location_class": "belgium"
+   },
+   "id": "f5909d8a2981"
+  },
+  {
+   "title": "Account Manager B2B",
+   "company": "Telenet Group",
+   "location": "Bruxelles, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-B2B-Bruxelles-Telenet-Group--2260723-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-18",
+   "description": "Introduction\n Chez Telenet Business, vous accordez la priorité absolue à nos clients professionnels et vous leur offrez un service irréprochable. Grâce à notre offre exceptionnelle, vous aidez les entreprises, les organisations et les administrations publiques à organiser des réunions en ligne fluides, à bénéficier d’une accessibilité optimale, d’un hébergement à toute épreuve, de locaux sécurisés, etc. En bref : tout ce dont ils ont besoin pour être en tête dans le domaine numérique et pouvoir donner le meilleur d’eux-mêmes. Qu’en pensez-vous ? Envie de rejoindre notre équipe pour donner le meilleur de vous-même ?\n Vos responsabilités\n Vos responsabilités en tant que Regional Account Manager pour la région de Bruxelles: \n En tant que Regional Account Manager, vous êtes l’interlocuteur des PME de votre région. Vous développez activement votre réseau, détectez de nouvelles opportunités commerciales et nouez des relations durables avec les entreprises de votre région. Votre cible : les entreprises de 10 à 200 collaborateurs à la recherche de solutions télécom adaptées à leurs besoins.\n Votre rôle en tant que Regional Account Manager : \n- Détecter de nouvelles opportunités commerciales et les transformer en chiffre d’affaires. Vous prospectez activement de nouveaux clients PME B2B dans votre région.\n- Comprendre, conseiller et accompagner vos clients. Grâce à votre écoute et à votre compréhension de leurs besoins, vous leur proposez les produits et solutions les plus adaptés de notre portefeuille.\n- Assurer un reporting régulier de vos activités et garantir un suivi commercial efficace.\n- Développer votre portefeuille clients. Vous prenez plaisir à créer de nouveaux contacts, à développer votre réseau et à construire des relations clients durables.\n- Accompagner vos clients dans leur transformation digitale. Vous les rencontrez afin de comprendre leurs besoins et de leur présenter les solutions qui peuvent soutenir leur activité.\n Votre profil en tant qu’Account Manager\n- Vous êtes un commercial dans l’âme et disposez d’ au moins cinq ans d’expérience en account management B2B dans le secteur des télécommunications , avec un réel intérêt pour la technologie et la digitalisation.\n- Vous réfléchissez et agissez à un niveau bachelor. Le diplôme en lui-même est moins important que votre expérience et vos compétences.\n- Vous vous sentez parfaitement à l’aise dans un environnement B2B et avez déjà acquis une expérience commerciale auprès des PME .\n- Vous êtes orienté client et proactif : lorsqu’une opportunité se présente, vous passez rapidement à l’action.\n- Vous êtes orienté résultats et aimez conclure des contrats et conquérir de nouveaux clients.\n- Vous maîtrisez parfaitement le français et l'anglais et avez une bonne connaissance du néerlandais. \n Notre offre pour vous\n Chez Telenet group, vous bénéficiez de bien plus qu’un salaire brut attractif. Nous accordons une grande importance aux résultats et à la prise de responsabilités : nous attendons de vous de l’engagement et de l’impact, tout en vous donnant la confiance et la liberté nécessaires pour faire la différence. Ce que vous accomplissez compte réellement.\n En plus d’un treizième mois et du pécule de vacances, vous bénéficiez d’un ensemble complet d’avantages extralégaux qui vous accompagnent au quotidien, tant dans votre vie professionnelle que personnelle.\n Concrètement, à quoi pouvez-vous vous attendre ? \n- Un budget mobilité : une voiture de société  \n- Des chèques-repas et des é …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-15T10:48:01.56Z",
+    "location_class": "belgium"
+   },
+   "id": "60b66a52479c"
+  },
+  {
+   "title": "Account Manager België | Urban Parking Technology",
+   "company": "Oryx World BV",
+   "location": "Vlaanderen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Belgie-Urban-Parking-Technology-Vlaanderen-Oryx-World-BV--2260815-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-17",
+   "description": "ParkBee\n ParkBee is een missiegedreven technologiebedrijf dat verborgen parkeercapaciteit in steden toegankelijk maakt via een slim digitaal platform. Het bedrijf werkt samen met vastgoedeigenaren, hotels, kantoren en commerciële parkeerexploitanten en koppelt beschikbare parkeerplaatsen aan automobilisten via het eigen platform én partners zoals EasyPark en Yellowbrick. Daarmee creëert ParkBee extra omzet voor vastgoedpartners én helpt het steden leefbaarder te maken. Inmiddels is ParkBee marktleider in online parkeerreserveringen in Nederland en België en actief in onder andere Duitsland en het Verenigd Koninkrijk. De ambitie? Dominant worden in minimaal tien Europese landen.\n ParkBee werd ongeveer tien jaar geleden opgericht in Amsterdam door twee ondernemers die zagen hoeveel parkeergarages structureel leegstaan, terwijl steden dichtslibben met straatparkeren. Vanuit die visie bouwde het bedrijf een uniek technologieplatform. Vandaag werken er circa 60 collega’s van meer dan 20 nationaliteiten binnen een ondernemende, internationale cultuur waarin ownership, samenwerking en impact centraal staan. De Belgische markt biedt een interessant potentieel en jij krijgt hierin een belangrijke rol.\n Focus op nieuwe parkeerlocaties \n De Belgische markt biedt veel potentieel voor ParkBee. Sinds de komst van de eerste commerciële collega in België ontwikkelt de markt zich zo positief dat ParkBee haar Belgische team uitbreidt. Waar jouw collega zich voornamelijk richt op het uitbouwen van strategische partnerships en bestaande accounts, ligt jouw focus op het winnen van nieuwe klanten. Je focus ligt in eerste instantie op Antwerpen en Brussel, maar ook andere Vlaamse steden bieden interessante commerciële kansen. Denk hierbij aan hotels, hotelketens, kantoorgebouwen, supermarkten en vastgoedpartijen. Het doel is helder: zoveel mogelijk interessante parkeerlocaties aansluiten en Parkbee laten groeien in België.\n Jouw missie \n ParkBee bouwt aan het grootste interconnected parkeernetwerk van Europa door bestaande parkeerlocaties en parkeerders via één slim platform met elkaar te verbinden. Jij krijgt de verantwoordelijkheid om nieuwe parkeerlocaties aan ParkBee te verbinden en de Belgische markt verder uit te bouwen. Daarmee draag je direct bij aan efficiënter gebruik van bestaande parkeerruimte, leefbare steden met minder auto’s op straat en een toekomst waarin automobilisten altijd de juiste parkeerplek vinden.\n Jouw rol\n Je werkt nauw samen met Tim, Key Account Manager België, en rapporteert aan Godfried, Commercial Director van B2B Sales. Daarnaast heb je regelmatig contact met jouw collega’s in Amsterdam. Je werkt vanuit je home office, bent veel onderweg naar potentiële klanten en bezoekt 3 à 4 keer per maand het hoofdkantoor in Amsterdam voor salesmeetings en teamoverleg. Tijdens de onboarding periode zul je vaker in Amsterdam zijn, zodat je snel onderdeel wordt van het internationale team van ParkBee.\n Van prospect tot nieuwe partner \n Je bent verantwoordelijk voor het volledige salestraject, van actieve prospectie tot het sluiten van contracten. Je verdiept je in de behoeften van potentiële klanten en weet de commerciële meerwaarde van ParkBee helder over te brengen. Je gesprekspartners variëren van hotelmanagers en vastgoedeigenaren tot property managers en directieleden van grotere organisaties. Je bent veel onderweg, bezoekt prospects, vertegenwoordigt ParkBee op events en bouwt actief aan jouw netwerk. Vanuit jouw kennis van de markt de …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-16T13:42:18.523Z",
+    "location_class": "belgium"
+   },
+   "id": "835afb71b687"
+  },
+  {
+   "title": "Accountmanager Government & Healthcare",
+   "company": "Monitor HR Consulting",
+   "location": "Olen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Accountmanager-Government-Healthcare-Olen-Monitor-HR-Consulting--2260427-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-15",
+   "description": "Bij DOBIT combineren we technologie met een flinke dosis creativiteit. Vanuit Olen bedenken en realiseren we digitale toepassingen die je elke dag kan tegenkomen. Denk aan een interactieve schermopstelling bij een retailer, digitale communicatie in een bedrijfsgebouw of een systeem dat bezoekers aan het loket vlotter op weg helpt.\n We zijn een familiebedrijf met meer dan 40 jaar ervaring en werken voor klanten zoals Schoenen Torfs, Delhaize en Decathlon, maar ook voor steden, gemeenten en zorginstellingen. Wat we graag doen? Samen uitzoeken welke technologie past bij wat een klant wil bereiken, en die ideeën tot leven brengen.\n Ter versterking zijn we op zoek naar een Accountmanager Government & Healthcare  om het team in Olen te vervoegen.\n Wat wordt er van jou verwacht?\n Als Accountmanager Government & Healthcare beheer je een bestaande klantenportefeuille, waaronder steden, gemeenten, ziekenhuizen en zorginstellingen. Je bouwt die relaties verder uit, volgt langetermijncontracten en serviceafspraken op en zoekt actief naar nieuwe opportuniteiten. Je gaat bij klanten langs en vertegenwoordigt DOBIT op vakbeurzen en sectorevenementen. Samen met de Solutions Manager vertaal je klantvragen naar oplossingen voor bijvoorbeeld wachtrijbeheer, afsprakenbeheer en digitale schermcommunicatie.\n Concreet betekent dit dat je:\n- Een bestaande klantenportefeuille beheert en je bouwt die verder uit. We focussen op langetermijncontracten en serviceafspraken.\n- Nieuwe commerciële opportuniteiten detecteert binnen de publieke sector en healthcare.  \n- Actief aanbestedingen en overheidsopdrachten opvolgt en de commerciële trajecten mee in goede banen leidt.\n- Klantbehoeften analyseert en een technische oplossingen weet voor te stellen aan je klant.  Hiervoor werk je nauw samen met je technische collega's.\n- Presentaties en demonstraties bij klanten verzorgt en mee het commerciële verhaal brengt.\n- Het volledige commerciële traject opvolgt: van eerste contact en behoefteanalyse tot offerte, onderhandeling en afsluiting.\n- De markt en relevante ontwikkelingen opvolgt en DOBIT verder op de kaart zet binnen jouw marktsegment. Denk aan klantbezoeken, vakbeurzen en evenementen.\n Wie zoeken we?\n We zoeken een gedreven B2B-salesprofessional die energie krijgt van klantencontact, commerciële opportuniteiten en het uitbouwen van langetermijnrelaties.\n Je hebt bij voorkeur:\n- Een eerste relevante ervaring in een commerciële B2B-functie.\n- Affiniteit met de publieke sector, healthcare, IT-oplossingen of technologische dienstverlening. Ervaring binnen één van deze markten is zeker een troef.\n- Interesse in aanbestedingen en overheidsopdrachten. Ervaring met tendertrajecten is een pluspunt.\n- Een commerciële ingesteldheid en het vermogen om opportuniteiten te herkennen en om te zetten in concrete resultaten. Je bent iemand die graag initiatief neemt, relaties opbouwt en zich vastbijt in commerciële dossiers. Je combineert een hands-on aanpak met het vermogen om op langere termijn te denken.\n- Een goede kennis van het Nederlands en Frans. Je voelt je comfortabel in contacten met zowel Nederlandstalige als Franstalige klanten.\n- Een zelfstandige en gestructureerde werkstijl, met voldoende doorzettingsvermogen om ook langere verkooptrajecten succesvol af te ronden.\n Wat mag je verwachten?\n Bij DOBIT kom je terecht in een warm en technologisch gedreven familiebedrijf met meer dan 40 jaar ervaring. Je werkt samen met enthousiaste collega's die hun expertise combineren om  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T15:33:25.553Z",
+    "location_class": "belgium"
+   },
+   "id": "ae4fb0bba6d5"
+  },
+  {
+   "title": "Key Account Manager regio: Antwerpen, Limburg & Vlaams-Brabant",
+   "company": "Monitor HR Consulting",
+   "location": "Vilvoorde, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-regio-Antwerpen-Limburg-Vlaams-Brabant-Vilvoorde-Monitor-HR-Consulting--2260812-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-17",
+   "description": "Internationale industriële expertise, sterke technische oplossingen en volop commerciële groeimogelijkheden. \n KLINGER Belgium maakt deel uit van de internationale KLINGER Group, een industriële groep met meer dan 140 jaar ervaring en activiteiten in ruim 60 landen.\nHet bedrijf is gespecialiseerd in hoogwaardige producten en technische oplossingen voor industriële installaties. Het uitgebreide gamma omvat industriële afsluiters, afdichtingen, compensatoren, filtratiesystemen, instrumentatie, slangen en koppelingen, aangevuld met expertise in stoom- en energiebeheer, engineering en technische dienstverlening.\n KLINGER ondersteunt bedrijven in onder andere de chemische, petrochemische, voedings-, farmaceutische en energiesector, waar veiligheid, betrouwbaarheid en efficiëntie centraal staan.\nMet zijn sterke technische knowhow, brede assortiment en internationale achtergrond biedt KLINGER industriële klanten veel meer dan afzonderlijke producten. Het bedrijf denkt mee over toepassingen en oplossingen die processen betrouwbaarder, duurzamer en efficiënter maken.\nVoor een ondernemende Key Account Manager betekent dit vooral één ding: een bijzonder breed commercieel speelveld met volop mogelijkheden om nieuwe business te ontwikkelen.\n Waarom deze functie bijzonder is:\n Stel je voor dat je een industriële productiesite bezoekt waar KLINGER vandaag slechts een beperkt deel van zijn mogelijkheden benut. Misschien levert het bedrijf er al jaren afdichtingen, maar liggen er nog heel wat kansen voor afsluiters, filtratie of instrumentatie. Of misschien kan KLINGER helpen om het stoomverbruik te optimaliseren en energieverliezen terug te dringen.\nPrecies daar begint jouw commerciële uitdaging.\nKLINGER Belgium is een gevestigde naam in de industriële wereld. Met een bijzonder breed productgamma, sterke technische expertise en de internationale KLINGER Group achter zich beschikt het bedrijf over heel wat troeven om zijn marktpositie verder uit te bouwen.\nIn Antwerpen, Limburg en Vlaams-Brabant liggen dan ook volop mogelijkheden bij bedrijven actief in chemie, petrochemie, voeding, farma, energie, waterbehandeling en maakindustrie.\nWe zoeken geen klassieke accountmanager die vooral bestaande klantenrelaties onderhoudt, maar een ondernemende business developer die nieuwe deuren opent en zelf commerciële kansen creëert.\nJe neemt het initiatief om nieuwe klanten te overtuigen, verloren klanten terug te winnen en bestaande relaties verder te ontwikkelen. Daarbij kijk je verder dan één specifieke productgroep en benut je het volledige commerciële potentieel van KLINGER.\nStoom- en energiebeheer vormt bovendien een bijzonder interessant groeidomein, omdat industriële bedrijven voortdurend zoeken naar manieren om hun installaties efficiënter, betrouwbaarder en energiezuiniger te maken.\nJe krijgt veel autonomie om jouw regio te ontwikkelen, met de ondersteuning van ervaren productspecialisten, technische collega's en Inside Sales.\n Wat ga je doen? \nAls Key Account Manager ben je verantwoordelijk voor de commerciële ontwikkeling van KLINGER Belgium in Antwerpen, Limburg en Vlaams-Brabant.\n Nieuwe klanten en business ontwikkelen \n- Je prospecteert actief bij industriële bedrijven en opent deuren bij nieuwe klanten.\n- Je detecteert commerciële opportuniteiten, benadert beslissingsnemers en bouwt nieuwe relaties op.\n- Je heractiveert verloren klanten en ontwikkelt nieuwe afzetmogelijkheden.\n- Je volgt commerciële kansen doelgericht op, van eerste contact tot concre …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-16T11:37:14.703Z",
+    "location_class": "belgium"
+   },
+   "id": "00ab2ed3371f"
+  },
+  {
+   "title": "Key Account Manager Food, Feed & Water Testing Belgium",
+   "company": "Eurofins Belgium",
+   "location": "Nazareth-De Pinte, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Key-Account-Manager-Food-Feed-Water-Testing-Belgium-Nazareth-De-Pinte-Eurofins-Belgium--2260307-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-17",
+   "description": "https://careers.eurofins.com/\n Eurofins is an international network of independent life sciences companies, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic, and labelling is accurate.\n The Eurofins network is dedicated to delivering testing services that contribute to the health and safety of society and the planet, and to its corporate responsibility to protect the environment and ensure diversity, equity, and inclusion across its companies around the world.\n Company description:  Eurofins Scientific is an international network of independent life sciences companies, providing a unique range of analytical testing services to clients across multiple industries, to make life and our environment safer, healthier and more sustainable. From the food you eat, to the water you drink, to the medicines you rely on, Eurofins laboratories work with the biggest companies in the world to ensure the products they supply are safe, their ingredients are authentic and labelling is accurate.\n The Eurofins network of companies believes that it is a global leader in food, environment, pharmaceutical and cosmetic product testing and in discovery pharmacology, forensics, advanced material sciences and agroscience contract research services. It is also one of the market leaders in certain testing and laboratory services for genomics, and in the support of clinical studies, as well as in biopharma contract development and manufacturing. It also has a rapidly developing presence in highly specialised and molecular clinical diagnostic testing and in-vitro diagnostic products.\n In under 40 years, Eurofins has grown from one laboratory in Nantes, France to over 65,000 employees across a decentralised and entrepreneurial network of over 950 laboratories in over 1,000 independent companies across 57 countries. Eurofins companies offer a portfolio of over 200,000 analytical methods to evaluate the safety, identity, composition, authenticity, origin, traceability and purity of biological substances and products.\n The Eurofins network generated EUR 7.296 billion revenues in FY 2025, and has been one of the fastest growing listed European companies for\n Your tasks\n Job Description\n HOW CAN YOU HELP US? \n In a nutshell: \n We are looking for a strategic and customer-focused Key Account Manager to manage and develop a portfolio of existing customers within Eurofins Food, Feed & Water Testing Belgium, with a particular focus on the food and retail sectors.\n This role combines strategic account management, commercial expertise, and food industry knowledge, making it ideal for a professional who is passionate about building long-term customer relationships and delivering value to customers.\n You will be responsible for retaining and strengthening existing customer relationships, protecting revenue, and driving profitable account development through a proactive and consultative approach.\n What team will you be part of? \n You will join Eurofins Food, Feed & Water Testing Belgium, a leading provider of laboratory testing and consultancy services supporting the safety and quality of food, animal feed, and water.\n Based in Nazareth-De Pinte, you  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-14T14:50:34.023Z",
+    "location_class": "belgium"
+   },
+   "id": "034c9a3cc2bb"
+  }
+ ]
+}

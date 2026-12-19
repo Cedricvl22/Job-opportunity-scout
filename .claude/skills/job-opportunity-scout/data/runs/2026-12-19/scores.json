@@ -1,0 +1,105 @@
+[
+ {
+  "id": "7c074306d159",
+  "keep": false,
+  "drop_reason": "DACH territory, not Belgium"
+ },
+ {
+  "id": "acfd84e48617",
+  "keep": true,
+  "drop_reason": "",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 1,
+   "aspirations": 2,
+   "pay": 2,
+   "location": 1
+  },
+  "ote_low": 110000,
+  "ote_high": 150000,
+  "pay_confidence": "rough guess",
+  "why": "Benelux enterprise AE role at venture-backed (Sequoia, IVP, Kleiner) cloud-native security vendor; named-enterprise territory selling into cloud/Kubernetes estates adds technical depth, Dutch/French native required.",
+  "risk": "Asks 5+ years enterprise sales plus DevOps/Kubernetes domain experience (above his ~4 yrs and new-logo SaaS vs. HPE services); Belgium eligibility implied by Benelux territory but remote-first and location not stated."
+ },
+ {
+  "id": "278ad922c072",
+  "keep": false,
+  "drop_reason": "adtech/advertising sales, not Belgium"
+ },
+ {
+  "id": "69dfeed7ab35",
+  "keep": false,
+  "drop_reason": "French market, based Barcelona"
+ },
+ {
+  "id": "c56302b549eb",
+  "keep": false,
+  "drop_reason": "Americas territory"
+ },
+ {
+  "id": "dd089a873c88",
+  "keep": false,
+  "drop_reason": "Romandie (Switzerland) territory, commercial/channel"
+ },
+ {
+  "id": "a613429acd6a",
+  "keep": false,
+  "drop_reason": "France territory"
+ },
+ {
+  "id": "2c328dd6f855",
+  "keep": false,
+  "drop_reason": "SME telco account manager, East Flanders, 5+ yrs telco, below 85K OTE"
+ },
+ {
+  "id": "29167f99247a",
+  "keep": false,
+  "drop_reason": "event sales, not tech, below floor"
+ },
+ {
+  "id": "b42f4cd4c190",
+  "keep": false,
+  "drop_reason": "junior account support/renewals, Brussels, below floor"
+ },
+ {
+  "id": "45689c1ace21",
+  "keep": false,
+  "drop_reason": "HVAC installers, not tech, below floor"
+ },
+ {
+  "id": "faaea4a93c7b",
+  "keep": false,
+  "drop_reason": "industrial automation partners, international travel, below floor/not enterprise IT"
+ },
+ {
+  "id": "f5909d8a2981",
+  "keep": false,
+  "drop_reason": "HVAC, not tech, below floor"
+ },
+ {
+  "id": "60b66a52479c",
+  "keep": false,
+  "drop_reason": "SME telco AM Brussels, French heavy, below floor"
+ },
+ {
+  "id": "835afb71b687",
+  "keep": false,
+  "drop_reason": "small parking-tech start-up, Flanders, 85K OTE implausible"
+ },
+ {
+  "id": "ae4fb0bba6d5",
+  "keep": false,
+  "drop_reason": "digital signage reseller, government accounts, below floor"
+ },
+ {
+  "id": "00ab2ed3371f",
+  "keep": false,
+  "drop_reason": "industrial valves, not tech/IT"
+ },
+ {
+  "id": "034c9a3cc2bb",
+  "keep": false,
+  "drop_reason": "lab testing, not tech/IT, below floor"
+ }
+]
