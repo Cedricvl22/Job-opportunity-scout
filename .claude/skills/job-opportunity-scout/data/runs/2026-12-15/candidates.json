@@ -230,7 +230,7 @@
     "fetched": 0,
     "kept": 0,
     "seconds": 0.0,
-    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=ae6063af&app_key=20e672c2caf7cc68ae50a8404b7de3db&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=REDACTED&app_key=REDACTED&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
    },
    {
     "source": "browser:sap",

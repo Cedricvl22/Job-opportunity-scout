@@ -1,0 +1,92 @@
+[
+ {
+  "id": "5ee0f4f0f7b6",
+  "keep": false,
+  "drop_reason": "DACH territory, professional German required, approved hiring location is Ireland.",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 0,
+   "aspirations": 0,
+   "pay": 0,
+   "location": 0
+  },
+  "ote_low": 0,
+  "ote_high": 0,
+  "pay_confidence": "rough guess",
+  "why": "DACH territory, professional German required, approved hiring location is Ireland.",
+  "risk": "DACH territory, professional German required, approved hiring location is Ireland."
+ },
+ {
+  "id": "b3dea7721e12",
+  "keep": false,
+  "drop_reason": "Fluent German essential; not confirmed open to Belgium-based candidates.",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 0,
+   "aspirations": 0,
+   "pay": 0,
+   "location": 0
+  },
+  "ote_low": 0,
+  "ote_high": 0,
+  "pay_confidence": "rough guess",
+  "why": "Fluent German essential; not confirmed open to Belgium-based candidates.",
+  "risk": "Fluent German essential; not confirmed open to Belgium-based candidates."
+ },
+ {
+  "id": "c02a9d54f66d",
+  "keep": false,
+  "drop_reason": "UK role requiring 2-3 days a week in the London office.",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 0,
+   "aspirations": 0,
+   "pay": 0,
+   "location": 0
+  },
+  "ote_low": 0,
+  "ote_high": 0,
+  "pay_confidence": "rough guess",
+  "why": "UK role requiring 2-3 days a week in the London office.",
+  "risk": "UK role requiring 2-3 days a week in the London office."
+ },
+ {
+  "id": "9840f6595397",
+  "keep": false,
+  "drop_reason": "Germany role based in Berlin or Frankfurt; fluent German required.",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 0,
+   "aspirations": 0,
+   "pay": 0,
+   "location": 0
+  },
+  "ote_low": 0,
+  "ote_high": 0,
+  "pay_confidence": "rough guess",
+  "why": "Germany role based in Berlin or Frankfurt; fluent German required.",
+  "risk": "Germany role based in Berlin or Frankfurt; fluent German required."
+ },
+ {
+  "id": "991e60b59250",
+  "keep": false,
+  "drop_reason": "Metal-industry field sales, base from EUR 2,250/month; 85K OTE implausible, not a tech role.",
+  "bucket": "B",
+  "role_type": "Enterprise AE",
+  "scores": {
+   "builds": 0,
+   "aspirations": 0,
+   "pay": 0,
+   "location": 0
+  },
+  "ote_low": 0,
+  "ote_high": 0,
+  "pay_confidence": "rough guess",
+  "why": "Metal-industry field sales, base from EUR 2,250/month; 85K OTE implausible, not a tech role.",
+  "risk": "Metal-industry field sales, base from EUR 2,250/month; 85K OTE implausible, not a tech role."
+ }
+]

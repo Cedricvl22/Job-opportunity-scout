@@ -1,0 +1,340 @@
+{
+ "stats": {
+  "date": "2026-12-22",
+  "run_id": 18,
+  "collected": 10284,
+  "unique": 7935,
+  "already_known": 59,
+  "new_after_filter": 5,
+  "pending_for_scoring": 5,
+  "drop_reasons": {
+   "title not a target role": 3692,
+   "title excluded": 3138,
+   "location outside target": 1032,
+   "location not confirmed as Belgium/remote-Europe": 5,
+   "requires 8+ years": 3,
+   "requires 10+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=REDACTED&app_key=REDACTED&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Enterprise Account Executive - DACH",
+   "company": "Clickup",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/clickup/remote-enterprise-account-executive-dach-427046",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-20",
+   "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀\n ClickUp's mission is to make the world more productive. Our platform brings work together so teams can plan, collaborate, and execute in one place. As an Enterprise Account Executive covering DACH, you will help large organizations reduce fragmented workflows and get more value from a unified work management platform. You will own complex sales cycles, connect ClickUp's capabilities to customer outcomes, and build relationships that support long-term adoption across the region.\n The Role: \n- Build and execute a territory plan for DACH, identifying high-potential accounts and creating qualified pipeline through outbound, partner, and inbound motions.\n- Own full-cycle Enterprise SaaS sales from discovery and qualification through solution evaluation, business case, negotiation, and close.\n- Use MEDDIC/MEDDPICC or an equivalent structured methodology to uncover pain, quantify impact, map decision criteria and process, engage economic buyers, and develop champions.\n- Work with Solutions Engineering and other internal partners to tailor value-led evaluations and navigate business, operations, IT/security, and executive stakeholders.\n- Maintain accurate CRM data and a dependable forecast, inspect deal health, and surface risks early.\n- Identify opportunities to expand adoption across departments and regions, partnering with Customer Success on customer outcomes.\n- Bring actionable market and customer feedback to Sales, GTM, and Product to improve our enterprise approach in DACH.\n Qualifications: \n- 3+ years of full-cycle Enterprise or upper-mid-market SaaS sales experience, including personal ownership of complex, multi-stakeholder deals.\n- Evidence of meeting or exceeding quota and building pipeline through proactive outbound activity, not only inbound leads.\n- Demonstrated use of MEDDIC/MEDDPICC or a comparable qualification approach, with specific examples of complex deals you owned.\n- Executive communication and consultative discovery skills, with the ability to translate customer needs into a clear business case.\n- Strong judgment, forecasting discipline, collaboration, and accountability in a fast-changing environment.\n- Location: Ireland is currently listed as the approved hiring location; the territory is DACH. Confirm location/hub and travel expectations before posting.\n- Language: professional German fluency is required for customer conversations.\n Desirable: \n- Experience selling work-management, productivity, or collaboration software.\n- Experience expanding product-led adoption into executive-sponsored enterprise programs.\n- Familiarity with enterprise security, procurement, and multi-entity buying processes in DACH.\n Equal Opportunity Employer \n ClickUp is an Equal Opportunity Employer, and qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, or national origin. \n Privacy Notice \n ClickUp collects and processes personal data in accordance with applicable data protection laws. You can find further details by viewing our Global Candidate Privacy Notice. \n If you are a Philipp …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "5ee0f4f0f7b6"
+  },
+  {
+   "title": "Account Executive - Mid Market (German Speaker)",
+   "company": "Coreview",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/coreview/account-executive-mid-market-german-speaker-248102",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-20",
+   "description": "About CoreView     \n CoreView is the global leader in Microsoft 365 (M365) tenant resilience, serving over 23 million users worldwide. We empower the world’s leading organizations to master the complexity of Microsoft M365.  Through robust security and precise governance, we help ensure that our client’s environments stay cyber-resilient and productive, no matter how complex they are.   \n Our unified, cloud-native platform delivers powerful automation, rapid value, and end-to-end visibility across the entire M365 ecosystem. Backed by world-class support and a collaborative, innovative culture, CoreView is a place where your ideas matter, and your work truly impacts global enterprises.    \n Please provide your CV in English.   \n Applicants must have the legal right to work in the country where this role is based. Unfortunately, we are unable to provide visa sponsorship or immigration support for this position.   \n Job Summary   \n We are seeking a results-driven, hunter-minded Account Executive to drive net-new revenue growth across Europe . This role is focused on winning new Mid-Market & SMB customers across Europe depending on territory alignment. Fluent German is essential for this role.   \n You will own the full new-logo sales cycle: proactively researching target accounts, engaging multiple stakeholders, building qualified pipeline, and driving opportunities from first outreach through to signed agreement.   \n As an individual contributor, you will independently manage your territory and pipeline, working closely with internal pre-sales, marketing, partner, and customer-facing teams to position CoreView’s Microsoft 365 cyber resilience and management platform to enterprise customers.   \n Job Responsibilities   \n- Develop and execute a strategic territory plan for your aligned territory to achieve and exceed quarterly and annual sales targets.   \n- Identify, prospect, and qualify net-new enterprise opportunities through outbound prospecting, social selling, partner networking, events, and ABM campaigns.   \n- Manage the full sales cycle from lead generation and qualification through discovery, proposal, negotiation, procurement, and close.   \n- Build strong, multi-threaded relationships with C-level executives, security leaders, IT decision-makers, digital workplace stakeholders, and technical influencers.   \n- Position CoreView’s value proposition around Microsoft 365 security, governance, cyber resilience, tenant management, automation, and operational efficiency.   \n- Accurately forecast opportunities and maintain strong pipeline hygiene using CRM systems and CoreView sales best practices.   \n- Apply structured sales methodologies, such as MEDDPICC, to qualify, progress, and close complex enterprise deals.   \n- Collaborate cross-functionally with pre-sales, marketing, channel, customer success, and delivery teams to support customer engagement and successful handover.   \n- Stay current on enterprise technology trends, cybersecurity priorities, Microsoft 365 developments, and key market drivers across Europe.   \n- Represent CoreView professionally in customer meetings, partner engagements, industry events, and regional campaigns.     \n Job Requirements   \n- 3+ years of experience in sales , ideally in cybersecurity, Microsoft 365, cloud security, identity, governance, or compliance.   \n- Experience selling to mid-market and/or SMB customers, and demonstrable readiness to manage a high-velocity sales territory.   \n- A track record of …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "b3dea7721e12"
+  },
+  {
+   "title": "Enterprise Account Executive, UK",
+   "company": "chainguard",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/chainguard/enterprise-account-executive-uk-191172",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-22",
+   "description": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. \nOur customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. \nChainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and Spark Capital.\n The role, in a nutshell: \n We’re looking for highly motivated sales executives who have strong market knowledge and enjoy building relationships with key decision makers to evangelize building secure and reliable software. Our sales team walks a mile in their customers shoes and wants our customers and prospects to see the immense value and expertise Chainguard's solutions offer. \n Please note this role requires you to be in the London office 2-3x a week. \n Skills/Job Requirements: \n- Land and expand in our key target Enterprise accounts \n- Define and execute sales plans for your assigned territory \n- Convey value prop and product differentiators to prospects and customers \n- Forecast, meet, and exceed quota \n- Through a combination of inbound and outbound leads, develop and manage leads funnel \n- Manage business and track opportunities through CRM and other supporting tools \n- Collaborate on and improve all aspects of the sales cycle, including product, support, and sales engineering \n- Understand the competitive market, being familiar with competing companies and their offerings \n Candidate Background: \n- 5+ years of Enterprise Sales Experience \n- Domain experience with one or more of the following required: Compute platforms (Kubernetes, Docker, AWS, Azure, Google Cloud), DevOps Tooling, CICD platforms (Github, Gitlab, jenkins)  and overall SDLC. \n- Strong track record consistently overachieving sales targets \n- Ability to learn new products and processes quickly \n- Competitive/Driven \n- Excellent communication skills verbal and written \n- Team player \n- Must be willing to travel to clients to support sales relationships (if required) \n- Entrepreneurial – Willing to go the extra mile, strong work ethic, resourceful. \n Desired Qualifications: \n- SaaS or Developer tools sales experience \n- Startup experience \n- A strong sales aptitude and fundamental understanding of the sales process \n- A sound, tech-savvy business acumen and the ability to articulate a compelling value proposition in a complex and evolving business environment \n- Ability to thrive in an agile environment with an ever-evolving set of solution \n About Us\n We live and breathe our company values:\n- We are customer obsessed — We focus on delivering solutions to our customers that create value and make their lives better.\n- We have a bias for intentional action — We prioritize, plan, try things, and fail fast.\n- We don't take ourselves too seriously (but we do serious work) — We are solving an important problem which takes focus, but we also like to enjoy the journey.\n- We trust each other and assume good intentions — We're transparent with decisions to empower team members to make well informed decisions.\n A few of the benefits we offer:\n- Flexible & Remote-First Culture: Work remotely with team meetup opportunities, bi-annual destination summits, and a monthly sti …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "c02a9d54f66d"
+  },
+  {
+   "title": "Founding Enterprise Account Executive | Germany | Kimchi",
+   "company": "Kimchi",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/kimchi/founding-enterprise-account-executive-germany-kimchi-79167",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-21",
+   "description": "Why Kimchi by Cast AI \n AI agents can generate more work than engineering teams can easily review. Kimchi is the governed software factory for turning that activity into accepted delivery\n It connects plan, code, review, test, deploy, and monitor in one continuous loop. Agents do the work. Your rules, models, and budgets stay in charge. Teams can work locally or in cloud workspaces, and run Kimchi serverless or inside their own infrastructure.\n Kimchi is made by the creators of Cast AI, the Kubernetes automation unicorn trusted by BMW, Cisco, FICO, HuggingFace and Swisscom. You get startup speed with a $1B+ company behind it: funding, a proven enterprise sales motion, and a large base of customers who already trust us with their production infrastructure. Teams like Akamai already use Kimchi, and so do we: Cast AI’s own engineering team runs on it every day.\n About the role \n Most enterprises are adopting AI coding agents faster than they can govern them, and Kimchi is built to close that gap. The market is at step zero.\n As the first Kimchi Account Executive dedicated to Germany, you'll run the territory like the CEO of your own franchise: you choose the lighthouse customers, the partners, and the go-to-market, with a dedicated BDR and Solutions Engineer and Cast AI's scale behind you. You'll be based in Berlin or Frankfurt, close to your customers, your partners, and Cast AI's technical leadership.\n What'll You Own? \n- Build Kimchi's business in Germany from a greenfield territory, winning new logos that are new to Kimchi and Cast AI alike\n- Own territory and account planning: tier your accounts, pick your lighthouse customers, and decide where to focus\n- Drive your own outbound pipeline with consistency, working alongside a dedicated BDR\n- Build and grow a local partner ecosystem (resellers, SIs, consultancies) to extend Kimchi's reach in the market\n- Run the full enterprise sales cycle with a structured methodology, from discovery and value framing through negotiation and close, with a dedicated Solutions Engineer on technical depth\n- Sell to both engineering leaders and business buyers, making the case on productivity, cost control, security, and governance\n- Feed what you learn in the market back into messaging, positioning, pricing, and the product itself\n What'll You Need? \n- Proven experience building a territory or business from the ground up as a founding or early seller, not only inheriting an established patch\n- A track record at a global, high-growth software company with an international footprint, where you learned to pull in resources and support from across time zones\n- A demonstrated history of running enterprise deals with a structured sales methodology such as MEDDIC/MEDDPICC, Command of the Message, or a comparable value framework, and a genuine belief that process drives results\n- Experience selling technical products (developer tools, data infrastructure, DevOps, cloud, or AI) to engineering and business stakeholders\n- A strong outbound and pipeline-generation discipline\n- Fluent German and English, and a strong understanding of the German enterprise market and how it buys\n- Heavy, practical use of AI in your own work, for account research, prospecting, and planning\n- An opinionated, curious, growth mindset: you'll be expected to tell us where to go and to challenge us when we're wrong\n What Makes You Stand Out? \n- Experience at a well-known playbook-driven software company, or as an early seller at a scale-up in …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "9840f6595397"
+  },
+  {
+   "title": "Field Sales | Van eerste contact tot vaste klant",
+   "company": "Sander Antwerpen",
+   "location": "Antwerpen, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Field-Sales-Van-eerste-contact-tot-vaste-klant-Antwerpen-Sander-Antwerpen--2261158-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-21",
+   "description": "Sales\n Klantenrelaties\n Business Development\n Metaalindustrie\n Antwerpen\n Krijg jij energie van nieuwe contacten leggen, onderweg zijn en commerciële kansen omzetten in resultaat? Dan hebben wij een interessante uitdaging voor jou!\n Sander is op zoek naar een Field Sales Representative voor een groeiende organisatie binnen de metaalindustrie . Je krijgt de verantwoordelijkheid over de regio Antwerpen , waar je actief nieuwe klanten aantrekt en bestaande relaties verder uitbouwt.\n Je komt terecht in een ambitieuze omgeving waar initiatief en ondernemerschap worden aangemoedigd. Je krijgt veel vrijheid om je eigen agenda in te delen, klanten te bezoeken en jouw regio op jouw manier verder te ontwikkelen.\n Van een eerste kennismaking tot een langdurige klantenrelatie: jij maakt het verschil! \n Role\n- Actief prospecteren en nieuwe klanten aantrekken binnen de regio Antwerpen\n- Je eigen klantenportefeuille uitbouwen en commerciële opportuniteiten benutten\n- Bestaande klantrelaties onderhouden en verder versterken\n- De behoeften van klanten achterhalen en meedenken over passende oplossingen\n- Zelfstandig klantbezoeken inplannen en je regio efficiënt beheren\n- Marktontwikkelingen en nieuwe opportuniteiten binnen de metaalsector opvolgen\n- Nauw samenwerken met collega's om commerciële doelstellingen te realiseren\n Profile\n- Commercieel ingesteld en enthousiast over het leggen van nieuwe contacten en het onderhouden van klantrelaties\n- Een bacheloropleiding of relevante werkervaring is mooi meegenomen, maar motivatie en leergierigheid wegen minstens even zwaar\n- Vlotte en professionele communicatie in het Nederlands\n- Een ondernemende persoonlijkheid die kansen ziet, initiatief neemt en graag de handen uit de mouwen steekt\n- Zelfstandig en gestructureerd, met een goed gevoel voor planning en organisatie\n- Ambitieus en resultaatgericht, met de drive om zichzelf continu te blijven uitdagen\n Offer\n- Een aantrekkelijk brutoloon vanaf €2.250 per maand , zodat jouw inzet en commerciële bijdrage worden beloond\n- Vakantiegeld bovenop je loon, zodat je ook tijdens je vakantie van een extraatje geniet\n- Een 13e maand als mooie aanvulling op je jaarlijkse verloning\n- €10 maaltijdcheques per gewerkte dag , ideaal om tijdens je werkdag van een lekkere lunch te genieten\n- Jaarlijks €250 ecocheques , waarmee je duurzame aankopen kan doen\n- Een stijlvolle Volkswagen Polo R-Line als bedrijfswagen, zodat je comfortabel en in stijl naar je klanten rijdt\n- Een tankkaart , waardoor je je geen zorgen hoeft te maken over de brandstofkosten\n- Ook de taksen, verzekering en het onderhoud van je bedrijfswagen worden volledig door de werkgever gedragen\n- Een hospitalisatieverzekering , zodat je bij onverwachte medische kosten op een extra stukje zekerheid kan rekenen\n- Een jaarlijkse premie van €330,84 als extra financiële tegemoetkoming\n- Dankzij salestrainingen, coaching en opleidingen krijg je alle kansen om je commerciële kennis en vaardigheden verder aan te scherpen\n- Veel vrijheid en autonomie om je eigen agenda in te delen, klanten te bezoeken en jouw regio op je eigen manier uit te bouwen\n- Een gsm voor professioneel én privégebruik , zodat je altijd bereikbaar bent zonder je eigen toestel te hoeven gebruiken\n- Een jaarlijkse internetvergoeding , als tegemoetkoming in de kosten van je internetverbinding\n- Met 24 vakantiedagen heb je voldoende tijd om te ontspannen, op vakantie te gaan en nieuwe energie op te doen\n- Je komt terecht in een ambitieus en vooruitstreven …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-20T08:50:18.56Z",
+    "location_class": "belgium"
+   },
+   "id": "991e60b59250"
+  }
+ ]
+}
