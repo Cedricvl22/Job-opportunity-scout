@@ -1,0 +1,8 @@
+[
+ {"id":"4f82bec828ba","keep":false,"drop_reason":"Nordic territory, remote with no Belgium eligibility; the feed lists applicant location as Germany. Listed salary bands are for US, UK and Singapore only."},
+ {"id":"5f1005d5d917","keep":false,"drop_reason":"UAE/GCC territory requiring proven sales experience in Oman and Qatar; not a Belgium role."},
+ {"id":"9afcaa32b55f","keep":false,"drop_reason":"US-based remote role (US time zones) and requires 7+ years of quota-carrying sales."},
+ {"id":"2829e9fd06f1","keep":false,"drop_reason":"DACH role based in Germany, native German and 7+ years required."},
+ {"id":"fc836ff964aa","keep":false,"drop_reason":"Vehicle-leasing dealer network account management, not IT or enterprise accounts; requires Dutch and French; 85K OTE implausible."},
+ {"id":"2c899e725e6f","keep":false,"drop_reason":"Staffing-agency office sales with team supervision; stated pay far below the floor, not IT."}
+]

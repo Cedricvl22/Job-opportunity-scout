@@ -1,0 +1,358 @@
+{
+ "stats": {
+  "date": "2026-12-29",
+  "run_id": 20,
+  "collected": 10062,
+  "unique": 7804,
+  "already_known": 56,
+  "new_after_filter": 6,
+  "pending_for_scoring": 6,
+  "drop_reasons": {
+   "title not a target role": 3627,
+   "title excluded": 3092,
+   "location outside target": 1015,
+   "location not confirmed as Belgium/remote-Europe": 7,
+   "requires 8+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=***&app_key=***&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Enterprise Account Executive III - Nordic",
+   "company": "Camunda",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-iii-nordic-39180",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-27",
+   "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\n Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. \n About the Role \n Hi there! We're hiring an Enterprise Account Executive III to join our Sales team.\n Our sales team is tenured, technically curious, and genuinely invested in doing right by the customer, not just closing the deal in front of them. We partner closely across the business, and we operate with a lot of trust: you're given real ownership over your territory, and you're expected to bring your own judgment to how you build it.\n This role carries real weight. You'll be responsible for a book of enterprise accounts where the deals are complex, the buying committees are large, and the technical bar is high. There's meaningful room here to shape how your territory gets built, not just execute against someone else's plan.\n As an Enterprise Account Executive III, you'll own the full sales cycle for enterprise accounts, from first conversation through negotiation and close, working alongside sales engineering, customer success, and leadership to get complex deals across the line. This role matters because enterprise wins are how Camunda grows its footprint in large, strategic accounts, and how we prove the platform works at scale.\n What You Will Do \n- Own and execute the full sales cycle for enterprise accounts, from prospecting through negotiation and close.\n- Build and drive strategic account plans that identify whitespace, map stakeholders, and set a realistic path to close.\n- Navigate complex, multi-stakeholder buying committees, including technical, business, and executive buyers.\n- Partner with sales engineering and customer success to build technical credibility and ensure a smooth handoff after close.\n- Represent Camunda's value to senior leaders and technical buyers, tailoring the pitch to what each audience actually cares about.\n- Forecast accurately and manage pipeline health with discipline, not optimism.\n What You Will Bring to the Role \n- Significant experience closing enterprise software deals end-to-end, ideally six figures or more, with a track record across multiple full sales cycles. You know what it takes to move a deal from first meeting to signature without losing momentum.\n- Comfort navigating complex, multi-stakeholder enterprise environments. You've worked deals with C-suite, IT, legal, and procurement in the room at the sa …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "4f82bec828ba"
+  },
+  {
+   "title": "Enterprise Account Executive II - UAE",
+   "company": "Camunda",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-enterprise-account-executive-ii-uae-185252",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-27",
+   "description": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences.\n Fully remote and global, we are in the middle of something bigger: transforming into an AI-first organisation, built on our own platform . We use Agentic AI to automate, orchestrate intelligent processes, and elevate human contribution across every team.\nNamed GP Bullhound’s Top 100 Next Unicorn list, 2025 Great Place to Work certified. Visionary in 2025 Gartner® Magic Quadrant™ for Business Orchestration and Automation Technologies. ranked 3rd in Flexa's 2026 Most Flexible Companies , We’re growing fast and looking for top talent to join our team. If you want meaningful work, visible impact and put something genuinely rare on your CV, keep reading. \n About the Role \n Hi there! We're hiring an Enterprise Account Executive GCC to join our Sales team in UAE.\n Our sales team is tenured, technically curious, and genuinely invested in doing right by the customer. We partner closely across the business, and we operate with a lot of trust: you're given real ownership over your territory, and you're expected to bring your own judgment to how you build it.\n This role gives you a book of enterprise accounts to grow and a real say in how you build your territory. You'll work complex, multi-stakeholder deals, and you'll have the backing of sales engineering and customer success behind you as you build credibility and close.\n As an Enterprise Account Executive II, you'll own the full sales cycle for a defined set of enterprise accounts, from first conversation through negotiation and close, partnering with sales engineering, customer success, and your manager to navigate complex deals. This role matters because enterprise wins are how Camunda grows its footprint in large accounts, and how we prove the platform works at scale.\n What You Will Do \n- Build a territory plan that identifies land opportunities and expand possibilities, leveraging extended resources like partners, marketing, and customer success.\n- Build account plans that identify whitespace, map stakeholders, and set a realistic path to close.\n- Navigate multi-stakeholder buying committees, including technical, business, and economic buyers.\n- Own and execute the full sales cycle, from prospecting through negotiation and close.\n- Partner with sales engineering and customer success to build technical credibility and ensure a smooth handoff and adoption after close.\n- Manage pipeline and forecast with discipline and accuracy.\n What You Will Bring to the Role \n- Must have proven product sales experience in Oman, Qatar\n- Must have proven experience in outbound sales and pipeline generation.\n- Solid experience closing enterprise software deals end-to-end, with a track record across multiple full sales cycles. You know what it takes to move a deal from first meeting to signature without losing momentum.\n- Comfort navigating multi-stakeholder enterprise environments. You've worked complex deals involving IT, business, and procurement stakeholders, and you k …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "5f1005d5d917"
+  },
+  {
+   "title": "Account Executive - Enterprise - Financial Services",
+   "company": "ElevenLabs",
+   "location": "Remote",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-account-executive-enterprise-financial-services-7788",
+   "source": "arbeitnow",
+   "remote": "remote",
+   "posted": "2026-12-28",
+   "description": "About ElevenLabs\n ElevenLabs is an AI research and product company transforming how we interact with technology.\n We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\nWe have expanded from voice into three main platforms:\n- ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n- ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n- ElevenAPI gives developers access to our leading AI audio foundational models.\n Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n How we work\n- High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n- Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n- AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n- Excellence everywhere: Everything we do should match the quality of our AI models.\n- Global team: We prioritize your talent, not your location.\n What we offer\n- Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n- Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n- Learning & development : ElevenLabs proactively supports professional development through an annual discretionary stipend.\n- Social travel : We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n- Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n- Co-working : If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n About the role\n We’re looking for an experienced, motivated Enterprise Account Executive to drive ElevenLabs’ growth across Financial Services: the banks, credit unions, insurers, lenders, and wealth managers people trust with their money, their families, and their futures. These institutions win or lose on trust and service at massive scale, under some of the most demanding regulatory standards anywhere. Their customers increasingly expect to talk, not type, whether they’re checking a balance, disputing a charge, filing a claim, or asking about a loan.\n Our ideal candidate learns fast, closes well from a warm introduction, and is passionate about AI voice technology. You’ll act as a strategic partner to institutions reimagining how they serve, sell to, and sound to their customers, safely and at scale.\n In this role you will: \n- Focus on prospecting and la …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "9afcaa32b55f"
+  },
+  {
+   "title": "Strategic Account Executive (m/f/d)",
+   "company": "Axonius",
+   "location": "",
+   "url": "https://www.arbeitnow.com/jobs/companies/axonius/strategic-account-executive-213102",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-28",
+   "description": "Axonius is a cybersecurity company that gives organizations a complete, continuously updated view of all their assets and helps them find and close security gaps. We work with large enterprises around the world, and DACH is a key focus area of our expansion in EMEA. As a Strategic Account Executive in the region, you will be a hunter who also knows how to grow accounts: winning and expanding our relationships with the largest organizations in Germany, Austria and Switzerland, building on an existing pipeline, customer base and strong channel partners. The role is remote, based in Germany, with extensive customer travel.\n Responsibilities \n- Hunt new logos and grow strategic enterprise accounts in DACH, including renewals, upsell and cross-sell.\n- Build a pipeline of 4x your quota, largely self-generated, together with the sales development and partner teams.\n- Lead six- and seven-figure deals from first meeting to signature, including business cases, Proof of Value evaluations and negotiation.\n- Map white space and build relationships with multiple stakeholders across business units.\n- Engage senior security and business leaders in person, working with Sales Engineering, Customer Success and channel partners.\n Minimum Qualifications \n- 7+ years of enterprise software sales, including 5+ years selling B2B cybersecurity SaaS.\n- 5+ years managing a DACH territory, with consistent quota attainment on six- and seven-figure deals at large enterprises.\n- Native-level German and fluent English.\n- Proven record of self-generated pipeline and accurate forecasting.\n- Hands-on use of AI tools in sales, such as account research, prospecting or forecasting.\n Preferred Qualifications \n- Experience with MEDDPICC or a similar structured sales methodology.\n- Experience selling through channel partners (resellers, distributors, integrators).\n- Background in asset, exposure or vulnerability management, or a neighbouring security category.\n- Experience in regulated industries and critical infrastructure, such as energy, finance, pharma and manufacturing.\n- Executive presence, with experience presenting to C-level and at customer events.\n- Graduate degree.\n #LI-HYBRID, #LI-ZR1\n Are we a match?\n You will thrive here if you:\n- Ask \"why\" when everyone else jumps straight to \"how.\" \n- Take ownership of problems , even when they aren't in your job description. \n- Lead with low ego , prioritizing \"we before I\" and giving credit publicly. \n- Thrive in ambiguity and use it as an opportunity to bring order to chaos. \n- Act with urgency while building systems meant to scale over time. \n- Create without waiting for a detailed roadmap to get started. \n What we offer:\n- Flexibility, Rest & Health — flexible time-off, company-wide \"Unwind Weekends,\" and fully funded health insurance options. \n- Life & Family Milestones — generous parental leave, extended bereavement, and dedicated time off for life's big moments like marriages, graduations, and grandchildren. \n- Collaborative Environment — no silos, shared credit across teams, and a culture employees consistently describe as supportive and trust-based. \n- Development, Ownership & Equity — stock options for all, equity refreshes, individual learning budgets, and AI tools. \n- Community & Giving Back — ERGs, volunteer time off, charitable milestone gifting, and local community partnerships. \n Learn more about benefits at Axonius .\n At Axonius we support a diverse and inclusive workplace and believe in equal employment opport …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "2829e9fd06f1"
+  },
+  {
+   "title": "Account Manager Partnerships",
+   "company": "Leaseplan Partnerships & Alliances NV",
+   "location": "Zaventem, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Account-Manager-Partnerships-Zaventem-Leaseplan-Partnerships-Alliances-NV--2261280-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-28",
+   "description": "Why Ayvens?\n At Ayvens, progress starts with you.\n Our ambitions to shape the future of sustainable mobility are powered by our talent. Join us, and get better with every move.\n Looking forward to a new challenge? Join our Partnerships Sales team as an Account Manager Partnerships!\n With over 3.1 million vehicles managed across more than 40 countries, we provide full-service leasing, flexible subscription services, fleet management services and multi-mobility solutions to customers of all sizes, including large corporates, SMEs, professionals, and private individuals. By leveraging our unique position to lead the way to net zero and further shape the digital transformation of the industry, we are well-positioned to meet the evolving mobility needs of our clients and provide them with the solutions they need to thrive.\n At Ayvens, we believe that our success is driven by our commitment to customer satisfaction. Our team is dedicated to delivering innovative solutions and technology-enabled services that help our customers focus on their everyday business. We’re committed to sustainable mobility and have made it a core part of our strategy. In everything we do, we’re guided by the principles of authenticity, curiosity, commitment and collaboration. We aim to foster an organisation that's diverse in people and ideas, where everyone can thrive and be themselves, no matter who they are.\n Join us on this exciting journey as we continue to enable the transformation towards large scale adoption of sustainable mobility and provide our customers with the solutions they need to succeed. Follow our page for the latest updates, news, and insights.\n Your responsibilities\n As an Account Manager, you will be responsible for:\n- \n Developing a portfolio of partners. You will manage the national sales network of multiple car brands and brokers.\n- \n You’ll maintain regular contacts with concessionaires.\n- \n You will promote long-term rentals to our network of dealers and build long-term partnerships. In this way, you try to convince them of the benefits of long-term leasing.\n- \n It is up to you to train, coach and follow up the fleet salespeople in this so that it helps them in their sales approach regarding our products. You will also accompany these salespeople to the end customer if necessary.\n Finally, you are a sparring partner for the Team Leader Partnerships Dealer Network and, together with him/her, you know how to take the department to the next level. You do this based on the needs of our partners. With us, you get the space to put your ideas into practice yourself.\n Who are we looking for?\n- \n You have a bachelor's or master's degree or are equivalent through experience.\n- \n You are commercially minded and have strong thinking and reasoning skills. You’re able to negotiate contract terms at a high level and to think strategically about the various forms of financing.\n- \n You’re flexible towards your clients and events.\n- \n You are creative, ambitious, and have the drive to develop yourself but also others in your working environment.\n- \n You are persuasive and work equally well independently and in a team.\n- \n You are open to change and have an innovative mindset.\n- \n You have strong communication skills in both Dutch and French. Knowledge of English is a plus.\n- \n Already trained or experienced within fleet sales? That is a plus! A passion for cars? That is a must!\n What do we offer?\n Join Ayvens – Drive the Future of Mobility\nAt Ayvens, we’re  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-23T03:18:09.057Z",
+    "location_class": "belgium"
+   },
+   "id": "fc836ff964aa"
+  },
+  {
+   "title": "Sales Accountmanager",
+   "company": "JobFIXers",
+   "location": "Gent, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Sales-Accountmanager-Gent-JobFIXers--2261338-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-28",
+   "description": "Introductie\n Bouw jouw JobFIXers-kantoor uit in jouw regio \n Ben jij commercieel, geef je niet snel op en ga je door, ook als het even tegenzit? En word je graag extra beloond voor goede resultaten?\n Als Vertegenwoordiger bij JobFIXers krijg je de verantwoordelijkheid over jouw eigen regio en kantoor. Je krijgt een brutoloon+ bruto bonussen samen tussen € 2450 en € 3100 per maand , een bedrijfswagen met tankkaart, maaltijdcheques van €8 per gewerkte dag en een tablet.\n Ook je wagen groeit mee met je resultaten. Je start met een Renault Clio en kan doorgroeien via Citroën C3 Crossover, Volvo EX30 en BMW iX2 . Behaal je onze grootste target? Dan wacht de Audi Q6 .\n Jouw verantwoordelijkheden\n Wat ga je doen? \n- Nieuwe klanten binnenhalen. Je gaat actief op zoek naar bedrijven in jouw regio en overtuigt hen om met JobFIXers samen te werken.\n- Je klanten goed opvolgen. Je houdt regelmatig contact en weet welke medewerkers ze zoeken.\n- Je targets behalen. Je werkt elke maand aan duidelijke commerciële doelen. Goede resultaten betekenen meer bonus en nieuwe doorgroeimogelijkheden.\n- De juiste kandidaten bij de juiste bedrijven krijgen. Samen met jouw consulenten zorg je voor sterke matches.\n- Je team begeleiden. Je stuurt jouw consulenten aan en werkt samen met je Regio Sales Manager aan de resultaten van jouw kantoor.\n Jouw profiel\n Wie zoeken we? \n Je bent iemand die graag verkoopt, mensen overtuigt en resultaat wil zien .\n- Je hebt ervaring in sales.\n- Je bent commercieel, zelfstandig en neemt graag verantwoordelijkheid.\n- Ook als het even tegenzit, geef je niet op. Je blijft doorgaan en zoekt naar oplossingen om je doelen te halen.\n- Je legt gemakkelijk contact en stapt zonder probleem op nieuwe klanten af.\n- Je woont in of kent de regio waarin je aan de slag gaat.\n Ervaring als accountmanager, vertegenwoordiger, kantoorverantwoordelijke of commercieel verantwoordelijke ? Dan heb je alvast een sterke basis voor deze job.\n Ons aanbod\n Wat krijg je van ons? \n- Je krijgt een brutoloon+ bruto bonussen samen tussen € 2450 en € 3100 per maand \n- Een bedrijfswagen met tankkaart , met de mogelijkheid om door te groeien tot een Audi Q6\n- Maaltijdcheques van €8 per gewerkte dag , ecocheques en een tablet\n- Maandelijkse opleidingen om commercieel en als leidinggevende verder te groeien\n- Doorgroeimogelijkheden binnen JobFIXers\n- En uiteraard: gratis koffie ☕\n Geïnteresseerd?\n Klaar om ervoor te gaan? \n Solliciteer vandaag via onderstaande knop. Een lange motivatiebrief hebben we niet nodig. We leren liever jou kennen.",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-27T12:44:40.09Z",
+    "location_class": "belgium"
+   },
+   "id": "2c899e725e6f"
+  }
+ ]
+}
