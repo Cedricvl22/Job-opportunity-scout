@@ -1,0 +1,340 @@
+{
+ "stats": {
+  "date": "2027-01-02",
+  "run_id": 21,
+  "collected": 9862,
+  "unique": 7625,
+  "already_known": 52,
+  "new_after_filter": 5,
+  "pending_for_scoring": 5,
+  "drop_reasons": {
+   "title not a target role": 3520,
+   "title excluded": 3027,
+   "location outside target": 1015,
+   "location not confirmed as Belgium/remote-Europe": 4,
+   "requires 10+ years": 1,
+   "requires 8+ years": 1
+  },
+  "sources_ok": 63,
+  "sources_failed": [
+   {
+    "source": "remotive:remotive",
+    "company": "remotive",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "robots.txt disallows /api/"
+   },
+   {
+    "source": "ictjob:ictjob",
+    "company": "ictjob",
+    "status": "disabled",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "keyword search only via /ajax/ (disallowed by robots.txt)"
+   },
+   {
+    "source": "workday:adobe",
+    "company": "Adobe",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: adobe.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:hp",
+    "company": "HP Inc",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: hp.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dell",
+    "company": "Dell Technologies",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dell.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:kyndryl",
+    "company": "Kyndryl",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: kyndryl.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:workday",
+    "company": "Workday",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: workday.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:intel",
+    "company": "Intel",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: intel.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:cisco",
+    "company": "Cisco",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: cisco.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:mastercard",
+    "company": "Mastercard",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: mastercard.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dxctechnology",
+    "company": "DXC Technology",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dxctechnology.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:equinix",
+    "company": "Equinix",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: equinix.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:motorolasolutions",
+    "company": "Motorola Solutions",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: motorolasolutions.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:3m",
+    "company": "3M",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: 3m.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:dow",
+    "company": "Dow",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: dow.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:jj",
+    "company": "Johnson & Johnson",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: jj.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:nvidia",
+    "company": "NVIDIA",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: nvidia.wd5.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:ServiceNow",
+    "company": "ServiceNow",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/ServiceNow/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "workday:accenture",
+    "company": "Accenture",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: accenture.wd103.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "workday:broadcom",
+    "company": "Broadcom",
+    "status": "blocked-bot-protection",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "BotBlocked: broadcom.wd1.myworkdayjobs.com answers with a bot-protection challenge (Cloudflare); not bypassed"
+   },
+   {
+    "source": "smartrecruiters:Visa",
+    "company": "Visa",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/Visa/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "smartrecruiters:BoschGroup",
+    "company": "Bosch",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.smartrecruiters.com/v1/companies/BoschGroup/postings?limit=100&offset=0&country=be"
+   },
+   {
+    "source": "jooble:jooble",
+    "company": "jooble",
+    "status": "skipped-no-key",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "MissingKey: JOOBLE_API_KEY not set"
+   },
+   {
+    "source": "adzuna:adzuna",
+    "company": "adzuna",
+    "status": "blocked-robots",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "RobotsDisallowed: robots.txt disallows https://api.adzuna.com/v1/api/jobs/be/search/1?app_id=REDACTED&app_key=REDACTED&what=enterprise+account+executive&results_per_page=50&max_days_old=45&content-type=application%2Fjson"
+   },
+   {
+    "source": "browser:sap",
+    "company": "SAP",
+    "status": "failed",
+    "fetched": 0,
+    "kept": 0,
+    "seconds": 0.0,
+    "error": "SourceError: page load failed for https://jobs.sap.com/search/?locationsearch=Belgium: Page.wait_for_selector: Timeout 20000ms exceeded."
+   }
+  ]
+ },
+ "candidates": [
+  {
+   "title": "Account Executive, New Logo",
+   "company": "Lansweeper",
+   "location": "Ghent, Belgium / London, United Kingdom / Amsterdam, Netherlands",
+   "url": "https://careers.lansweeper.com/o/account-executive-new-logo-1",
+   "source": "recruitee:lansweeper",
+   "remote": "hybrid",
+   "posted": "2026-12-28",
+   "description": "Account Executive, New Logo\n Context & Impact: \n Enterprises face cyberattacks every day, and AI is increasing their speed and volume. Every security and IT investment they make, from firewalls to vulnerability management to ITSM, depends on knowing what is actually in the environment. In most large organizations, that answer is spread across tools that rarely agree.  \n Lansweeper gives the tools enterprises already own the asset truth they run on. We don't replace the stack; we make it work better. The opportunity in front of us is large and the next wave of demand is coming, which is why we're investing in the best Enterprise new logo sellers in the market. \n As Account Executive, New Logo, you win Lansweeper's next Enterprise segment customers, and you win them big. Buyers usually arrive with one use case in mind. You widen the scope across IT, Security, Finance, and every team that relies on asset data, then partner with their champions and leadership to build the business case and close a bigger deal than the one they came in with. \n You orchestrate the customer's journey from first conversation to signature, bringing in Sales Engineering, specialists, executives, and partners where they add value. \n Key Responsibilities:   \n- Pipeline in your territory, built from marketing-generated demand, partners, and your own outbound. \n- Multi-threaded Enterprise cycles across the CIO, CISO, IT Operations, Security, Architecture, Procurement, and Finance. \n- The value story in every deal, quantified: risk reduction, lower operational cost, richer data in the tools the customer already owns, and compliance. \n- Deal strategy and forecast, run through MEDDPICC, SPICED, or a comparable methodology, with a mutual close plan on every strategic opportunity. \n- Negotiations where discount only moves when scope, term, and commitment go up. \n- A direct line from the market to Product, Marketing, and RevOps. \n- A clean handover at signature, so Account Management and Customer Success can build on what you sold. \n Key Requirements \n Hard skills: \n- Five or more years of B2B SaaS sales, including new logo business with Enterprise customers. \n- Experience selling to CIOs, CISOs, and their teams across IT operations, ITAM, ITSM, and cybersecurity. \n- A proven track record of improving win rates and reducing sales cycle length. \n- Command of your deals: on your top opportunities, you know every stakeholder, risk, and next step without looking them up. \n- Formal, structured training in MEDDPICC or another sales methodology. \n- Outbound skills: roughly 20% of your time goes to creative, personal prospecting, from events and letters to in-person meetings, and not just email. \n- CRM hygiene, so the data behind your forecast is always reliable. \n- Fluency in English plus any language your region requires (Region specific: Dutch, French, Spanish, Italian). \n Soft skills: \n- Command of your deals: on your top opportunities, you know every stakeholder, risk and next step without looking them up. \n- Command a room and run the meetings. \n- Energy, drive and passion: dopamine-driven, with autonomy and ownership. \n- Acting with intent: super organised, following through on every step. \n Nice to have: \n- A record of closing six-figure new logo deals and growing deals beyond their initial scope (between 50K and 100K). \n- Background in CMDB, vulnerability management, exposure management or adjacent security categories. \n- Experience selling to regulated industries or mult …[truncated]",
+   "bucket": "B",
+   "industry": "IT asset management SaaS (Ghent)",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "c947ca772291"
+  },
+  {
+   "title": "Senior Account Executive - UK&I",
+   "company": "nice",
+   "location": "",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2027-01-01",
+   "description": "At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you.\n So, What's the role all about? \n We’re looking for an experienced Enterprise Account Executive to join our growing New Business UK&I Sales team, where you’ll own the creation and conversion of high-value enterprise opportunities, engage senior decision-makers, uncover strategic business challenges, and show how our solutions can deliver measurable transformation, accelerate growth, and reshape the way organisations operate across the UK&I market. \n How will you make an impact? \n- Acquiring new enterprise companies from all industries within the UK&I region \n- Building and maintaining an effective pipeline by self-directed prospecting\n- Developing, maintaining and reviewing territory plans that outline how you will meet business goals\n- Running full sales cycles from account planning & targeted prospecting through discovery/qualification, contract negotiation & close\n- Taking a consultative, value-centric approach with senior executives to map value, develop effective business cases, build ROI models and drive Digital Transformation conversations\n- Coordinating responses to RFPs/RFIs\n- Taking a collaborative approach to working closely with various team members including BDRs, Presales support, Marketing, Product, Finance and Leadership\n- Representing NiCE at trade fairs or events that are customary in the industry\n- Preparing, presenting and conducting demos, presentations and customer meetings\n- Using CRM effectively and consistently to track sales cycles/engagement\n Have you got what it takes? \n- You are an experienced Enterprise Sales Executive with a proven track record of success in selling SaaS within the wider Contact Center or Conversational AI environment\n- You have a hunter mentality and are passionate about winning and being part of an exciting company in a hyper-growth phase\n- You are confident navigating sales cycles with all management levels (particularly SVP/C-Level)\n- Organization and prioritizing are at the heart of everything you do and you are disciplined and function well in a remote environment\n- What is a salesperson without professional communication skills, and a customer-centric, personable demeanour!\n- You can balance driving a sales cycle independently while leveraging internal resources\n- You are comfortable leveraging a partner channel to support the sales process\n What’s in it for you?   \n Join an ever-growing, market disrupting, global company where the teams – comprised of the best of the best – work in a fast-paced, collaborative, and creative environment! As the market leader, every day at NICE is a chance to learn and grow, and there are endless internal career opportunities across multiple roles, disciplines, domains, and locations. If you are passionate, innovative, and excited to constantly raise the bar, you may just be our next NICEr!   \n About Cognigy   \n NiCE Cognigy delivers AI that works—fast, human, and enterprise-ready. As the leading AI-first CX platform built for real-world scale, we combine Generative and Conversational AI through orchestration, tools, and enterprise systems to power Agentic AI. Backed by global CX leader NiCE , we empower brands with AI Agents that redefine customer experiences and  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "remote-unconfirmed"
+   },
+   "id": "0b5521886219"
+  },
+  {
+   "title": "Commercial Account Executive, Acquisition | Remote | Netherlands",
+   "company": "grafanalabs",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/grafanalabs/commercial-account-executive-acquisition-remote-netherlands-426991",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-31",
+   "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . \n We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.\n You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity.\n The Opportunity \n Grafana Labs is looking for a  Commercial Account Executive, Acquisition based in the Netherlands who will be responsible for prospecting and closing new business across the Benelux   region . You will identify, nurture and close opportunities with new customers, manage forecasts and track customer data. We're strong proponents of a consultative sales approach - learn about the customer's needs first before talking products. Your expertise will be critical in helping articulate the value of our products, work with the customer during the trial phase and hand off a strong relationship to our Growth team. Ideally, you come from a technical background and have sold technical products before.\n What You’ll Be Doing \n- Meet and exceed individual quarterly and annual sales goals\n- Outbound prospecting into net-new customers\n- Manage all aspects of the sales process (prospecting, sales meetings, product demos, proofs of concept, proposals, and negotiations)\n- Cultivate sales through outbound prospecting and inbound leads\n- Be able to understand and convey the value of both Grafana Cloud and Grafana Enterprise\n- Become an expert in managing your sales pipeline in Salesforce\n- Manage quote creation, order processing, and day-to-day customer requests\n What Makes You a Great Fit:\n- 2+ Years of experience in infrastructure technology sales\n- Demonstrated history of consistent goal achievement in a highly competitive environment (top 10% performer)\n- Energetic, upbeat, entrepreneurial, tenacious team player\n- Adaptable and with demonstrable experience in high velocity technology companies\n- You will need to be an excellent communicator in all channels (in person, online, in writing) and able to form strong working relationships both in person and virtually\n- Fluent in English & Dutch (both spoken & written). \n  Bonus Points For: \n- Familiarity with open source technology is a significant advantage\n- Experience using Salesforce\n- Experience using Command of the Message and MEDD(P)ICC is ideal\n Compensation & Rewards   \n In the Netherlands, the OTE compensation range for this role is EUR  144,250  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "e2b44598c8c9"
+  },
+  {
+   "title": "Senior Account Executive, Benelux",
+   "company": "via",
+   "location": "",
+   "url": "https://www.arbeitnow.nl/jobs/companies/via/senior-account-executive-benelux-349590",
+   "source": "arbeitnow",
+   "remote": "unknown",
+   "posted": "2026-12-29",
+   "description": "Via is on a mission to create public transportation systems that provide far greater access to jobs, healthcare, and education. Our platform serves as the technology backbone for modern transit networks, transforming antiquated and siloed public transportation systems into smart, data-driven, and efficient digital networks. With hundreds of agency partners around the world, Via is recognized as the leading transportation technology and service provider globally.\n As a Senior Account Executive at Via, you will be the face and voice of Via for our partners in Benelux , both internally and externally. You'll build genuine, durable relationships with the cities and operators working to deliver better transportation for their communities — owning the full commercial journey, from closing new partnerships to driving the renewals, expansions, and growth that follow. Our team is made up of talented, collaborative people who are passionate about making public transit better, and at Via, the work we do together translates into real impact for the people who depend on it every day.\n This is an individual contributor role based in the Netherlands or Paris. You'll own your deals end-to-end, with real autonomy and direct impact on how Via grows in your markets. \n About the Role: \n- Build and close partnerships with city governments, transport authorities, and private operators, navigating complex multi-stakeholder sales cycles from first conversation to signed deal\n- Own the full account lifecycle post-signature: renewals, upsell, cross-sell, and year-over-year service expansion\n- Serve as the primary point of contact for executive city and agency leadership, acting as a trusted advisor who translates partner needs into concrete service improvements and commercial opportunities using Via's full platform, including Citymapper \n- Analyse service performance data on an ongoing basis, turning complex datasets into clear strategic decisions that drive quality, efficiency, and growth\n- Create compelling, data-driven business cases that demonstrate how Via improves ridership, efficiency, and sustainability\n- Lead high-stakes negotiations with senior stakeholders, bringing clarity and confidence to complex, politically sensitive situations\n- Represent Via externally through conferences, industry events, and thought leadership, while feeding market intelligence back to product and strategy teams\n About You: \n- 6+ years of experience in sales, account management, business development, or strategy — ideally in enterprise, government, or infrastructure; a background in public transport or mobility is a strong plus\n- A track record of winning and growing complex, multi-stakeholder deals where outcomes are driven by trust and long-term relationship equity\n- Quantitatively inclined and data savvy; you use complex datasets to drive strategic decisions and influence partners and internal teams alike\n- Strong storytelling skills; you turn data, policy, and customer needs into a compelling commercial narrative\n- An entrepreneurial relationship builder who brings clarity and confidence to politically sensitive situations and turns them into opportunities\n- Curious, resourceful, and comfortable in ambiguity; you help shape the way things are done, not just follow them\n- Native or near-native Dutch and professional English required.\n What We Offer: \n- Total compensation includes base pay, variable, and equity. For this role, the base salary range, which excludes variable  …[truncated]",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "",
+   "extra": {
+    "location_class": "belgium"
+   },
+   "id": "7dc9a452d93e"
+  },
+  {
+   "title": "Field Sales Representative (Oost- en West-Vlaanderen)",
+   "company": "Robert Walters",
+   "location": "Zaventem, Belgium",
+   "url": "https://www.stepstone.be/vacatures--Field-Sales-Representative-Oost-en-West-Vlaanderen-Zaventem-Robert-Walters--2253985-inline.html",
+   "source": "stepstone",
+   "remote": "unknown",
+   "posted": "2026-12-30",
+   "description": "Ben jij een geboren hunter die energie haalt uit prospectie en het sluiten van deals? Voor een internationale marktleider binnen de logistieke sector zoeken wij een gedreven Field Sales Representative voor Oost- en West-Vlaanderen. \n Je krijgt de vrijheid om zelfstandig nieuwe B2B-klanten aan te trekken binnen de kmo-markt en jouw eigen regio commercieel uit te bouwen. Je bent voornamelijk op de baan en beheert het volledige verkoopproces, van het eerste klantencontact tot het sluiten van de deal.\n Jouw takenpakket: \n- Je gaat actief op zoek naar nieuwe B2B-klanten en bouwt jouw eigen klantenportefeuille uit.\n- Je plant zelfstandig prospectie- en klantenbezoeken in binnen jouw regio.\n- Je analyseert de logistieke behoeften van klanten en biedt commerciële oplossingen op maat aan.\n- Je stelt offertes op, onderhandelt over de voorwaarden en sluit zelfstandig deals af.\n- Je neemt deel aan netwerkevents en volgt marktontwikkelingen en concurrenten op.\n- Je stelt commerciële actieplannen op om jouw omzetdoelstellingen te behalen en te overtreffen.\n- Je rapporteert wekelijks over jouw commerciële activiteiten en resultaten.\n Jouw profiel: \n- Je beschikt over een bachelor- of masterdiploma.\n- Je hebt minstens 2 jaar ervaring binnen een commerciële functie, bij voorkeur in B2B-sales.\n- Je spreekt vlot Nederlands, Frans en Engels.\n- Je bent een echte hunter en haalt energie uit prospectie, onderhandelingen en het binnenhalen van nieuwe klanten.\n- Je bent communicatief, ondernemend, resultaatgericht en commercieel ingesteld.\n- Je kan zelfstandig werken en weet jouw agenda en commerciële activiteiten efficiënt te organiseren.\n- Affiniteit met de logistieke of transportsector is een sterke troef.\n- Je bent ambitieus en beschikt over de nodige overtuigingskracht en doorzettingsvermogen.\n Het aanbod: \n Je komt terecht bij een internationale en stabiele werkgever die sterk investeert in zijn medewerkers. Je krijgt de vrijheid om jouw regio zelfstandig uit te bouwen en kan rekenen op een uitgebreide opleiding en professionele ondersteuning.\n Daarnaast geniet je van een aantrekkelijk salarispakket:\n- Een competitief bruto maandsalaris tussen 3000 en 3500eur \n- Een aantrekkelijk bonussysteem gekoppeld aan jouw commerciële resultaten.\n- Een bedrijfswagen.\n- Maaltijdcheques en ecocheques.\n- Een hospitalisatieverzekering.\n- Een aanvullend pensioen- en spaarplan.\n- Een cafetariaplan.\n- Een aantrekkelijke vakantieregeling van ongeveer 35 dagen.\n- Uitgebreide opleidingsmogelijkheden en reële doorgroeikansen binnen een internationale organisatie.\n Geïnteresseerd?\n Robert Walters is the trading name of Robert Walters People Solutions NV. All legal requirements can be found here .",
+   "bucket": "",
+   "industry": "",
+   "salary": "",
+   "country": "BE",
+   "extra": {
+    "valid_through": "2027-01-15T14:48:17.363Z",
+    "location_class": "belgium"
+   },
+   "id": "2eddd07e46c2"
+  }
+ ]
+}

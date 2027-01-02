@@ -1,0 +1,7 @@
+[
+{"id":"c947ca772291","keep":true,"drop_reason":"","bucket":"B","role_type":"Enterprise AE (new logo)","scores":{"builds":2,"aspirations":3,"pay":1,"location":2},"ote_low":95000,"ote_high":130000,"pay_confidence":"rough guess","why":"Enterprise new-logo hunting from Ghent at a Belgian IT asset management scale-up, selling to CIO/CISO teams with six-figure deals and formal MEDDPICC-style deal craft, building on your hunting record and IT infrastructure background.","risk":"Asks 5+ years of B2B SaaS new-logo sales and ITAM/security buyer experience (you have ~4 years, in infrastructure and services); pay not confirmed."},
+{"id":"0b5521886219","keep":false,"drop_reason":"UK&I territory, not Belgium"},
+{"id":"e2b44598c8c9","keep":false,"drop_reason":"posting says the AE is based in the Netherlands"},
+{"id":"7dc9a452d93e","keep":false,"drop_reason":"based in Netherlands or Paris, not Belgium; 6+ years"},
+{"id":"2eddd07e46c2","keep":false,"drop_reason":"SME field sales at 3000-3500 EUR/month; pay floor implausible"}
+]

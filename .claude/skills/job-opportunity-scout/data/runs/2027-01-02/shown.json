@@ -1,0 +1,43 @@
+[
+ {
+  "title": "Account Executive, New Logo",
+  "company": "Lansweeper",
+  "location": "Ghent, Belgium / London, United Kingdom / Amsterdam, Netherlands",
+  "url": "https://careers.lansweeper.com/o/account-executive-new-logo-1",
+  "source": "recruitee:lansweeper",
+  "remote": "hybrid",
+  "posted": "2026-12-28",
+  "description": "Account Executive, New Logo\n Context & Impact: \n Enterprises face cyberattacks every day, and AI is increasing their speed and volume. Every security and IT investment they make, from firewalls to vulnerability management to ITSM, depends on knowing what is actually in the environment. In most large organizations, that answer is spread across tools that rarely agree.  \n Lansweeper gives the tools enterprises already own the asset truth they run on. We don't replace the stack; we make it work better. The opportunity in front of us is large and the next wave of demand is coming, which is why we're investing in the best Enterprise new logo sellers in the market. \n As Account Executive, New Logo, you win Lansweeper's next Enterprise segment customers, and you win them big. Buyers usually arrive with one use case in mind. You widen the scope across IT, Security, Finance, and every team that relies on asset data, then partner with their champions and leadership to build the business case and close a bigger deal than the one they came in with. \n You orchestrate the customer's journey from first conversation to signature, bringing in Sales Engineering, specialists, executives, and partners where they add value. \n Key Responsibilities:   \n- Pipeline in your territory, built from marketing-generated demand, partners, and your own outbound. \n- Multi-threaded Enterprise cycles across the CIO, CISO, IT Operations, Security, Architecture, Procurement, and Finance. \n- The value story in every deal, quantified: risk reduction, lower operational cost, richer data in the tools the customer already owns, and compliance. \n- Deal strategy and forecast, run through MEDDPICC, SPICED, or a comparable methodology, with a mutual close plan on every strategic opportunity. \n- Negotiations where discount only moves when scope, term, and commitment go up. \n- A direct line from the market to Product, Marketing, and RevOps. \n- A clean handover at signature, so Account Management and Customer Success can build on what you sold. \n Key Requirements \n Hard skills: \n- Five or more years of B2B SaaS sales, including new logo business with Enterprise customers. \n- Experience selling to CIOs, CISOs, and their teams across IT operations, ITAM, ITSM, and cybersecurity. \n- A proven track record of improving win rates and reducing sales cycle length. \n- Command of your deals: on your top opportunities, you know every stakeholder, risk, and next step without looking them up. \n- Formal, structured training in MEDDPICC or another sales methodology. \n- Outbound skills: roughly 20% of your time goes to creative, personal prospecting, from events and letters to in-person meetings, and not just email. \n- CRM hygiene, so the data behind your forecast is always reliable. \n- Fluency in English plus any language your region requires (Region specific: Dutch, French, Spanish, Italian). \n Soft skills: \n- Command of your deals: on your top opportunities, you know every stakeholder, risk and next step without looking them up. \n- Command a room and run the meetings. \n- Energy, drive and passion: dopamine-driven, with autonomy and ownership. \n- Acting with intent: super organised, following through on every step. \n Nice to have: \n- A record of closing six-figure new logo deals and growing deals beyond their initial scope (between 50K and 100K). \n- Background in CMDB, vulnerability management, exposure management or adjacent security categories. \n- Experience selling to regulated industries or mult …[truncated]",
+  "bucket": "B",
+  "industry": "IT asset management SaaS (Ghent)",
+  "salary": "",
+  "country": "BE",
+  "extra": {
+   "location_class": "belgium"
+  },
+  "id": "c947ca772291",
+  "scoring": {
+   "id": "c947ca772291",
+   "keep": true,
+   "drop_reason": "",
+   "bucket": "B",
+   "role_type": "Enterprise AE (new logo)",
+   "scores": {
+    "builds": 2,
+    "aspirations": 3,
+    "pay": 1,
+    "location": 2
+   },
+   "ote_low": 95000,
+   "ote_high": 130000,
+   "pay_confidence": "rough guess",
+   "why": "Enterprise new-logo hunting from Ghent at a Belgian IT asset management scale-up, selling to CIO/CISO teams with six-figure deals and formal MEDDPICC-style deal craft, building on your hunting record and IT infrastructure background.",
+   "risk": "Asks 5+ years of B2B SaaS new-logo sales and ITAM/security buyer experience (you have ~4 years, in infrastructure and services); pay not confirmed.",
+   "fit": 8
+  },
+  "verify": [
+   "live",
+   "recruitee API lists it as published"
+  ]
+ }
+]
